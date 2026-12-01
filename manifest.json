@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-11-25 21:07",
+  "UpdatedAt": "2026-12-01 08:23",
   "ClientVersion": "1.46",
   "ModpackVersion": "1.46.13",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,8 +14,8 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "0f349a676f09d9067a319f76f09a17fbb55e0ccf34dab748a410a66a08cfa329",
-    "Size": 770048,
+    "Sha256": "fcebf37228212e3cd4ea188f5e30ce9618f02dbfe007c68ee6d329a41618f6c7",
+    "Size": 795648,
     "Date": "20 ноября 2026",
     "Changelog": [
       "Автоматическая загрузка и обновление модов из GitHub с проверкой SHA-256 и резервным зеркалом CDN",
@@ -541,6 +541,26 @@
           "Size": 4399459
         }
       ]
+    },
+    {
+      "Id": "hangars_shared_assets",
+      "Name": "Общие ресурсы 3D-ангаров",
+      "Version": "1.0",
+      "AlwaysInstall": false,
+      "CleanPatterns": [
+        "*hangars_shared_assets*.mtmod"
+      ],
+      "Files": [
+        {
+          "Src": "",
+          "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/hangars_shared_assets.mtmod",
+          "Path": "hangars_shared_assets.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "31e6faad51b27a4287bf21221c3c3baa19949a68270972969018c72a2397ebb8",
+          "Size": 257605379
+        }
+      ]
     }
   ],
   "Mods": [
@@ -580,8 +600,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/missions_cards_ui.jpg",
+      "ScreenshotSha256": "865cab0145b42a2c863959f2a3f381ab63b29268ce515ccee8a4e9cf1dc5d216",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -596,7 +616,8 @@
           "Sha256": "68f36316a687088130b2829c4d266509b95b9b5750ef9358ab89f8d8a571bbd6",
           "Size": 134256
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "ears_hp_color",
@@ -633,8 +654,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/ears_hp_color.jpg",
+      "ScreenshotSha256": "9c11308cf9505bd98ba6ccc635b3a256aa6299d8b1c83fbdd0487a56b47f2c1a",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -649,7 +670,8 @@
           "Sha256": "8bbaae3a4bab8be7f6f4b4b70b71427be62a5669684f1f5b30f487c3b7910b3b",
           "Size": 30082
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "crew_dismiss_all",
@@ -692,7 +714,8 @@
           "Sha256": "878c6d9d36b36d40ed1eef645cc4a155ceeb0d010a4219fc726d90f5c95e42bd",
           "Size": 4735
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "equip_coin_counter",
@@ -735,7 +758,8 @@
           "Sha256": "a896c68e7827a4689eae626db5c7ec769a0a023ba3f8c51001c9a0e8a07aada3",
           "Size": 19235
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "active_quests_widget",
@@ -773,8 +797,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/active_quests_widget.jpg",
+      "ScreenshotSha256": "cb8a7603655b173dd8c45ca079be8849c93c5989d78f4e51507ce94e988462f1",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -789,7 +813,8 @@
           "Sha256": "62a177613ba891d98b75492feac514bd43306a26bfcd37fc5298410bf7f2e141",
           "Size": 88587
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "ammo_equipment_preset",
@@ -828,8 +853,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/ammo_equipment_preset.jpg",
+      "ScreenshotSha256": "8158bcd2a3706570607455b47c20188043d5bff55ca54d1091b397d6d2a989a2",
       "Hidden": true,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -844,7 +869,8 @@
           "Sha256": "f80728f35665bea0a1cbd8f8f3453e3823521e8b9088b5591a56155fd64dfb51",
           "Size": 55366
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "onslaught_mods",
@@ -887,8 +913,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/onslaught_mods.jpg",
+      "ScreenshotSha256": "4ddb7002aec10d0c224d494301806e82bf5e7348ff807ccc5c37f4d9dc37c6ca",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -919,7 +945,8 @@
           "Sha256": "71e0f01116eed7d67e7373007a5589c389c474d511598ed8a00b600058905cbd",
           "Size": 1579
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "battle_hp",
@@ -971,7 +998,8 @@
           "Sha256": "73d957139dbf159f23a202647717084b1d62cfb4035d38f9b9f12c31c811ef5c",
           "Size": 177736
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "battle_notifications",
@@ -1004,8 +1032,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/battle_notifications.jpg",
+      "ScreenshotSha256": "ce080bf9acd2c9a65f033b2c24982a1e76cd0651757fc101ad73517d79a71ce7",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -1020,7 +1048,8 @@
           "Sha256": "532c431dc04510c0f74f569fe0c8045a420f7473f49068da178911ca4658c341",
           "Size": 71735
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "login_mode",
@@ -1068,7 +1097,8 @@
           "Sha256": "2abea5c8d6e6295fbdcb8f0a97e88889c542f3c5f63b9e8912a8b3e1d2f66783",
           "Size": 24057
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "auto_reserves",
@@ -1105,8 +1135,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/auto_reserves.jpg",
+      "ScreenshotSha256": "4bcb0c259dc0ceb8880c3f0e67b2fe9b9462f8ff2825e57ba0a7c01a7742fbea",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -1129,7 +1159,8 @@
           "Sha256": "e6b25e46cd8a8900099bf7f3f7a7cb426d3a3a6397007035248c5925902460fa",
           "Size": 277
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "daily_checkin",
@@ -1188,7 +1219,8 @@
           "Sha256": "fab447bc7dbaa380fcd9596e5e36add0c4f84d0222460c160226da749bbb4461",
           "Size": 261
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "hangars",
@@ -1239,6 +1271,238 @@
           "KeepUserCopy": false,
           "Sha256": "1de7bf3b07d268956cc1a8fbfa58336d404aade34a39b41c1e537535dfc5ff77",
           "Size": 6982003
+        }
+      ],
+      "Addons": [
+        {
+          "Id": "h34_forest_hangar",
+          "Name": "Лесной ангар (Классический)",
+          "Description": "Атмосферный лесной ангар с палаткой и природой.",
+          "SizeBytes": 391739050,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h34_forest_hangar.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h34_forest_hangar.mtmod",
+              "Path": "h34_forest_hangar.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "463c70237372374e9675cfc85b035211b81fc4b9e33efcdd7496f6c3bf6a2d08",
+              "Size": 391739050
+            }
+          ]
+        },
+        {
+          "Id": "h07_mt_autumnday_2024",
+          "Name": "Осенний день 2024",
+          "Description": "Солнечный осенний ангар «Мира танков» 2024 года.",
+          "SizeBytes": 265752081,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h07_mt_autumnday_2024.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h07_mt_autumnday_2024.mtmod",
+              "Path": "h07_mt_autumnday_2024.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "b67892928fe0740d9ab12e650525bf367d955b66d7f3ad3883a8c4462fade1a1",
+              "Size": 265752081
+            }
+          ]
+        },
+        {
+          "Id": "h13_mt_portal_2025",
+          "Name": "Портал 2025",
+          "Description": "Тематический праздничный ангар «Портал» 2025 года.",
+          "SizeBytes": 275226229,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h13_mt_portal_2025.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h13_mt_portal_2025.mtmod",
+              "Path": "h13_mt_portal_2025.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "81ef59f3cf32fba0f601500ba4c7a0fac78eb892955c13e9420d7fc662d62323",
+              "Size": 275226229
+            }
+          ]
+        },
+        {
+          "Id": "h34_halloween_2021",
+          "Name": "Хэллоуин 2021 (Мирный-13)",
+          "Description": "Мрачный атмосферный ангар события Хэллоуин 2021.",
+          "SizeBytes": 740331769,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h34_halloween_2021.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h34_halloween_2021.mtmod",
+              "Path": "h34_halloween_2021.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "d5fab2c821ce28528507cd1c66c4f8b5fcfec07eca10b15b0ee40b1c32ab080b",
+              "Size": 740331769
+            }
+          ]
+        },
+        {
+          "Id": "212_hangar_halloween_2018",
+          "Name": "Хэллоуин 2018",
+          "Description": "Классический хэллоуинский ангар 2018 года.",
+          "SizeBytes": 424264176,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*212_hangar_halloween_2018.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/212_hangar_halloween_2018.mtmod",
+              "Path": "212_hangar_halloween_2018.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "897076963c70d405654b5ce03a1d8d24e607675663b36cc88ba529dbc867aa6b",
+              "Size": 424264176
+            }
+          ]
+        },
+        {
+          "Id": "h22_football_2018",
+          "Name": "Танковый футбол 2018",
+          "Description": "Стадион и праздничный ангар события «Танковый футбол 2018».",
+          "SizeBytes": 161016929,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h22_football_2018.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h22_football_2018.mtmod",
+              "Path": "h22_football_2018.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "0668ce4985c94631ba17d0356dd20c67e8a269ca885e48bfe4ccd5e83f593c90",
+              "Size": 161016929
+            }
+          ]
+        },
+        {
+          "Id": "h18_bdtanks100_2016",
+          "Name": "100 лет танкам (2016)",
+          "Description": "Исторический юбилейный ангар к 100-летию танкостроения.",
+          "SizeBytes": 120613800,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h18_bdtanks100_2016.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h18_bdtanks100_2016.mtmod",
+              "Path": "h18_bdtanks100_2016.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "bf809119201cb1de9d6f40f843bb29d388bdca3e5c79dc0ddb873b21e7ef5af6",
+              "Size": 120613800
+            }
+          ]
+        },
+        {
+          "Id": "h15_gamescom_2016_revived",
+          "Name": "Gamescom 2016",
+          "Description": "Выставочный ангар Gamescom 2016.",
+          "SizeBytes": 248538451,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h15_gamescom_2016_revived.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h15_gamescom_2016_revived.mtmod",
+              "Path": "h15_gamescom_2016_revived.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "dc965d75fdf953b252340bba3b85d3ff0f9a9f4d71bfff929fc20102c1c2e3fa",
+              "Size": 248538451
+            }
+          ]
+        },
+        {
+          "Id": "h13_bovtankfest_2016_revived",
+          "Name": "Tankfest Бовингтон 2016",
+          "Description": "Ангар фестиваля Tankfest в Бовингтоне (2016).",
+          "SizeBytes": 192924614,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h13_bovtankfest_2016_revived.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h13_bovtankfest_2016_revived.mtmod",
+              "Path": "h13_bovtankfest_2016_revived.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "1d68a0cfb75e35889ee44e9dfb88ae0e934511b7b3eaed4fdb1d6d34abad33ad",
+              "Size": 192924614
+            }
+          ]
+        },
+        {
+          "Id": "h11_wgl_grandfinal_2016_revived",
+          "Name": "WGL Гранд-финал 2016",
+          "Description": "Киберспортивный ангар Гранд-финала WGL 2016.",
+          "SizeBytes": 99840056,
+          "Requires": [
+            "hangars_shared_assets"
+          ],
+          "CleanPatterns": [
+            "*h11_WGL_GrandFinal_2016_revived.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/hangars-v1/h11_WGL_GrandFinal_2016_revived.mtmod",
+              "Path": "h11_WGL_GrandFinal_2016_revived.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "128efba3e25115c97d13da1542ac37db68ea3cac91f3ae47d6235bef3904a088",
+              "Size": 99840056
+            }
+          ]
         }
       ]
     },
@@ -1292,7 +1556,8 @@
           "Sha256": "6ba5115c7a01887d9c2aec727d1753f292cd83b6609a3bd2ee0adcde5d04f4a0",
           "Size": 384900
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "ap_calculator",
@@ -1301,9 +1566,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "1.2.4",
-      "SizeMb": 0.9,
-      "SizeBytes": 989233,
+      "Version": "1.2.5",
+      "SizeMb": 1.0,
+      "SizeBytes": 997712,
       "ShortDesc": "Приведенная броня цели, угол встречи и точный расчет шанса пробития.",
       "FullDesc": "Динамически рассчитывает угол встречи снаряда с броней танка противника с учетом нормализации и рикошета прямо в бою. Показывает точную приведенную толщину брони.",
       "Features": [
@@ -1313,7 +1578,9 @@
         "Полная совместимость со стандартным прицелом и кастомными сетками"
       ],
       "AuthorUrl": "https://t.me/povar_mods",
-      "Changelog": [],
+      "Changelog": [
+        "1.2.5: Обновление до актуальной версии."
+      ],
       "Requires": [
         "openwg_gameface"
       ],
@@ -1336,14 +1603,15 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.4.mtmod",
-          "Path": "povar/povarmods.ap_calculator_1.2.4.mtmod",
+          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.5.mtmod",
+          "Path": "povar/povarmods.ap_calculator_1.2.5.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "a1750d444bd744dbf3dd9789835e98ce42b2326b4021ba7690ffd96dc4a5a746",
-          "Size": 989233
+          "Sha256": "5d7a142fa711812fb2ce8deab612772fe8948b7f1fee28a9b51e9eccd0a19cba",
+          "Size": 997712
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "sixthsense_hide",
@@ -1375,8 +1643,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/sixthsense_hide.jpg",
+      "ScreenshotSha256": "7d33e81de85a6137d0510db0a8bc869afe356ec52abcac444f47c1309a4451d2",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -1391,7 +1659,8 @@
           "Sha256": "e7f3fd5bbdf15e984dc89b899602a53cd3b9e7aa93771aa26f9b6611782ae763",
           "Size": 1617
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "commander_view",
@@ -1426,8 +1695,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/commander_view.jpg",
+      "ScreenshotSha256": "fd292eb21b249abe1a40b59509e044b93c4702b88750d43abfd5346d156b55ce",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -1442,7 +1711,8 @@
           "Sha256": "a0029a7f26cb23938c77c81b24cd731a6b052512ce27554b66acb36a88a1edfe",
           "Size": 15848
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "directives_helper",
@@ -1451,9 +1721,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.40",
-      "SizeMb": 0.3,
-      "SizeBytes": 354272,
+      "Version": "1.0.44",
+      "SizeMb": 0.4,
+      "SizeBytes": 381793,
       "ShortDesc": "Всплывающее окно быстрой смены предбоевых инструкций.",
       "FullDesc": "Добавляет удобное окно для быстрой смены и закупки предбоевых инструкций, модернизаций и оборудования в один клик без долгих переходов по меню ангара.",
       "Features": [
@@ -1462,7 +1732,9 @@
         "Пресеты комплектации для турниров и Натиска"
       ],
       "AuthorUrl": "https://t.me/povar_mods",
-      "Changelog": [],
+      "Changelog": [
+        "1.0.44: Обновление до актуальной версии."
+      ],
       "Requires": [
         "openwg_gameface",
         "modslistapi",
@@ -1487,14 +1759,15 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.directiveshelper_1.0.40.mtmod",
-          "Path": "povar/povarmods.directiveshelper_1.0.40.mtmod",
+          "Src": "files/mods/povar/povarmods.directiveshelper_1.0.44.mtmod",
+          "Path": "povar/povarmods.directiveshelper_1.0.44.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "34edebe817281f99a7861aba22c0d84b6ebb99b1d26e89b6ee7b33e18587c039",
-          "Size": 354272
+          "Sha256": "76624c2ce60cfc6fafb30c1f0d963c2570ecd7455e0a9676fca053add2e44a3d",
+          "Size": 381793
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "foliage_customizer",
@@ -1545,7 +1818,8 @@
           "Sha256": "dd5e0d711c5bdf816ffe011860886bf2aa7440d8bec8978aeee032f8250ea23f",
           "Size": 40119
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "profile_filters",
@@ -1593,7 +1867,8 @@
           "Sha256": "20e974f99998204df25db24c14a1a053dda4d7427042cc6403a25d26b75d64a6",
           "Size": 22066
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "unanonymizer",
@@ -1627,8 +1902,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/unanonymizer.jpg",
+      "ScreenshotSha256": "bff00aa9dd08ef379fa1a256b4473c6ff8e2e100dd9c238a7277f41df31dc2b5",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -1643,7 +1918,8 @@
           "Sha256": "6020035759fd10114ec85f622ea1de12ac0fe643c5e2d00b70c7111581f2da15",
           "Size": 26916
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "fast_reconnect",
@@ -1675,8 +1951,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/fast_reconnect.jpg",
+      "ScreenshotSha256": "66c47572d00370d67cb54c88b673ac82b2789f9707225a6140463abd29e39afa",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -1691,7 +1967,8 @@
           "Sha256": "7944b146a15bd4da4b1021a7848a79193694407c5aa0dfb91bcfd5fa5763250b",
           "Size": 1929
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "spotted_extended",
@@ -1726,8 +2003,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/spotted_extended.jpg",
+      "ScreenshotSha256": "4606eecc877306b73d912c13cb88425a30c985246b82417635a036d80bb448a8",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2014,7 +2291,8 @@
           "Sha256": "5ffc0724a9d22827ef59a56624678683281645ebb544e44df9e6e60236a1eec6",
           "Size": 2567
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "poliroid_battlehits",
@@ -2060,7 +2338,8 @@
           "Sha256": "4b3e2c423b00be8c5332c4a9a5afdca43c5992156d9357103fabfb0dc711568e",
           "Size": 30234114
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "safeshot",
@@ -2091,8 +2370,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/safeshot.jpg",
+      "ScreenshotSha256": "942c556503f4ddc5753f528ed2ec507a96183910b87a836a60f12e1841628c9f",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2115,7 +2394,8 @@
           "Sha256": "85dd9661851e740d112ebb083fabdda3d9af37ea141a29be87b3b78caa0ba2c7",
           "Size": 1670
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "enemy_announcer",
@@ -2146,8 +2426,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/enemy_announcer.jpg",
+      "ScreenshotSha256": "0158d72b93af4d7643c03efa74c8b94f67138bd993947fcc9f31de63f0e3be33",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2170,7 +2450,8 @@
           "Sha256": "81b713756f15829de0b8d0321bf54369b1e597ea38e9b38ba481984ad6a2daba",
           "Size": 479
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "quick_demount",
@@ -2217,7 +2498,8 @@
           "Sha256": "d7af39300b5f44d3015b3a9d3568acb666d5040e14dc3da0eb38ba84ab2dd712",
           "Size": 148981
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "gun_constraints",
@@ -2248,8 +2530,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/gun_constraints.jpg",
+      "ScreenshotSha256": "8fe8f63753033b461249d7b15cbd9632473d24e86e998d97eb1fc341c0f68875",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2264,7 +2546,8 @@
           "Sha256": "58408469be66bc49a041aa5a929cc74c63a5fc08c1fe14c0f6a3fac5003db64c",
           "Size": 73531
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "remove_fog",
@@ -2295,8 +2578,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/remove_fog.jpg",
+      "ScreenshotSha256": "c0eff2b90ff732b52915f36d0f474952754270783fd4e57392555bb81bf2ae7a",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2311,7 +2594,8 @@
           "Sha256": "f140f927dcd6e9e7395945e85ceaa6490a29252e5522c37858ddc4709e526d74",
           "Size": 1036816
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "control_settings",
@@ -2360,7 +2644,8 @@
           "Sha256": "7378695bebf5aa25361bac955065e6010635ed029e32b1853fac401b774b45c9",
           "Size": 29086
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "style_filters",
@@ -2409,7 +2694,8 @@
           "Sha256": "e7f2ec0ce66595c12afcecc18fc9a6b393351489b43df5d949f931e1e5708cf1",
           "Size": 235003
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "responsive_reticle",
@@ -2456,7 +2742,8 @@
           "Sha256": "97586a5ecaa389a130e48fdef1c32985527de152e312725737d78e73a3156ddd",
           "Size": 21338
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "server_list",
@@ -2506,7 +2793,8 @@
           "Sha256": "8761e264762cc8676667c607369a3263ac7ca4bb3d0f84c7b8714c8dad71d199",
           "Size": 191551
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "damage_stickers",
@@ -2537,8 +2825,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/damage_stickers.jpg",
+      "ScreenshotSha256": "83f41b541d84dc752b6f008279158adfda69b0a0ab12c20016b6435e11836ddd",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2553,7 +2841,8 @@
           "Sha256": "5c7c4f6a82f0b004a53f9e192e7a37a487ea5fd862bea8f947ccc0d87df8684f",
           "Size": 200280
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "rescale_reticle",
@@ -2600,7 +2889,8 @@
           "Sha256": "96169068f3f9eeba13a100f68de4dd71fe4d2ff2225f9dcbe20d9dfaf4c7b689",
           "Size": 5068
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "bandenere_playlists",
@@ -2635,8 +2925,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/bandenere_playlists.jpg",
+      "ScreenshotSha256": "3f116148f43da93fd6794bea54d31eb9e4f54644a88922c392ea28a9a7323429",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2651,7 +2941,8 @@
           "Sha256": "c92e684776c2d3f6e0e9b38f81aa764e2d414c8cb25db359edb875fc74beb9b2",
           "Size": 249360
         }
-      ]
+      ],
+      "Addons": []
     },
     {
       "Id": "battle_journal",
@@ -2688,8 +2979,8 @@
       "BrokenReason": "",
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/battle_journal.jpg",
+      "ScreenshotSha256": "d58424e89c70673f6f17dde5dcd7a869d4fe65736f44693a2327cf2fd95b7f29",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2704,7 +2995,60 @@
           "Sha256": "82981a47a0e3b64f2a19d9d4422daeb26c564e41cbdcf8a1e6032b0bf3a44cae",
           "Size": 860188
         }
-      ]
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "crew_match",
+      "Name": "Подбор экипажа",
+      "Author": "nidin",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.0.8",
+      "SizeMb": 0.1,
+      "SizeBytes": 70496,
+      "ShortDesc": "Умный подбор полного экипажа по изученным навыкам для выбранного танка.",
+      "FullDesc": "Автоматически подбирает оптимальный полный состав экипажа из казармы и других машин по изученным навыкам основных и совмещённых специальностей выбранного танка.",
+      "Features": [
+        "Подбор полного состава экипажа с учётом основных и совмещённых специальностей",
+        "Фильтрация и ранжирование по изученным навыкам и перкам",
+        "Удобный интерфейс выбора и пересадки прямо в ангаре",
+        "Автономная работа без дополнительных библиотек"
+      ],
+      "AuthorUrl": "",
+      "Changelog": [
+        "1.0.8: Актуальная версия подбора экипажа."
+      ],
+      "Requires": [],
+      "CleanPatterns": [
+        "*nidin.crew_match*.mtmod",
+        "nidin/*crew_match*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/crew_match.jpg",
+      "ScreenshotSha256": "5fa1b1edbb735958399091ff98be77e18dcde79474af7170c23c81f8725d33bf",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/nidin/nidin.crew_match_1.0.8.mtmod",
+          "Path": "nidin/nidin.crew_match_1.0.8.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "39429675474111cb8785e94c23168d880be9680102057bcd8b3a1e82e743e55c",
+          "Size": 70496
+        }
+      ],
+      "Addons": []
     }
   ],
   "News": [
