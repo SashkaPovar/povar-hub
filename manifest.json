@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-02 15:02",
+  "UpdatedAt": "2026-12-02 15:06",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,8 +14,8 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "702054f9b0b9a0d13fb6e2e4e5f1ee89cee1e914b84467e9fe604d7c1a58f122",
-    "Size": 810496,
+    "Sha256": "ee2c4910d64066ffc1278c1d32d7f9dbd80b6b0f37f3e77c959301d269faccf1",
+    "Size": 809984,
     "Date": "02.12.2026",
     "Changelog": [
       "Надёжная рекурсивная очистка старых версий модов во всех подпапках mods/<версия>",
@@ -1000,8 +1000,7 @@
       "AuthorUrl": "https://t.me/povar_mods",
       "Changelog": [],
       "Requires": [
-        "openwg_fixes",
-        "openwg_gameface"
+        "openwg_fixes"
       ],
       "CleanPatterns": [
         "povar/*onslaught*.mtmod",
