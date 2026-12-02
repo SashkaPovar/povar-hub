@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-02 18:04",
+  "UpdatedAt": "2026-12-02 18:08",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,7 +14,7 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "b1a2a6256b3a1ddfa39e4d1b476d1e51a63543d8dc397b0599026aff1a89f6f7",
+    "Sha256": "d6bf1ef62bf368e959082633de7547274eb922e6a7637ce2f39f717a6d1be9be",
     "Size": 810496,
     "Date": "02.12.2026",
     "Changelog": [
