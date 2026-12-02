@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-02 08:42",
+  "UpdatedAt": "2026-12-02 08:58",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,8 +14,8 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "8650ed35b8da71e6eee53f54ac63735b9f9aba41dc6887e452908b53d03cf732",
-    "Size": 802304,
+    "Sha256": "fa8e4839ad14bfb2c84da30fc640663e50cbbdf39170026a137268d734b115d4",
+    "Size": 804864,
     "Date": "2 декабря 2026",
     "Changelog": [
       "Автоматическая загрузка и обновление модов из GitHub с проверкой SHA-256 и резервным зеркалом CDN",
@@ -620,15 +620,66 @@
       "Addons": []
     },
     {
+      "Id": "bp_reward_counts",
+      "Name": "Счётчик наград Боевого пропуска",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.0.0",
+      "SizeMb": 0.1,
+      "SizeBytes": 8648,
+      "ShortDesc": "Показывает наличие оборудования (всего и на складе) в подсказках выбора наград БП.",
+      "FullDesc": "Добавляет во всплывающие подсказки выбора наград Боевого пропуска информацию о том, сколько единиц этого оборудования уже есть у вас на аккаунте (всего и на складе), включая семейства трофейного и экспериментального оборудования.",
+      "Features": [
+        "Подсчёт уже имеющегося оборудования прямо в подсказке выбора награды БП",
+        "Показывает общее количество на аккаунте и отдельно на складе",
+        "Учитывает семейства улучшений трофейного и экспериментального оборудования",
+        "Автономная работа без дополнительных библиотек"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [
+        "1.0.0: Первый релиз мода счётчика наград Боевого пропуска."
+      ],
+      "Requires": [],
+      "CleanPatterns": [
+        "povar/*bp_reward_counts*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/bp_reward_counts.jpg",
+      "ScreenshotSha256": "602ac72d6eb4a685c0756173adc6c5884646a744e08b7f8e4f9b84c9b389e6b7",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.bp_reward_counts_1.0.0.mtmod",
+          "Path": "povar/povarmods.bp_reward_counts_1.0.0.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "ca60d27e4ff020bd4d6b73d9b2ecd80f59fcfe0e64d7a6c0200d2d858b9bf801",
+          "Size": 8648
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "missions_cards_ui",
       "Name": "Карточки боевых задач",
       "Author": "PovarMods",
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.8",
+      "Version": "1.0.9",
       "SizeMb": 0.1,
-      "SizeBytes": 134256,
+      "SizeBytes": 134801,
       "ShortDesc": "Современный интерфейс боевых задач в виде сетки карточек на Gameface.",
       "FullDesc": "Полная переработка окна «Боевые задачи» в стильный интерактивный интерфейс на Gameface в виде сетки карточек (card-grid / master-detail) вместо стандартных аккордеон-полос.",
       "Features": [
@@ -664,12 +715,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.missions_cards_ui_1.0.8.mtmod",
-          "Path": "povar/povarmods.missions_cards_ui_1.0.8.mtmod",
+          "Src": "files/mods/povar/povarmods.missions_cards_ui_1.0.9.mtmod",
+          "Path": "povar/povarmods.missions_cards_ui_1.0.9.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "68f36316a687088130b2829c4d266509b95b9b5750ef9358ab89f8d8a571bbd6",
-          "Size": 134256
+          "Sha256": "e00956db3b730e111c97bf8c4b1020d821f3143a29f249a2a56acc9ae12abcbe",
+          "Size": 134801
         }
       ],
       "Addons": []
@@ -823,9 +874,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.8",
+      "Version": "1.0.9",
       "SizeMb": 0.1,
-      "SizeBytes": 88587,
+      "SizeBytes": 89167,
       "ShortDesc": "Компактный Gameface-виджет доступных боевых задач для выбранного танка.",
       "FullDesc": "Интерактивный Gameface-виджет в ангаре над ежедневными задачами. Отображает активные и доступные боевые задачи для выбранного в ангаре танка в реальном времени с возможностью сворачивания и скрытия отдельных задач.",
       "Features": [
@@ -861,12 +912,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.active_quests_widget_1.0.8.mtmod",
-          "Path": "povar/povarmods.active_quests_widget_1.0.8.mtmod",
+          "Src": "files/mods/povar/povarmods.active_quests_widget_1.0.9.mtmod",
+          "Path": "povar/povarmods.active_quests_widget_1.0.9.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "62a177613ba891d98b75492feac514bd43306a26bfcd37fc5298410bf7f2e141",
-          "Size": 88587
+          "Sha256": "1c76412b85153174ffcc6f667ffadbf435d7dc30725ca0a8fc87abaa283e7606",
+          "Size": 89167
         }
       ],
       "Addons": []
@@ -1113,9 +1164,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "0.1.9",
+      "Version": "0.2.0",
       "SizeMb": 0.1,
-      "SizeBytes": 24057,
+      "SizeBytes": 27841,
       "ShortDesc": "Автоматический выбор желаемого боевого режима при логине.",
       "FullDesc": "Запоминает выбранный режим боя (Случайный бой, Натиск, Линия фронта) и активирует его сразу при запуске игры, минуя сбросы.",
       "Features": [
@@ -1145,12 +1196,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.login.mode_0.1.9.mtmod",
-          "Path": "povar/povarmods.login.mode_0.1.9.mtmod",
+          "Src": "files/mods/povar/povarmods.login.mode_0.2.0.mtmod",
+          "Path": "povar/povarmods.login.mode_0.2.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "2abea5c8d6e6295fbdcb8f0a97e88889c542f3c5f63b9e8912a8b3e1d2f66783",
-          "Size": 24057
+          "Sha256": "da9e82d6af5c7bb8887b6069d6d426b341df430dc96a984731d1950284bf7312",
+          "Size": 27841
         }
       ],
       "Addons": []
@@ -1162,9 +1213,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "3.1.4",
+      "Version": "3.2.1",
       "SizeMb": 0.1,
-      "SizeBytes": 129655,
+      "SizeBytes": 139942,
       "ShortDesc": "Автоматическая активация личных резервов с Gameface-доком.",
       "FullDesc": "Автоматическая активация личных и клановых резервов. Оснащен нативным Gameface-доком в окне резервов, активацией по окончании боя и сканированием эффективности в бою.",
       "Features": [
@@ -1199,12 +1250,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.auto.reserves_3.1.4.mtmod",
-          "Path": "povar/povarmods.auto.reserves_3.1.4.mtmod",
+          "Src": "files/mods/povar/povarmods.auto.reserves_3.2.1.mtmod",
+          "Path": "povar/povarmods.auto.reserves_3.2.1.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "9c950d5fe9a877b08bc2942a4d82985baef17671f4c0d6b40d98154fe86e301d",
-          "Size": 129378
+          "Sha256": "784d8e6ffbdd5aa0cc42f19447658805c8befcc835b7145cf890a4cde44bf49d",
+          "Size": 139665
         },
         {
           "Src": "files/configs/auto_reserves/settings.json",
@@ -1286,7 +1337,7 @@
       "CategoryName": "Ангар",
       "Version": "1.9.24",
       "SizeMb": 163.6,
-      "SizeBytes": 171536524,
+      "SizeBytes": 171544975,
       "ShortDesc": "3D-локации боевых карт вместо ангара + 14 пакетов окружения.",
       "FullDesc": "Позволяет заменить стандартный ангар на трехмерное пространство любой боевой карты Мира танков (Малиновка, Химмельсдорф, Прохоровка и др.). Поддерживает свободную камеру и ротацию карт.",
       "Features": [
@@ -1324,8 +1375,8 @@
           "Path": "povar/povarmods.hangars_1.9.24.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "1de7bf3b07d268956cc1a8fbfa58336d404aade34a39b41c1e537535dfc5ff77",
-          "Size": 6982003
+          "Sha256": "5d8bbcc6fbfce957d3fde6f4f93714b713fc24ad6a63d9378740769bbd3a5c4a",
+          "Size": 6990454
         }
       ],
       "Addons": [
@@ -1621,9 +1672,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "1.2.5",
-      "SizeMb": 1.0,
-      "SizeBytes": 997712,
+      "Version": "2.2.0",
+      "SizeMb": 0.8,
+      "SizeBytes": 797450,
       "ShortDesc": "Приведенная броня цели, угол встречи и точный расчет шанса пробития.",
       "FullDesc": "Динамически рассчитывает угол встречи снаряда с броней танка противника с учетом нормализации и рикошета прямо в бою. Показывает точную приведенную толщину брони.",
       "Features": [
@@ -1658,12 +1709,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.5.mtmod",
-          "Path": "povar/povarmods.ap_calculator_1.2.5.mtmod",
+          "Src": "files/mods/povar/povarmods.ap_calculator_2.2.0.mtmod",
+          "Path": "povar/povarmods.ap_calculator_2.2.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "5d7a142fa711812fb2ce8deab612772fe8948b7f1fee28a9b51e9eccd0a19cba",
-          "Size": 997712
+          "Sha256": "d591c3505704f132bf1c011f1c9f740ed9ba340cdaa3eecfde03cc4021e2604a",
+          "Size": 797450
         }
       ],
       "Addons": []
@@ -1776,9 +1827,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.44",
+      "Version": "1.0.45",
       "SizeMb": 0.4,
-      "SizeBytes": 381793,
+      "SizeBytes": 383036,
       "ShortDesc": "Всплывающее окно быстрой смены предбоевых инструкций.",
       "FullDesc": "Добавляет удобное окно для быстрой смены и закупки предбоевых инструкций, модернизаций и оборудования в один клик без долгих переходов по меню ангара.",
       "Features": [
@@ -1814,12 +1865,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.directiveshelper_1.0.44.mtmod",
-          "Path": "povar/povarmods.directiveshelper_1.0.44.mtmod",
+          "Src": "files/mods/povar/povarmods.directiveshelper_1.0.45.mtmod",
+          "Path": "povar/povarmods.directiveshelper_1.0.45.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "76624c2ce60cfc6fafb30c1f0d963c2570ecd7455e0a9676fca053add2e44a3d",
-          "Size": 381793
+          "Sha256": "4ab87e195ba032758923d2235ff63920de365c0cb0fe61e59b1acf3af2119d3c",
+          "Size": 383036
         }
       ],
       "Addons": []
