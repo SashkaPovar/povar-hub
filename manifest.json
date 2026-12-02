@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-02 15:06",
+  "UpdatedAt": "2026-12-02 15:10",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,7 +14,7 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "ee2c4910d64066ffc1278c1d32d7f9dbd80b6b0f37f3e77c959301d269faccf1",
+    "Sha256": "b0fa28ba985c74902f74e2946e93f5056f4be14028a9026e81d0c76840cfaf6b",
     "Size": 809984,
     "Date": "02.12.2026",
     "Changelog": [
@@ -1910,7 +1910,7 @@
       "IsVideoTeam": false,
       "VideoTeamOnly": false,
       "ScreenshotUrl": "screenshots/foliage_customizer.jpg",
-      "ScreenshotSha256": "c682cb50607e4405e03475c58c61b467681d93fda72a6ac95bf320755b8350d5",
+      "ScreenshotSha256": "b33c8dc0f9c239970bf2137a7f2584474ed253103d745fae7eedfb02ba70332f",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -3160,11 +3160,11 @@
   ],
   "News": [
     {
-      "Title": "Povar Hub 1.1.0  — Облачные обновления и самообновление хаба",
       "Id": "1.47.00",
       "Version": "1.1.0",
       "Tag": "РЕЛИЗ ХАБА",
       "Date": "2 декабря 2026",
+      "Title": "Povar Hub 1.1.0  — Облачные обновления и самообновление хаба",
       "Summary": "Полный переход на облачную доставку модификаций.",
       "Changes": [
         "Добавлено автоматическое скачивание модов, библиотек API и конфигов напрямую из облачного репозитория.",
