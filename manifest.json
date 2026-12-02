@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-02 08:36",
+  "UpdatedAt": "2026-12-02 08:42",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,7 +14,7 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "4acd0371b26e097df39c92320ae4316a73394be4438e94005c1fae3f5d38a088",
+    "Sha256": "8650ed35b8da71e6eee53f54ac63735b9f9aba41dc6887e452908b53d03cf732",
     "Size": 802304,
     "Date": "2 декабря 2026",
     "Changelog": [
@@ -564,6 +564,61 @@
     }
   ],
   "Mods": [
+    {
+      "Id": "marks_mastery",
+      "Name": "Мод на отметки",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "stats",
+      "CategoryName": "Статистика",
+      "Version": "1.2.0",
+      "SizeMb": 11.6,
+      "SizeBytes": 12211839,
+      "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
+      "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по 50 картам, личные рекорды и музей 3-х отметок.",
+      "Features": [
+        "Точный трекер отметок на стволах и знаков классности в бою и ангаре",
+        "Подробная сессионная статистика и личные рекорды",
+        "Аналитика эффективности по 50 игровым картам",
+        "Музей 3-х отметок для вашей коллекции техники",
+        "Современный интерфейс, адаптированный под Мир танков 1.47+"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [
+        "1.2.0: Релиз для Мир танков 1.47+: отметки, мастерство, сессия, аналитика 50 карт, рекорды и музей 3-х отметок."
+      ],
+      "Requires": [
+        "openwg_gameface"
+      ],
+      "CleanPatterns": [
+        "povar/*povarmods.marks*.mtmod",
+        "povar/*marks_mastery*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/marks_mastery.jpg",
+      "ScreenshotSha256": "85d5e0a3a32e3a337e526f8c9c0c8b91fbba2a764195f8389e8b126bee067867",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.marks_1.2.0.mtmod",
+          "Path": "povar/povarmods.marks_1.2.0.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "d21376ef6671fd5fb59d427509be58d7760e606a09c6f3ffedca607a0adda8f4",
+          "Size": 12211839
+        }
+      ],
+      "Addons": []
+    },
     {
       "Id": "missions_cards_ui",
       "Name": "Карточки боевых задач",
@@ -3046,61 +3101,6 @@
           "KeepUserCopy": false,
           "Sha256": "39429675474111cb8785e94c23168d880be9680102057bcd8b3a1e82e743e55c",
           "Size": 70496
-        }
-      ],
-      "Addons": []
-    },
-    {
-      "Id": "marks_mastery",
-      "Name": "Отметки и мастерство (Marks & Mastery)",
-      "Author": "PovarMods",
-      "IsPovar": true,
-      "Category": "stats",
-      "CategoryName": "Статистика",
-      "Version": "1.2.0",
-      "SizeMb": 11.6,
-      "SizeBytes": 12211839,
-      "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
-      "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по 50 картам, личные рекорды и музей 3-х отметок.",
-      "Features": [
-        "Точный трекер отметок на стволах и знаков классности в бою и ангаре",
-        "Подробная сессионная статистика и личные рекорды",
-        "Аналитика эффективности по 50 игровым картам",
-        "Музей 3-х отметок для вашей коллекции техники",
-        "Современный интерфейс, адаптированный под Мир танков 1.47+"
-      ],
-      "AuthorUrl": "https://t.me/povar_mods",
-      "Changelog": [
-        "1.2.0: Релиз для Мир танков 1.47+: отметки, мастерство, сессия, аналитика 50 карт, рекорды и музей 3-х отметок."
-      ],
-      "Requires": [
-        "openwg_gameface"
-      ],
-      "CleanPatterns": [
-        "povar/*povarmods.marks*.mtmod",
-        "povar/*marks_mastery*.mtmod"
-      ],
-      "Conflicts": [],
-      "IsNew": true,
-      "IsBroken": false,
-      "BrokenReason": "",
-      "IsVideoTeam": false,
-      "VideoTeamOnly": false,
-      "ScreenshotUrl": "screenshots/marks_mastery.jpg",
-      "ScreenshotSha256": "85d5e0a3a32e3a337e526f8c9c0c8b91fbba2a764195f8389e8b126bee067867",
-      "Hidden": false,
-      "BadgeText": "",
-      "BadgeColor": "#F97316",
-      "HideSize": false,
-      "ExtraNote": "",
-      "Files": [
-        {
-          "Src": "files/mods/povar/povarmods.marks_1.2.0.mtmod",
-          "Path": "povar/povarmods.marks_1.2.0.mtmod",
-          "Target": "mods",
-          "KeepUserCopy": false,
-          "Sha256": "d21376ef6671fd5fb59d427509be58d7760e606a09c6f3ffedca607a0adda8f4",
-          "Size": 12211839
         }
       ],
       "Addons": []
