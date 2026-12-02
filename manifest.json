@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-02 12:54",
+  "UpdatedAt": "2026-12-02 12:56",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,7 +14,7 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "d328dfd69e207b87a48718d4fd92aea553d41ce99aa0f0d21ea30f867ff86b50",
+    "Sha256": "9256ac6751f5d05e6968b9b9a6f8911e05c66869cb24f6c90456c471de24346c",
     "Size": 810496,
     "Date": "02.12.2026",
     "Changelog": [
@@ -572,9 +572,9 @@
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "1.2.3",
+      "Version": "1.2.5",
       "SizeMb": 11.7,
-      "SizeBytes": 12226008,
+      "SizeBytes": 12229783,
       "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
       "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по 50 картам, личные рекорды и музей 3-х отметок.",
       "Features": [
@@ -610,12 +610,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.marks_1.2.3.mtmod",
-          "Path": "povar/povarmods.marks_1.2.3.mtmod",
+          "Src": "files/mods/povar/povarmods.marks_1.2.5.mtmod",
+          "Path": "povar/povarmods.marks_1.2.5.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "7fc7dde95739954f78d3a90f56ca8208aff8899b283e6b4986ffe9ebdc4e0951",
-          "Size": 12226008
+          "Sha256": "1a82858b9134a22dc3287b5d5dc194f0bf49b2d5bf3b188656e4079d1be8aeaa",
+          "Size": 12229783
         }
       ],
       "Addons": []
