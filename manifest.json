@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-04 20:09",
+  "UpdatedAt": "2026-12-06 08:15",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -10,18 +10,18 @@
     "https://cdn.jsdelivr.net/gh/SashkaPovar/povar-hub@main/"
   ],
   "Hub": {
-    "Version": "1.1.1",
+    "Version": "1.1.2",
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "5e59150cb3cea5a5594e4d27693fec26ecab6339dfea72a3e43998e90e2842f6",
-    "Size": 811008,
-    "Date": "02.12.2026",
+    "Sha256": "bccaf19071a616ebb06c6c928675e136796d0268de58e4c5aab3eb71d48e4041",
+    "Size": 826880,
+    "Date": "06.12.2026",
     "Changelog": [
-      "Надёжная рекурсивная очистка старых версий модов во всех подпапках mods/<версия>",
-      "Физическая проверка блокировки файлов при запущенной игре (защита от дубликатов модов)",
-      "Умный перенос модов при выходе нового патча (включая сторонние моды и res_mods)",
-      "Поддержка дополнительных пакетов (выбор 3D-ангаров), меток конфликтов и предупреждения Gameface"
+      "Прокачанный сборщик диагностики: чтение логов даже при запущенной игре, xvm.log, win64/cef.log, cohtml.log, mods/logs и дерево res_mods",
+      "Автоматическая выжимка ошибок и Traceback из python.log (python_errors_summary.txt) и список сторонних .mtmod",
+      "Умный фильтр mods/configs (только текстовые конфиги до 2 МБ — кэши больше не раздувают архив)",
+      "Расширенный отчёт diagnostic_info.txt: установленные 3D-ангары, разрешение и DPI экрана, свободное место, процессы и краш-дампы"
     ]
   },
   "Libraries": [
@@ -1000,8 +1000,7 @@
       "AuthorUrl": "https://t.me/povar_mods",
       "Changelog": [],
       "Requires": [
-        "openwg_fixes",
-        "openwg_gameface"
+        "openwg_fixes"
       ],
       "CleanPatterns": [
         "povar/*onslaught*.mtmod",
@@ -2610,6 +2609,163 @@
       "Addons": []
     },
     {
+      "Id": "style_filters",
+      "Name": "Дополнительные фильтры стилей",
+      "Author": "Panikaxa",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.2.3",
+      "SizeMb": 0.2,
+      "SizeBytes": 235003,
+      "ShortDesc": "Удобный поиск и сортировка камуфляжей и 2D/3D стилей во внешнем виде.",
+      "FullDesc": "Добавляет категории (историчные, неисторичные, готовые 3D-стили, арендованные элементы) в меню кастомизации техники.",
+      "Features": [
+        "Фильтрация по историчности и типу камуфляжа",
+        "Разделение на постоянные и временные (арендные) стили",
+        "Быстрый поиск по названию стиля"
+      ],
+      "AuthorUrl": "https://koreanrandom.com/forum/topic/85257-%D0%BB%D0%B5%D1%81%D1%82%D0%B0-14500-wot-2213-extra-style-filters-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D1%8B-%D1%81%D1%82%D0%B8%D0%BB%D0%B5%D0%B9/",
+      "Changelog": [],
+      "Requires": [
+        "openwg_gameface"
+      ],
+      "CleanPatterns": [
+        "*extra_style_filters*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": false,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/style_filters.jpg",
+      "ScreenshotSha256": "e01ea8b0e603fc66470bda5875738aeca7bf3fc83c519da37b68fe8585ff9517",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/panikaxa.lesta.extra_style_filters_1.2.3.mtmod",
+          "Path": "panikaxa.lesta.extra_style_filters_1.2.3.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "e7f2ec0ce66595c12afcecc18fc9a6b393351489b43df5d949f931e1e5708cf1",
+          "Size": 235003
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "lesta_carousel_sorter",
+      "Name": "Сортировка карусели танков",
+      "Author": "Panikaxa",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.0.7",
+      "SizeMb": 0.7,
+      "SizeBytes": 780918,
+      "ShortDesc": "Сортировки танков по нескольким параметрам",
+      "FullDesc": "Данный мод добавляет возможность сортировки танков по нескольким параметрам.\r\n\r\nТакже в данном моде реализовано быстрое перемещение к началу, либо концу карусели нажатием правой кнопкой мыши по стрелкам, находящимся справа и слева от карусели.\r\n\r\nВыпадающий список можно переместить в любое место на каруселью танков, зажав левую кнопку мышки на надписи \"Сортировка\".",
+      "Features": [
+        "Сортировка по уровню;",
+        "Сортировка по среднему урону;",
+        "Сортировка по проценту побед;",
+        "Сортировка по  по количеству боёв;",
+        "Сортировка по знакам классности."
+      ],
+      "AuthorUrl": "https://github.com/Panikaxa/lesta/tree/master/carousel_sorter",
+      "Changelog": [],
+      "Requires": [],
+      "CleanPatterns": [
+        "*panikaxa.lesta.carousel_sorter*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/lesta_carousel_sorter.jpg",
+      "ScreenshotSha256": "a4d07b50f71a267bc2a594c8251574e4b899807c00ae0b10edbe494522af2069",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/panikaxa.lesta.carousel_sorter_1.0.7.mtmod",
+          "Path": "panikaxa.lesta.carousel_sorter_1.0.7.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "da793660ddd3b73ce4be40106a391a807e7b3bc834f3b44cb080e239bda27bce",
+          "Size": 780918
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "lesta_extra_tank_filters",
+      "Name": "Дополнительные фильтры танков",
+      "Author": "Panikaxa",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.6.0",
+      "SizeMb": 0.6,
+      "SizeBytes": 657766,
+      "ShortDesc": "Позволяет создавать плейлисты с танками",
+      "FullDesc": "Дополнительные фильтры танков позволяет создавать плейлисты с танками, а также дополняет фильтры танков следующими фильтрами:\r\n\r\nпо наличию 3D стилей и уникальных стилей, привязанных к танку,\r\nтанки, которые приносят больше серебра за бой,\r\nтанки, которые имеют льготный уровень боев,\r\nпо состоянию полевой модернизации,\r\nпо наличию экипажа на танках,\r\nпо знакам классности,\r\nпо отметкам на стволе,\r\nтолько арендные и тестовые танки.",
+      "Features": [
+        "По наличию 3D стилей и уникальных стилей, привязанных к танку;",
+        "Танки, которые приносят больше серебра за бой;",
+        "Танки, которые имеют льготный уровень боев;",
+        "По состоянию полевой модернизации;",
+        "По наличию экипажа на танках;",
+        "По знакам классности;",
+        "По отметкам на стволе;",
+        "Только арендные и тестовые танки."
+      ],
+      "AuthorUrl": "https://forum.tanki.su/topic/2208715-14700-extra-tank-filters-%D0%BF%D0%BB%D0%B5%D0%B9%D0%BB%D0%B8%D1%81%D1%82%D1%8B-%D0%B4%D0%BB%D1%8F-%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2-%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BA%D0%B0%D1%80%D1%83%D1%81%D0%B5%D0%BB%D0%B8/",
+      "Changelog": [],
+      "Requires": [
+        "openwg_gameface"
+      ],
+      "CleanPatterns": [
+        "*panikaxa.lesta.extra_tank_filters*.mtmod"
+      ],
+      "Conflicts": [
+        "bandenere_playlists"
+      ],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/lesta_extra_tank_filters.jpg",
+      "ScreenshotSha256": "55221d73597052432e1302d10b38889537e642c8bf63562818932b5f4b93a5fe",
+      "Hidden": true,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/panikaxa.lesta.extra_tank_filters_1.6.0.mtmod",
+          "Path": "panikaxa.lesta.extra_tank_filters_1.6.0.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "0a7b49d39edde98b985cdaf90ec5efe8ca91258b75982aa660d3e4b7eef89376",
+          "Size": 657766
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "gun_constraints",
       "Name": "Углы горизонтальной наводки (УГН)",
       "Author": "Phantasm",
@@ -2706,106 +2862,6 @@
       "Addons": []
     },
     {
-      "Id": "control_settings",
-      "Name": "Улучшенные настройки управления",
-      "Author": "Nidin",
-      "IsPovar": false,
-      "Category": "hangar",
-      "CategoryName": "Ангар",
-      "Version": "1.0.12",
-      "SizeMb": 0.1,
-      "SizeBytes": 29086,
-      "ShortDesc": "Дополнительные опции мыши, чувствительности и привязки клавиш.",
-      "FullDesc": "Расширяет стандартное меню настроек игры, позволяя тонко калибровать чувствительность в снайперском режиме и отдельные комбинации клавиш.",
-      "Features": [
-        "Раздельная настройка чувствительности мыши для каждого зума",
-        "Кастомная кривая ускорения курсора",
-        "Привязка дополнительных кнопок мыши и макросов"
-      ],
-      "AuthorUrl": "https://github.com/xNIDINx/improved-control-settings",
-      "Changelog": [],
-      "Requires": [
-        "modssettingsapi"
-      ],
-      "CleanPatterns": [
-        "*improved_control_settings*.mtmod"
-      ],
-      "Conflicts": [],
-      "IsNew": false,
-      "IsBroken": false,
-      "BrokenReason": "",
-      "IsVideoTeam": false,
-      "VideoTeamOnly": false,
-      "ScreenshotUrl": "screenshots/control_settings.jpg",
-      "ScreenshotSha256": "41f1a5bd1d69452f696bda294cbaaaba6a37523b9cb7442c7bc81408f6548bcf",
-      "Hidden": false,
-      "BadgeText": "",
-      "BadgeColor": "#F97316",
-      "HideSize": false,
-      "ExtraNote": "",
-      "Files": [
-        {
-          "Src": "files/mods/nidin.improved_control_settings_1.0.12.mtmod",
-          "Path": "nidin.improved_control_settings_1.0.12.mtmod",
-          "Target": "mods",
-          "KeepUserCopy": false,
-          "Sha256": "7378695bebf5aa25361bac955065e6010635ed029e32b1853fac401b774b45c9",
-          "Size": 29086
-        }
-      ],
-      "Addons": []
-    },
-    {
-      "Id": "style_filters",
-      "Name": "Дополнительные фильтры стилей",
-      "Author": "Panikaxa",
-      "IsPovar": false,
-      "Category": "hangar",
-      "CategoryName": "Ангар",
-      "Version": "1.2.3",
-      "SizeMb": 0.2,
-      "SizeBytes": 235003,
-      "ShortDesc": "Удобный поиск и сортировка камуфляжей и 2D/3D стилей во внешнем виде.",
-      "FullDesc": "Добавляет категории (историчные, неисторичные, готовые 3D-стили, арендованные элементы) в меню кастомизации техники.",
-      "Features": [
-        "Фильтрация по историчности и типу камуфляжа",
-        "Разделение на постоянные и временные (арендные) стили",
-        "Быстрый поиск по названию стиля"
-      ],
-      "AuthorUrl": "https://koreanrandom.com/forum/topic/85257-%D0%BB%D0%B5%D1%81%D1%82%D0%B0-14500-wot-2213-extra-style-filters-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D1%8B-%D1%81%D1%82%D0%B8%D0%BB%D0%B5%D0%B9/",
-      "Changelog": [],
-      "Requires": [
-        "openwg_gameface"
-      ],
-      "CleanPatterns": [
-        "*extra_style_filters*.mtmod"
-      ],
-      "Conflicts": [],
-      "IsNew": false,
-      "IsBroken": false,
-      "BrokenReason": "",
-      "IsVideoTeam": false,
-      "VideoTeamOnly": false,
-      "ScreenshotUrl": "screenshots/style_filters.jpg",
-      "ScreenshotSha256": "e01ea8b0e603fc66470bda5875738aeca7bf3fc83c519da37b68fe8585ff9517",
-      "Hidden": false,
-      "BadgeText": "",
-      "BadgeColor": "#F97316",
-      "HideSize": false,
-      "ExtraNote": "",
-      "Files": [
-        {
-          "Src": "files/mods/panikaxa.lesta.extra_style_filters_1.2.3.mtmod",
-          "Path": "panikaxa.lesta.extra_style_filters_1.2.3.mtmod",
-          "Target": "mods",
-          "KeepUserCopy": false,
-          "Sha256": "e7f2ec0ce66595c12afcecc18fc9a6b393351489b43df5d949f931e1e5708cf1",
-          "Size": 235003
-        }
-      ],
-      "Addons": []
-    },
-    {
       "Id": "responsive_reticle",
       "Name": "Отзывчивый прицел",
       "Author": "Pruszko",
@@ -2849,57 +2905,6 @@
           "KeepUserCopy": false,
           "Sha256": "97586a5ecaa389a130e48fdef1c32985527de152e312725737d78e73a3156ddd",
           "Size": 21338
-        }
-      ],
-      "Addons": []
-    },
-    {
-      "Id": "server_list",
-      "Name": "Улучшенный список серверов",
-      "Author": "Nidin",
-      "IsPovar": false,
-      "Category": "hangar",
-      "CategoryName": "Ангар",
-      "Version": "1.0.2",
-      "SizeMb": 0.2,
-      "SizeBytes": 191551,
-      "ShortDesc": "Отображение пинга и онлайна RU-кластеров прямо в ангаре.",
-      "FullDesc": "Показывает актуальный пинг и численность игроков на всех серверах Lesta прямо в выпадающем меню выбора сервера.",
-      "Features": [
-        "Актуальный пинг до серверов прямо в окне ангара",
-        "Количество игроков онлайн на каждом сервере",
-        "Цветовая индикация качества связи"
-      ],
-      "AuthorUrl": "https://github.com/xNIDINx/improved-server-list",
-      "Changelog": [],
-      "Requires": [
-        "modssettingsapi",
-        "modslistapi"
-      ],
-      "CleanPatterns": [
-        "*improved_server_list*.mtmod"
-      ],
-      "Conflicts": [],
-      "IsNew": false,
-      "IsBroken": false,
-      "BrokenReason": "",
-      "IsVideoTeam": false,
-      "VideoTeamOnly": false,
-      "ScreenshotUrl": "screenshots/server_list.jpg",
-      "ScreenshotSha256": "f03ac75a2b946af0650407d523178d48cc2ace7a217ff6e722fdeb7eeb4f00ef",
-      "Hidden": false,
-      "BadgeText": "",
-      "BadgeColor": "#F97316",
-      "HideSize": false,
-      "ExtraNote": "",
-      "Files": [
-        {
-          "Src": "files/mods/nidin.improved_server_list_1.0.2.mtmod",
-          "Path": "nidin.improved_server_list_1.0.2.mtmod",
-          "Target": "mods",
-          "KeepUserCopy": false,
-          "Sha256": "8761e264762cc8676667c607369a3263ac7ca4bb3d0f84c7b8714c8dad71d199",
-          "Size": 191551
         }
       ],
       "Addons": []
@@ -3027,7 +3032,9 @@
       "CleanPatterns": [
         "*bandenere.playlists*.mtmod"
       ],
-      "Conflicts": [],
+      "Conflicts": [
+        "lesta_extra_tank_filters"
+      ],
       "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
@@ -3110,9 +3117,110 @@
       "Addons": []
     },
     {
+      "Id": "server_list",
+      "Name": "Улучшенный список серверов",
+      "Author": "Nidin",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.0.2",
+      "SizeMb": 0.2,
+      "SizeBytes": 191551,
+      "ShortDesc": "Отображение пинга и онлайна RU-кластеров прямо в ангаре.",
+      "FullDesc": "Показывает актуальный пинг и численность игроков на всех серверах Lesta прямо в выпадающем меню выбора сервера.",
+      "Features": [
+        "Актуальный пинг до серверов прямо в окне ангара",
+        "Количество игроков онлайн на каждом сервере",
+        "Цветовая индикация качества связи"
+      ],
+      "AuthorUrl": "https://github.com/xNIDINx/improved-server-list",
+      "Changelog": [],
+      "Requires": [
+        "modssettingsapi",
+        "modslistapi"
+      ],
+      "CleanPatterns": [
+        "*improved_server_list*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": false,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/server_list.jpg",
+      "ScreenshotSha256": "f03ac75a2b946af0650407d523178d48cc2ace7a217ff6e722fdeb7eeb4f00ef",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/nidin.improved_server_list_1.0.2.mtmod",
+          "Path": "nidin.improved_server_list_1.0.2.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "8761e264762cc8676667c607369a3263ac7ca4bb3d0f84c7b8714c8dad71d199",
+          "Size": 191551
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "control_settings",
+      "Name": "Улучшенные настройки управления",
+      "Author": "Nidin",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "1.0.12",
+      "SizeMb": 0.1,
+      "SizeBytes": 29086,
+      "ShortDesc": "Дополнительные опции мыши, чувствительности и привязки клавиш.",
+      "FullDesc": "Расширяет стандартное меню настроек игры, позволяя тонко калибровать чувствительность в снайперском режиме и отдельные комбинации клавиш.",
+      "Features": [
+        "Раздельная настройка чувствительности мыши для каждого зума",
+        "Кастомная кривая ускорения курсора",
+        "Привязка дополнительных кнопок мыши и макросов"
+      ],
+      "AuthorUrl": "https://github.com/xNIDINx/improved-control-settings",
+      "Changelog": [],
+      "Requires": [
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "*improved_control_settings*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": false,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/control_settings.jpg",
+      "ScreenshotSha256": "41f1a5bd1d69452f696bda294cbaaaba6a37523b9cb7442c7bc81408f6548bcf",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/nidin.improved_control_settings_1.0.12.mtmod",
+          "Path": "nidin.improved_control_settings_1.0.12.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "7378695bebf5aa25361bac955065e6010635ed029e32b1853fac401b774b45c9",
+          "Size": 29086
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "crew_match",
       "Name": "Подбор экипажа",
-      "Author": "nidin",
+      "Author": "Nidin",
       "IsPovar": false,
       "Category": "hangar",
       "CategoryName": "Ангар",
@@ -3137,7 +3245,7 @@
         "nidin/*crew_match*.mtmod"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
@@ -3163,6 +3271,18 @@
     }
   ],
   "News": [
+    {
+      "Id": "1.47.0",
+      "Version": "1.47.0",
+      "Tag": "ОБНОВЛЕНИЕ",
+      "Date": "5 декабря 2026",
+      "Title": "Добавление новых модификаций",
+      "Summary": "Добавлен для \"Сортировка карусели танков\" и \"Дополнительные фильтры танков\" от Panikaxa",
+      "Changes": [
+        "Мод Extra Tank Filters - позволяет создавать плейлисты с танками, а также дополняет фильтры танков новыми фильтрами (для работоспособности мода требуется мод net.openwg.gameface).",
+        "Сортировка карусели танков - Данный мод добавляет возможность сортировки танков по определенным параметрам. В данном моде реализовано быстрое перемещение к началу, либо концу карусели нажатием правой кнопкой мыши по стрелкам, находящимся справа и слева от карусели"
+      ]
+    },
     {
       "Id": "1.47.0",
       "Version": "1.47.0",
