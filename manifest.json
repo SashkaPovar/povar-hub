@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-06 09:45",
+  "UpdatedAt": "2026-12-06 16:00",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,7 +14,7 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "db66e6b251e5b4298f620c0e1a8c59303246bc84a99d40ea36c7fa4bd871a995",
+    "Sha256": "565d25aca5e52917858e04716643f1b037a58cfed6269cc1ac09e0645c775bf2",
     "Size": 826880,
     "Date": "06.12.2026",
     "Changelog": [
@@ -988,7 +988,7 @@
       "CategoryName": "Статистика",
       "Version": "",
       "SizeMb": 3.7,
-      "SizeBytes": 3917690,
+      "SizeBytes": 3917716,
       "ShortDesc": "Единый комплексный мод соревновательного режима «Натиск».",
       "FullDesc": "Содержит внутри себя полную аналитику режима Натиск (очки престижа, графики, сессии), коллектор матчей и пропуск отсчета в реплеях. Включает пакеты веб-интерфейса OpenWG.",
       "Features": [
@@ -1033,8 +1033,8 @@
           "Path": "povar/povarmods.onslaught.pack.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "500c1b16a92c71c3ddc6a4b1cd2bb03f265e8fceb7f9da1d2d7a2b928b3cd750",
-          "Size": 3916044
+          "Sha256": "6b73dfd146cbd1ff7311e6a1714166ea8270df120ba27ff92b29070a4e0ab10e",
+          "Size": 3916070
         },
         {
           "Src": "files/configs/povar/ofsw/settings.json",
