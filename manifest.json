@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-07 13:47",
+  "UpdatedAt": "2026-12-09 10:45",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -10,18 +10,17 @@
     "https://cdn.jsdelivr.net/gh/SashkaPovar/povar-hub@main/"
   ],
   "Hub": {
-    "Version": "1.1.2",
+    "Version": "1.1.3",
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "dd5b00c6dffa5cc5bb054a82f1542ec74ccaa2ff724819f36cc5c2316ed4f52c",
-    "Size": 827904,
-    "Date": "06.12.2026",
+    "Sha256": "b441cca171062011d9ca2fe3213c8746499ce3a04f946d99d4e5916ab3173ac2",
+    "Size": 828416,
+    "Date": "09.12.2026",
     "Changelog": [
+      "Кнопка «Играть» теперь запускает клиент через лаунчер Lesta Game Center (lgc_api.exe --open), чтобы корректно проходила авторизация на сервере",
       "Прокачанный сборщик диагностики: чтение логов даже при запущенной игре, xvm.log, win64/cef.log, cohtml.log, mods/logs и дерево res_mods",
-      "Автоматическая выжимка ошибок и Traceback из python.log (python_errors_summary.txt) и список сторонних .mtmod",
-      "Умный фильтр mods/configs (только текстовые конфиги до 2 МБ — кэши больше не раздувают архив)",
-      "Расширенный отчёт diagnostic_info.txt: установленные 3D-ангары, разрешение и DPI экрана, свободное место, процессы и краш-дампы"
+      "Автоматическая выжимка ошибок и Traceback из python.log (python_errors_summary.txt) и список сторонних .mtmod"
     ]
   },
   "Libraries": [
