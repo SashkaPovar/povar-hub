@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-12 13:44",
+  "UpdatedAt": "2026-12-12 16:34",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -1725,9 +1725,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "2.2.0",
-      "SizeMb": 0.8,
-      "SizeBytes": 797450,
+      "Version": "1.2.6",
+      "SizeMb": 1.0,
+      "SizeBytes": 999502,
       "ShortDesc": "Приведенная броня цели, угол встречи и точный расчет шанса пробития.",
       "FullDesc": "Динамически рассчитывает угол встречи снаряда с броней танка противника с учетом нормализации и рикошета прямо в бою. Показывает точную приведенную толщину брони.",
       "Features": [
@@ -1762,12 +1762,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.ap_calculator_2.2.0.mtmod",
-          "Path": "povar/povarmods.ap_calculator_2.2.0.mtmod",
+          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.6.mtmod",
+          "Path": "povar/povarmods.ap_calculator_1.2.6.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "d591c3505704f132bf1c011f1c9f740ed9ba340cdaa3eecfde03cc4021e2604a",
-          "Size": 797450
+          "Sha256": "36d28cfff4d8babcf60412c1ff43158c387526aedf1c52ea5cbdd4134cb8d502",
+          "Size": 999502
         }
       ],
       "Addons": []
