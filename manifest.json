@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-12 08:59",
+  "UpdatedAt": "2026-12-12 09:26",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -572,8 +572,8 @@
       "Category": "hangar",
       "CategoryName": "Ангар",
       "Version": "3.4.0",
-      "SizeMb": 29.0,
-      "SizeBytes": 30393237,
+      "SizeMb": 28.9,
+      "SizeBytes": 30327121,
       "ShortDesc": "3D-просмотр попаданий в студии и на карте боя, слой брони с баллистикой ±15% и килкам.",
       "FullDesc": "BattleHits 3.0 — полностью переработанный инструмент для анализа выстрелов и брони в ангаре на базе Gameface. Открывается прямо из вкладки «Попадания» в шапке ангара.\n\nПоказывает каждое попадание в 3D-студии или прямо на реальной карте боя с учётом позы башни и ствола, разрушаемых объектов, траектории 8 типов снарядов и точного расчёта приведённой брони по баллистике «Мира танков» (±15%). История боёв хранится в быстрой базе SQLite с разделением по аккаунтам.",
       "Features": [
@@ -611,8 +611,8 @@
           "Path": "povar/povarmods.battlehits_3.4.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "e2e70ef979f6a5f7a0665f84f575d3c3715009b37d8c9c94f38159017f46e6b0",
-          "Size": 30393237
+          "Sha256": "4028d7f13db862a064b66687cbc6c4b1c7477683118dc4bdca68bd6f83ac041d",
+          "Size": 30327121
         }
       ],
       "Addons": []
@@ -754,7 +754,7 @@
         "povar/*missions_cards*.pyc"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
@@ -808,7 +808,7 @@
         "povar/*ears_hp_color*.pyc"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
@@ -852,7 +852,7 @@
         "povar/*povarmods.crew.dismiss.all*.mtmod"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
@@ -896,7 +896,7 @@
         "povar/*povarmods.equip_coin_counter*.mtmod"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
@@ -951,7 +951,7 @@
         "povar/*active_quests*.pyc"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
@@ -1007,7 +1007,7 @@
         "povar/*ammoEquipmentPreset*.pyc"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "IsBroken": false,
       "BrokenReason": "",
       "IsVideoTeam": false,
