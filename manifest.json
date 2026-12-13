@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-13 07:55",
+  "UpdatedAt": "2026-12-13 09:27",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -792,9 +792,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "1.3.0",
+      "Version": "1.3.1",
       "SizeMb": 0.2,
-      "SizeBytes": 261889,
+      "SizeBytes": 259036,
       "ShortDesc": "Камера, направляющие линии и скрываемая панель для съёмки игровых сцен.",
       "FullDesc": "Выстраивайте кадр с помощью направляющих на местности. Панель можно перемещать, масштабировать и скрывать вместе с интерфейсом перед записью.",
       "Features": [
@@ -830,12 +830,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/videoteam_1.3.0.mtmod",
-          "Path": "povar/videoteam_1.3.0.mtmod",
+          "Src": "files/mods/povar/videoteam_1.3.1.mtmod",
+          "Path": "povar/videoteam_1.3.1.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "81a739737f23ae51b3e2867768619f103e1f465311df8c9e4caab859680bd59f",
-          "Size": 261889
+          "Sha256": "fdb18cd53a6c4c090924fca08e8e6fae9a16c7fdd54e8e005b523231e24417ff",
+          "Size": 259036
         }
       ],
       "Addons": []
