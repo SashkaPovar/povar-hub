@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-14 06:35",
+  "UpdatedAt": "2026-12-14 08:26",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -571,9 +571,9 @@
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "1.4.7",
+      "Version": "1.4.8",
       "SizeMb": 11.8,
-      "SizeBytes": 12400840,
+      "SizeBytes": 12400827,
       "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
       "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по 50 картам, личные рекорды и музей 3-х отметок.",
       "Features": [
@@ -613,12 +613,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.marks_1.4.7.mtmod",
-          "Path": "povar/povarmods.marks_1.4.7.mtmod",
+          "Src": "files/mods/povar/povarmods.marks_1.4.8.mtmod",
+          "Path": "povar/povarmods.marks_1.4.8.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "fa798e8839972893e8105a8ace651db8a6b18d3fa0aeb433fc52a1d17d298a2c",
-          "Size": 12400840
+          "Sha256": "f64b8b6798cc7d26d281a0f7d68398faa8c7d1c37101101b0b3b1c558d5b1547",
+          "Size": 12400827
         }
       ],
       "Addons": []
@@ -820,7 +820,7 @@
       "NotifyBroken": true,
       "OfferRestore": true,
       "IsVideoTeam": true,
-      "VideoTeamOnly": false,
+      "VideoTeamOnly": true,
       "ScreenshotUrl": "screenshots/videoteam.png",
       "ScreenshotSha256": "13a5642199acc0e29962d9cc370d1c6d609b61b627ee4ebe80079ef5f425805a",
       "Hidden": false,
