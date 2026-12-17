@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-17 14:11",
+  "UpdatedAt": "2026-12-17 14:42",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -849,7 +849,7 @@
       "CategoryName": "Статистика",
       "Version": "",
       "SizeMb": 7.4,
-      "SizeBytes": 7767931,
+      "SizeBytes": 7768108,
       "ShortDesc": "Единый комплекс модов для соревновательного режима «Натиск».",
       "FullDesc": "Объединяет все ключевые инструменты для «Натиска» в одном пакете: аналитика очков престижа и сессий, индикаторы ролевых навыков (ORSI), предупреждения об артударе и авиаударе (Fire Support Warning), маркеры дымовых зон и пропуск 30-секундного отсчёта в реплеях.",
       "Features": [
@@ -899,8 +899,8 @@
           "Path": "povar/povarmods.onslaught.pack.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "dd631752500313ee69c4ba3d362807f0267ce526eebbfce3f5f233926be35c87",
-          "Size": 7766285
+          "Sha256": "a69edc3c85056d3d020912777b54d5354dd464b906c1260ad24d7fac8a2ed094",
+          "Size": 7766462
         },
         {
           "Src": "files/configs/povar/ofsw/settings.json",
