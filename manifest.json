@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-17 17:10",
+  "UpdatedAt": "2026-12-18 08:59",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -591,9 +591,9 @@
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "1.4.11",
+      "Version": "1.4.13",
       "SizeMb": 11.8,
-      "SizeBytes": 12405356,
+      "SizeBytes": 12407511,
       "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
       "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по картам, личные рекорды и музей 3-х отметок.",
       "Features": [
@@ -633,12 +633,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.marks_1.4.11.mtmod",
-          "Path": "povar/povarmods.marks_1.4.11.mtmod",
+          "Src": "files/mods/povar/povarmods.marks_1.4.13.mtmod",
+          "Path": "povar/povarmods.marks_1.4.13.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "a08d2a393b73e59039ac56bc2db749cebe3a4a86ef0f938b4dd8059a2184c6a5",
-          "Size": 12405356
+          "Sha256": "c4bd2e66726da6f662e57a45952a7721be772972d2f7a9d651f7f2e4c12b48a8",
+          "Size": 12407511
         }
       ],
       "Addons": []
@@ -869,7 +869,7 @@
       "CategoryName": "Статистика",
       "Version": "",
       "SizeMb": 7.4,
-      "SizeBytes": 7762117,
+      "SizeBytes": 7767924,
       "ShortDesc": "Единый комплекс модов для соревновательного режима «Натиск».",
       "FullDesc": "Объединяет все ключевые инструменты для «Натиска» в одном пакете: аналитика очков престижа и сессий, индикаторы ролевых навыков (ORSI), предупреждения об артударе и авиаударе (Fire Support Warning), маркеры дымовых зон и пропуск 30-секундного отсчёта в реплеях.",
       "Features": [
@@ -919,8 +919,8 @@
           "Path": "povar/povarmods.onslaught.pack.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "c9090387ff72cbfa5dc55af7bd0ca217679d30f6c976bcf9956f591ba6a68f1f",
-          "Size": 7760471
+          "Sha256": "521efb72910180a3728085e6b83e219422f5d8325fc5cbd4c2a2e79fdcf2387d",
+          "Size": 7766278
         },
         {
           "Src": "files/configs/povar/ofsw/settings.json",
