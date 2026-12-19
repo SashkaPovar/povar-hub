@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-18 16:19",
+  "UpdatedAt": "2026-12-19 16:39",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -867,9 +867,9 @@
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "",
+      "Version": "4.0.0",
       "SizeMb": 7.4,
-      "SizeBytes": 7765714,
+      "SizeBytes": 7767410,
       "ShortDesc": "Единый комплекс модов для соревновательного режима «Натиск».",
       "FullDesc": "Объединяет все ключевые инструменты для «Натиска» в одном пакете: аналитика очков престижа и сессий, индикаторы ролевых навыков (ORSI), предупреждения об артударе и авиаударе (Fire Support Warning), маркеры дымовых зон и пропуск 30-секундного отсчёта в реплеях.",
       "Features": [
@@ -919,8 +919,8 @@
           "Path": "povar/povarmods.onslaught.pack.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "ebac11d10743ebd857b8126215d6770d29eb586cbd340ba5f72cf0a027282d48",
-          "Size": 7764068
+          "Sha256": "af2cfe41a2f5c64ea880868759bc863b3154593b946d4d33622a91e2321bfa7a",
+          "Size": 7765764
         },
         {
           "Src": "files/configs/povar/ofsw/settings.json",
@@ -1172,9 +1172,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.1",
+      "Version": "1.0.2",
       "SizeMb": 0.1,
-      "SizeBytes": 19717,
+      "SizeBytes": 21099,
       "ShortDesc": "Отображает количество компонентов экспериментального оборудования в шапке ангара.",
       "FullDesc": "Выводит счётчик имеющихся на складе компонентов экспериментального оборудования прямо в верхней панели ангара рядом с основными ресурсами аккаунта, с аккуратным динамическим сдвигом панели личных резервов.",
       "Features": [
@@ -1211,8 +1211,8 @@
           "Path": "povar/povarmods.equip_coin_counter.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "2a7a29dfd9f2b8a13111067ec84575634f8cf1f960e250b5f2893be56a14bb6e",
-          "Size": 19717
+          "Sha256": "a10646f871740c3ca72846e3b67e6d7e2028fc1e3fc983fca1c6e8b4ca0291bd",
+          "Size": 21099
         }
       ],
       "Addons": []
