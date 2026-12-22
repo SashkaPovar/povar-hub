@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-19 16:39",
+  "UpdatedAt": "2026-12-22 10:26",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -585,15 +585,71 @@
   ],
   "Mods": [
     {
+      "Id": "who_is_speaking",
+      "Name": "Кто говорит?",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "battle",
+      "CategoryName": "В бою",
+      "Version": "0.2.5",
+      "SizeMb": 0.1,
+      "SizeBytes": 16649,
+      "ShortDesc": "Подсвечивает говорящего в голосовом чате союзника в ушах команды и кругом на миникарте.",
+      "FullDesc": "Когда союзник говорит в игровом голосовом чате, его строка в списке команды плавно подсвечивается бирюзовым цветом, а вокруг его значка на миникарте сразу появляется бирюзовое кольцо. После окончания речи обе метки плавно исчезают.\n\nРассчитан на Натиск, случайные бои со взводной связью и другие командные режимы со стандартными панелями. Работает строго по событиям штатного голосового чата игры (внешние программы связи не поддерживаются). В реплеях и у наблюдателя мод автоматически отключается.",
+      "Features": [
+        "Плавная бирюзовая подсветка строки говорящего союзника в списке команды (ушах)",
+        "Мгновенное появление бирюзового кольца вокруг значка говорящего на миникарте",
+        "Плавное затухание обеих меток за 1,5 секунды после окончания речи",
+        "Поддержка Натиска, взводной связи в случайных боях и командных режимов",
+        "Автономная работа без OpenWG Gameface и других дополнительных библиотек"
+      ],
+      "AuthorUrl": "",
+      "Changelog": [
+        "v0.2.5 — Релиз мода «Кто говорит»: подсветка говорящего в ушах и на миникарте без зависимости от OpenWG Gameface"
+      ],
+      "Requires": [],
+      "CleanPatterns": [
+        "povar/*who_is_speaking*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/who_is_speaking.jpg",
+      "ScreenshotSha256": "ee2c25c213488bb73b804d483ccbd2245b499a3e429db4c6303825e7219d58be",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.who_is_speaking_0.2.5.mtmod",
+          "Path": "povar/povarmods.who_is_speaking_0.2.5.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "6af4ee87657e6d022d597aee4d0cc97c01cb7b9f28b597a82442e661f77d6489",
+          "Size": 16649
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "marks_mastery",
       "Name": "Мод на отметки/мастеров",
       "Author": "PovarMods",
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "1.4.13",
+      "Version": "1.4.21",
       "SizeMb": 11.8,
-      "SizeBytes": 12407511,
+      "SizeBytes": 12419100,
       "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
       "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по картам, личные рекорды и музей 3-х отметок.",
       "Features": [
@@ -633,12 +689,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.marks_1.4.13.mtmod",
-          "Path": "povar/povarmods.marks_1.4.13.mtmod",
+          "Src": "files/mods/povar/povarmods.marks_1.4.21.mtmod",
+          "Path": "povar/povarmods.marks_1.4.21.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "c4bd2e66726da6f662e57a45952a7721be772972d2f7a9d651f7f2e4c12b48a8",
-          "Size": 12407511
+          "Sha256": "4a988f4cec35b65415bca9786ca5cf4efc9e7620cdedf33b6c7174bdb7d2db8f",
+          "Size": 12419100
         }
       ],
       "Addons": []
@@ -869,7 +925,7 @@
       "CategoryName": "Статистика",
       "Version": "4.0.0",
       "SizeMb": 7.4,
-      "SizeBytes": 7767410,
+      "SizeBytes": 7807530,
       "ShortDesc": "Единый комплекс модов для соревновательного режима «Натиск».",
       "FullDesc": "Объединяет все ключевые инструменты для «Натиска» в одном пакете: аналитика очков престижа и сессий, индикаторы ролевых навыков (ORSI), предупреждения об артударе и авиаударе (Fire Support Warning), маркеры дымовых зон и пропуск 30-секундного отсчёта в реплеях.",
       "Features": [
@@ -919,8 +975,8 @@
           "Path": "povar/povarmods.onslaught.pack.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "af2cfe41a2f5c64ea880868759bc863b3154593b946d4d33622a91e2321bfa7a",
-          "Size": 7765764
+          "Sha256": "c8287086a1409292d833e5e710ff0338f5cc1c04ccb568889bd5150a94a81204",
+          "Size": 7805884
         },
         {
           "Src": "files/configs/povar/ofsw/settings.json",
@@ -1572,9 +1628,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.2",
+      "Version": "1.0.3",
       "SizeMb": 0.1,
-      "SizeBytes": 18993,
+      "SizeBytes": 23118,
       "ShortDesc": "Уведомление в ангаре о неполученной суточной награде.",
       "FullDesc": "Проверяет статус отметки в ежедневном табель-календаре Lesta и вежливо напоминает забрать суточный подарок при входе в игру.",
       "Features": [
@@ -1611,12 +1667,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.daily.checkin.helper_1.0.2.mtmod",
-          "Path": "povar/povarmods.daily.checkin.helper_1.0.2.mtmod",
+          "Src": "files/mods/povar/povarmods.daily.checkin.helper_1.0.3.mtmod",
+          "Path": "povar/povarmods.daily.checkin.helper_1.0.3.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "16685faadbf1c234efb0eccd89a1affc46ad5facc06f77ac427baaf123067062",
-          "Size": 18732
+          "Sha256": "f6b5cddfb5991a76baef0c5c5f56ba5b50756940097c71550d16293a90fcce79",
+          "Size": 22857
         },
         {
           "Src": "files/configs/daily_checkin_helper/settings.json",
@@ -1924,9 +1980,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.9.8",
+      "Version": "2.0.0",
       "SizeMb": 0.4,
-      "SizeBytes": 385605,
+      "SizeBytes": 387109,
       "ShortDesc": "Интерактивный 3D-инспектор бронирования в ангаре с живой баллистикой (аналог tanks.gg).",
       "FullDesc": "Встраивает кнопку «Броня» прямо в верхнюю панель ангара и открывает интерактивный 3D-инспектор бронирования с аппаратным GPU-шейдером. Позволяет выбрать орудие и снаряд любого противника, навести курсор на любую точку брони и сразу увидеть приведённую толщину и шанс пробития.",
       "Features": [
@@ -1965,12 +2021,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.armor_inspector_1.9.8.mtmod",
-          "Path": "povar/povarmods.armor_inspector_1.9.8.mtmod",
+          "Src": "files/mods/povar/povarmods.armor_inspector_2.0.0.mtmod",
+          "Path": "povar/povarmods.armor_inspector_2.0.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "c5df01825462c96606f3d1dc5d2403379803978821435ebdd9b59736b29b7210",
-          "Size": 385605
+          "Sha256": "cabd3745ecc0a33ad792c79959f7b024b91c335d34bdcb88b61885158efa3830",
+          "Size": 387109
         }
       ],
       "Addons": []
@@ -1982,9 +2038,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "1.2.6",
+      "Version": "1.2.8",
       "SizeMb": 1.0,
-      "SizeBytes": 999502,
+      "SizeBytes": 1000794,
       "ShortDesc": "Приведенная броня цели, угол встречи и точный расчет шанса пробития.",
       "FullDesc": "Динамически рассчитывает угол встречи снаряда с броней танка противника с учетом нормализации и рикошета прямо в бою. Показывает точную приведенную толщину брони.",
       "Features": [
@@ -2023,12 +2079,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.6.mtmod",
-          "Path": "povar/povarmods.ap_calculator_1.2.6.mtmod",
+          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.8.mtmod",
+          "Path": "povar/povarmods.ap_calculator_1.2.8.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "36d28cfff4d8babcf60412c1ff43158c387526aedf1c52ea5cbdd4134cb8d502",
-          "Size": 999502
+          "Sha256": "e7414185656cb344a0d9b703da95303aec9f4e88a0b381938b18fb4211db9065",
+          "Size": 1000794
         }
       ],
       "Addons": []
