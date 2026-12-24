@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-24 18:03",
+  "UpdatedAt": "2026-12-24 22:25",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -585,15 +585,74 @@
   ],
   "Mods": [
     {
+      "Id": "extended_blacklist_friends",
+      "Name": "Расширение \"черного списка\" и списка друзей",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "0.1.4",
+      "SizeMb": 0.1,
+      "SizeBytes": 59824,
+      "ShortDesc": "Снимает стандартные лимиты друзей (300) и ЧС (1000), защищает от вылетов при большом ЧС и умеет безопасно его очищать.",
+      "FullDesc": "Позволяет расширить стандартные лимиты списка друзей и чёрного списка в «Мире танков» через настройки ModsSettingsAPI (с автоматическим переносом лимитов из старого AntiToxicity.json).\n\nВстроенная оптимизация провайдера контактов защищает клиент от вылета по памяти Scaleform (MaxSegments: 32) при открытии огромных списков ЧС. При превышении стандартных лимитов (>300 друзей или >1000 в ЧС) мод автоматически создаёт однократную резервную копию контактов по аккаунту, а для разгрузки ЧС предусмотрена безопасная пошаговая очистка с окном подтверждения и автоматической паузой в бою.",
+      "Features": [
+        "Расширение лимитов списка друзей и чёрного списка с гибкой настройкой через ModsSettingsAPI",
+        "Защита от вылета игры по памяти Scaleform (MaxSegments: 32) при открытии больших списков ЧС",
+        "Безопасная пошаговая очистка ЧС с подтверждением, возможностью остановки и автопаузой в бою",
+        "Автоматическая однократная резервная копия расширенного списка контактов по каждому аккаунту",
+        "Автоматический импорт прежних лимитов из конфига AntiToxicity.json"
+      ],
+      "AuthorUrl": "",
+      "Changelog": [
+        "Релиз мода «Расширение ЧС и друзей»: настраиваемые лимиты, защита Scaleform от вылета на большом ЧС, бэкап контактов и безопасная очистка ЧС"
+      ],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/*extended.blacklist.friends*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "VideoTeamOnly": false,
+      "ScreenshotUrl": "screenshots/extended_blacklist_friends.jpg",
+      "ScreenshotSha256": "46a0b8ebd214feefbab68c798d6e896b39f8979e4cf6cbf0f25ce26b40520af7",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.extended.blacklist.friends_0.1.4.mtmod",
+          "Path": "povar/povarmods.extended.blacklist.friends_0.1.4.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "a061c4d8f266dd2d4fa6497bf373c70752a424dca670b60f475bf084bfbbbad4",
+          "Size": 59824
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "microphone_hotkey",
       "Name": "Управление микрофоном",
       "Author": "PovarMods",
       "IsPovar": true,
       "Category": "other",
       "CategoryName": "Разное",
-      "Version": "0.3.1",
+      "Version": "0.3.2",
       "SizeMb": 0.1,
-      "SizeBytes": 22736,
+      "SizeBytes": 22737,
       "ShortDesc": "Дополнительная клавиша (Push-to-Talk) для микрофона в бою и ангаре — включая боковые кнопки мыши.",
       "FullDesc": "Добавляет дополнительную клавишу для разговора в игровом голосовом чате в бою и ангаре (взвод, тренировочная комната, Натиск) в режиме удержания (Push-to-Talk). По умолчанию назначена боковая кнопка Mouse4.\n\nПоддерживаются одиночные клавиши, кнопки мыши, модификаторы (Ctrl, Alt, Shift) и их сочетания. Штатная кнопка микрофона сохраняет приоритет, а при конфликте с игровыми действиями мод предупредит в настройках. Настраивается через ModsSettingsAPI.",
       "Features": [
@@ -633,12 +692,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.microphone_hotkey_0.3.1.mtmod",
-          "Path": "povar/povarmods.microphone_hotkey_0.3.1.mtmod",
+          "Src": "files/mods/povar/povarmods.microphone_hotkey_0.3.2.mtmod",
+          "Path": "povar/povarmods.microphone_hotkey_0.3.2.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "ac2153ebac4940e387ded857435748f114e526ea75d668c21ed72bf9500e1d71",
-          "Size": 22736
+          "Sha256": "705e66bcb7d0e3cb17ac2dec92fc36a9c87bfe27e4a7a137eef3743802f0a8f5",
+          "Size": 22737
         }
       ],
       "Addons": []
@@ -650,9 +709,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "0.2.6",
+      "Version": "0.2.7",
       "SizeMb": 0.1,
-      "SizeBytes": 16769,
+      "SizeBytes": 16869,
       "ShortDesc": "Подсвечивает говорящего в голосовом чате союзника в ушах команды и кругом на миникарте.",
       "FullDesc": "Когда союзник говорит в игровом голосовом чате, его строка в списке команды плавно подсвечивается бирюзовым цветом, а вокруг его значка на миникарте сразу появляется бирюзовое кольцо. После окончания речи обе метки плавно исчезают.\n\nРассчитан на Натиск, случайные бои со взводной связью и другие командные режимы со стандартными панелями. Работает строго по событиям штатного голосового чата игры (внешние программы связи не поддерживаются). В реплеях и у наблюдателя мод автоматически отключается.",
       "Features": [
@@ -689,12 +748,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.who_is_speaking_0.2.6.mtmod",
-          "Path": "povar/povarmods.who_is_speaking_0.2.6.mtmod",
+          "Src": "files/mods/povar/povarmods.who_is_speaking_0.2.7.mtmod",
+          "Path": "povar/povarmods.who_is_speaking_0.2.7.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "dcbccdae8ec0b797eabd82f69093bebf28703381d77e9e7aa4774c87be542ba1",
-          "Size": 16769
+          "Sha256": "210f108cb1ae56afda0c6061a679a4938357310df910f4700a4d6e6d4c0df806",
+          "Size": 16869
         }
       ],
       "Addons": []
@@ -765,9 +824,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "3.4.1",
+      "Version": "3.4.2",
       "SizeMb": 28.9,
-      "SizeBytes": 30329173,
+      "SizeBytes": 30331623,
       "ShortDesc": "3D-просмотр попаданий в студии и на карте боя, слой брони с баллистикой ±15% и килкам.",
       "FullDesc": "BattleHits 3.0 — полностью переработанный инструмент для анализа выстрелов и брони в ангаре на базе Gameface. Открывается прямо из вкладки «Попадания» в шапке ангара.\n\nПоказывает каждое попадание в 3D-студии или прямо на реальной карте боя с учётом позы башни и ствола, разрушаемых объектов, траектории 8 типов снарядов и точного расчёта приведённой брони по баллистике «Мира танков» (±15%). История боёв хранится в быстрой базе SQLite с разделением по аккаунтам.",
       "Features": [
@@ -805,12 +864,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.battlehits_3.4.1.mtmod",
-          "Path": "povar/povarmods.battlehits_3.4.1.mtmod",
+          "Src": "files/mods/povar/povarmods.battlehits_3.4.2.mtmod",
+          "Path": "povar/povarmods.battlehits_3.4.2.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "0c7848da2da0a7f59a3fd0c26969fce8779fd9b0ee3261380a70996663e77b32",
-          "Size": 30329173
+          "Sha256": "bcfa16313eabd33f1f14e67aa975c7930536e4583065985e00eba97dd4e65d6f",
+          "Size": 30331623
         }
       ],
       "Addons": []
