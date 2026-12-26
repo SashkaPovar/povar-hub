@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-26 12:26",
+  "UpdatedAt": "2026-12-26 12:27",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -3202,7 +3202,7 @@
     },
     {
       "Id": "phantasm_equipment_demount",
-      "Name": "Быстрый демонтаж оборудования (Phantasm)",
+      "Name": "Быстрый демонтаж оборудования в 1 клик",
       "Author": "Phantasm",
       "IsPovar": false,
       "Category": "hangar",
