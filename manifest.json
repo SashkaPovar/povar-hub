@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-26 12:12",
+  "UpdatedAt": "2026-12-26 12:23",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -3200,6 +3200,58 @@
       "Addons": []
     },
     {
+      "Id": "phantasm_equipment_demount",
+      "Name": "Быстрый демонтаж оборудования (Phantasm)",
+      "Author": "Phantasm",
+      "IsPovar": false,
+      "Category": "hangar",
+      "CategoryName": "Ангар",
+      "Version": "",
+      "SizeMb": 0.1,
+      "SizeBytes": 88210,
+      "ShortDesc": "Удобная кнопка в ангаре для быстрого демонтажа и перестановки оборудования между танками.",
+      "FullDesc": "Добавляет в интерфейс ангара компактную панель/кнопку (EquipmentDemount) для быстрого снятия и перестановки оборудования с других машин без лишних переходов по окнам и фильтрам. Работает автономно и не требует дополнительных библиотек.",
+      "Features": [
+        "Быстрый демонтаж оборудования прямо из ангара в один клик",
+        "Удобная перестановка оборудования с других танков на текущую машину",
+        "Автономная работа без ModsListAPI, ModsSettingsAPI и Gameface"
+      ],
+      "AuthorUrl": "",
+      "Changelog": [],
+      "Requires": [],
+      "CleanPatterns": [
+        "*phantasm.equipment_demount*.mtmod",
+        "*equipment_demount*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/phantasm_equipment_demount.jpg",
+      "ScreenshotSha256": "52230e86b703876e07a9e6b3c441538ee93ebce046f32687263ebcf38d70573c",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/phantasm.equipment_demount.mtmod",
+          "Path": "phantasm.equipment_demount.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "595d9a2332390f850fa99b551a3cff742aefb9995d284fc3c57ddc751288e985",
+          "Size": 88210
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "style_filters",
       "Name": "Дополнительные фильтры стилей",
       "Author": "Panikaxa",
@@ -3314,7 +3366,7 @@
       "CategoryName": "Ангар",
       "Version": "1.6.0",
       "SizeMb": 0.6,
-      "SizeBytes": 657766,
+      "SizeBytes": 659950,
       "ShortDesc": "Плейлисты с танками и 8 дополнительных фильтров для карусели ангара.",
       "FullDesc": "Позволяет создавать собственные плейлисты техники, а также дополняет стандартные фильтры карусели ангара новыми категориями: по 3D-стилям, фарму серебра, льготному уровню боёв, полевой модернизации, экипажу, знакам классности, отметкам на стволе и арендным танкам.",
       "Features": [
@@ -3356,8 +3408,8 @@
           "Path": "panikaxa.lesta.extra_tank_filters_1.6.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "0a7b49d39edde98b985cdaf90ec5efe8ca91258b75982aa660d3e4b7eef89376",
-          "Size": 657766
+          "Sha256": "f5f4f0775813fd3906a9a4b9153cf3ed4782c4f617415e8389e2280b28111c0b",
+          "Size": 659950
         }
       ],
       "Addons": []
@@ -3791,9 +3843,9 @@
       "IsPovar": false,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.12",
+      "Version": "1.1.2",
       "SizeMb": 0.1,
-      "SizeBytes": 29086,
+      "SizeBytes": 48146,
       "ShortDesc": "Дополнительные опции мыши, чувствительности и привязки клавиш.",
       "FullDesc": "Расширяет стандартное меню настроек игры, позволяя тонко калибровать чувствительность в снайперском режиме и отдельные комбинации клавиш.",
       "Features": [
@@ -3827,12 +3879,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/nidin.improved_control_settings_1.0.12.mtmod",
-          "Path": "nidin.improved_control_settings_1.0.12.mtmod",
+          "Src": "files/mods/nidin.improved_control_settings_1.1.2.mtmod",
+          "Path": "nidin.improved_control_settings_1.1.2.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "7378695bebf5aa25361bac955065e6010635ed029e32b1853fac401b774b45c9",
-          "Size": 29086
+          "Sha256": "8f66c8130961f10f01d4cad621ebda26f4f0e15f62d0b89fef64db3c10ce0dfa",
+          "Size": 48146
         }
       ],
       "Addons": []
