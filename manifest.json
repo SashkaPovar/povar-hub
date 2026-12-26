@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-26 12:27",
+  "UpdatedAt": "2026-12-26 12:31",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -3791,9 +3791,9 @@
       "IsPovar": false,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.2",
+      "Version": "1.0.3",
       "SizeMb": 0.2,
-      "SizeBytes": 191551,
+      "SizeBytes": 194406,
       "ShortDesc": "Отображение пинга и онлайна RU-кластеров прямо в ангаре.",
       "FullDesc": "Показывает актуальный пинг и численность игроков на всех серверах Lesta прямо в выпадающем меню выбора сервера.",
       "Features": [
@@ -3828,12 +3828,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/nidin.improved_server_list_1.0.2.mtmod",
-          "Path": "nidin.improved_server_list_1.0.2.mtmod",
+          "Src": "files/mods/nidin.improved_server_list_1.0.3.mtmod",
+          "Path": "nidin.improved_server_list_1.0.3.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "8761e264762cc8676667c607369a3263ac7ca4bb3d0f84c7b8714c8dad71d199",
-          "Size": 191551
+          "Sha256": "2959e5f8b09b0227c9502f7045d4eda518b21f6d861eab38f166162ce4bc0b2c",
+          "Size": 194406
         }
       ],
       "Addons": []
