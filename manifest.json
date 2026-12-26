@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-25 17:32",
+  "UpdatedAt": "2026-12-26 11:09",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -10,17 +10,17 @@
     "https://cdn.jsdelivr.net/gh/SashkaPovar/povar-hub@main/"
   ],
   "Hub": {
-    "Version": "1.1.9",
+    "Version": "1.1.10",
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "7604f14b8dd55c430e06aaba34dd354feffea19726d42d5e06717ec2009b50a0",
-    "Size": 876032,
-    "Date": "25.12.2026",
+    "Sha256": "beb6d95b920e079ba190c132a716cb0cddd1d026541cdfabb43b6d727934f107",
+    "Size": 885248,
+    "Date": "26.12.2026",
     "Changelog": [
-      "Убраны устаревшие заглушки версии клиента 1.46 при запуске хаба и в окне просмотра скриншотов",
-      "Убран лишний блок «Изменения в последней версии» со страницы модов",
-      "Упрощена логика отображения карточек (убрано устаревшее ограничение «Только для Видеокоманды»)"
+      "Новое окно «Очистка клиента»: выбор между удалением только модов PovarHub, полным удалением всех модов (включая сторонние и res_mods), очисткой конфигов и безопасной очисткой кэша/логов игры",
+      "Сокращена история в панели «Уведомления» (до 30 последних записей)",
+      "Убраны устаревшие заглушки версии 1.46 при запуске хаба"
     ]
   },
   "Libraries": [
@@ -585,15 +585,127 @@
   ],
   "Mods": [
     {
+      "Id": "aim_circle_progress",
+      "Name": "Индикатор сведения на круге прицела",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "battle",
+      "CategoryName": "В бою",
+      "Version": "2.3.1",
+      "SizeMb": 0.1,
+      "SizeBytes": 68430,
+      "ShortDesc": "Индикация сведения и перезарядки прямо на круге прицела: смыкающиеся дуги или сплошной круг со сменой цвета.",
+      "FullDesc": "Показывает прогресс сведения и перезарядки прямо на самом круге прицела без лишних элементов и градиентов — на выбор «Смыкающиеся дуги» или «Сплошной круг (смена цвета)».\n\nПоддерживает заполнение круга по часовой стрелке во время перезарядки с учётом перка «Интуиция», усиленную вспышку готовности к выстрелу, синхронизацию с игровыми настройками «Прицел → Сведение» отдельно для аркадного и снайперского прицелов, а также артиллерийский прицел САУ и Штурм-САУ с сохранением 3D-проекции и центральной точки.",
+      "Features": [
+        "Два стиля индикации прямо на круге сведения: «Смыкающиеся дуги» или «Сплошной круг (смена цвета)»",
+        "Заполнение круга по часовой стрелке во время перезарядки (с поддержкой перка «Интуиция») и вспышка готовности",
+        "Синхронизация со штатными настройками «Прицел → Сведение» и прозрачностью отдельно для аркадного и снайперского режимов",
+        "Поддержка САУ и Штурм-САУ с сохранением 3D-проекции и центральной точки",
+        "Компактное динамическое меню настроек с подсказками в ModsSettingsAPI"
+      ],
+      "AuthorUrl": "",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/*aim.circle.progress*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/aim_circle_progress.jpg",
+      "ScreenshotSha256": "4031f98e16c0ee3f5208119e400261d487027620e22c922b8c59448e46b3ef28",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.aim.circle.progress_2.3.1.mtmod",
+          "Path": "povar/povarmods.aim.circle.progress_2.3.1.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "d85c2b54f4ff5a7b75503f726510d6befb06df887673621c2f918dc70ead6cc1",
+          "Size": 68430
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "blind_damage_results",
+      "Name": "Урон без засвета в результатах боя",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "stats",
+      "CategoryName": "Статистика",
+      "Version": "1.2.2",
+      "SizeMb": 0.1,
+      "SizeBytes": 42680,
+      "ShortDesc": "Показывает точный урон вслепую (блайндшоты) по каждому противнику и за весь бой в послебоевых результатах.",
+      "FullDesc": "Автоматически фиксирует видимый урон в бою и вычисляет точный урон, нанесённый без засвета (блайндшоты), после окончания сражения.\n\nПодсвечивает строки противников с блайнд-уроном во вкладке «Боевая эффективность», добавляет разбивку во всплывающие подсказки урона по танку и суммарного урона (Σ), а также отдельную строку в «Подробном отчёте». Поддерживает Случайные, Ранговые бои, Натиск, Укрепрайоны, Тренировочные бои и Линию фронта, корректно обрабатывает дисконнекты и хранит историю последних 100 боёв по каждому аккаунту.",
+      "Features": [
+        "Точный подсчёт урона без засвета (блайндшотов) по каждому противнику и суммарно за бой",
+        "Подсветка строк с блайнд-уроном в «Боевой эффективности», тултипы урона по танку и Σ, строка в «Подробном отчёте»",
+        "Поддержка Случайных, Ранговых боёв, Натиска, Укрепрайонов, Тренировок и Линии фронта",
+        "Защита от ложного блайнда после вылетов/дисконнектов и хранение последних 100 боёв по каждому аккаунту",
+        "Гибкая настройка отображения через ModsSettingsAPI"
+      ],
+      "AuthorUrl": "",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/*blind.damage.results*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/blind_damage_results.jpg",
+      "ScreenshotSha256": "9975529a3adb2812cbfbddfbee713cb6609bf7fd2a4c80a10005ae58a8cd73a3",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.blind.damage.results_1.2.2.mtmod",
+          "Path": "povar/povarmods.blind.damage.results_1.2.2.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "2c3c5f0d0d7e8b795c686ced912d0f0cbeef04de51a1621deb1b9b1f3fc71d5d",
+          "Size": 42680
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "mode_session_stats",
       "Name": "Сессионная статистика по режимам",
       "Author": "PovarMods",
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "0.1.0",
+      "Version": "0.2.0",
       "SizeMb": 0.2,
-      "SizeBytes": 226939,
+      "SizeBytes": 231645,
       "ShortDesc": "Изолированная сессионная статистика по каждому режиму боя прямо в Центре уведомлений.",
       "FullDesc": "Закрепляет в нижней части вкладки «Инфо» Центра уведомлений аккуратную карточку сессионной статистики с отдельными динамическими кнопками для каждого режима боя (Случайные, Натиск, Линия фронта, Стальной охотник, клановые бои и временные ивенты).\n\nСчитает WN8 / XWN8 по актуальной таблице Lesta, чистые кредиты, боны, рейтинг Натиска, статистику по танкам и картам — полностью изолированно для каждого режима, с автодетектом новых временных событий, раздельным сбросом и сохранением сессии по аккаунтам.",
       "Features": [
@@ -619,7 +731,7 @@
       "OfferRestore": true,
       "IsVideoTeam": false,
       "ScreenshotUrl": "screenshots/mode_session_stats.jpg",
-      "ScreenshotSha256": "e71e051a7b73ecde33a4f923c3e2b685c4cd91b70fbbd2741f15bfbf7a0e4f04",
+      "ScreenshotSha256": "e1dd4ed514dc067a2eaad479a3a81e5f6ddbeeff54c1822f80231124d6366fec",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -627,12 +739,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.mode.session.stats_0.1.0.mtmod",
-          "Path": "povar/povarmods.mode.session.stats_0.1.0.mtmod",
+          "Src": "files/mods/povar/povarmods.mode.session.stats_0.2.0.mtmod",
+          "Path": "povar/povarmods.mode.session.stats_0.2.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "978342e25e038ecb4d985052673262fe769caf2abeb0539d29ee8d3a6e0ce668",
-          "Size": 226939
+          "Sha256": "3372632371e8a52fd5be09d6980ecac502c73419c7a5de84040790408253d79d",
+          "Size": 231645
         }
       ],
       "Addons": []
@@ -2110,9 +2222,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "2.0.0",
+      "Version": "2.0.1",
       "SizeMb": 0.4,
-      "SizeBytes": 387109,
+      "SizeBytes": 390581,
       "ShortDesc": "Интерактивный 3D-инспектор бронирования в ангаре с живой баллистикой (аналог tanks.gg).",
       "FullDesc": "Встраивает кнопку «Броня» прямо в верхнюю панель ангара и открывает интерактивный 3D-инспектор бронирования с аппаратным GPU-шейдером. Позволяет выбрать орудие и снаряд любого противника, навести курсор на любую точку брони и сразу увидеть приведённую толщину и шанс пробития.",
       "Features": [
@@ -2148,12 +2260,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.armor_inspector_2.0.0.mtmod",
-          "Path": "povar/povarmods.armor_inspector_2.0.0.mtmod",
+          "Src": "files/mods/povar/povarmods.armor_inspector_2.0.1.mtmod",
+          "Path": "povar/povarmods.armor_inspector_2.0.1.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "cabd3745ecc0a33ad792c79959f7b024b91c335d34bdcb88b61885158efa3830",
-          "Size": 387109
+          "Sha256": "f8d0b9527e1a4c1df2155230bf69e098522a9b879f81c868e4d0b992e4ec416e",
+          "Size": 390581
         }
       ],
       "Addons": []
@@ -2165,9 +2277,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "1.2.8",
+      "Version": "1.2.9",
       "SizeMb": 1.0,
-      "SizeBytes": 1000794,
+      "SizeBytes": 1017607,
       "ShortDesc": "Приведенная броня цели, угол встречи и точный расчет шанса пробития.",
       "FullDesc": "Динамически рассчитывает угол встречи снаряда с броней танка противника с учетом нормализации и рикошета прямо в бою. Показывает точную приведенную толщину брони.",
       "Features": [
@@ -2203,12 +2315,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.8.mtmod",
-          "Path": "povar/povarmods.ap_calculator_1.2.8.mtmod",
+          "Src": "files/mods/povar/povarmods.ap_calculator_1.2.9.mtmod",
+          "Path": "povar/povarmods.ap_calculator_1.2.9.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "e7414185656cb344a0d9b703da95303aec9f4e88a0b381938b18fb4211db9065",
-          "Size": 1000794
+          "Sha256": "8262b1ecdbc5cc4747ff91b6b8896642bc62201a49b5d9a9462740ae83b7ef32",
+          "Size": 1017607
         }
       ],
       "Addons": []
@@ -2438,13 +2550,13 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "1.0.2",
+      "Version": "1.2.2",
       "SizeMb": 0.1,
-      "SizeBytes": 22558,
+      "SizeBytes": 85143,
       "ShortDesc": "Удобная сортировка и поиск танков во вкладке «Техника».",
-      "FullDesc": "Добавляет расширенные фильтры по нациям, уровням, типам и отличительным отметкам в профиле достижений игрока.",
+      "FullDesc": "Добавляет расширенные фильтры по нациям, уровням, типам и в профиле достижений игрока.",
       "Features": [
-        "Фильтрация по числу отметок на стволе (1, 2, 3 отметки)",
+        "Колонка \"Средний урон\" в профиле",
         "Сортировка по проценту побед и среднему урону на танке",
         "Мгновенный поиск машины по названию"
       ],
@@ -2465,7 +2577,7 @@
       "OfferRestore": true,
       "IsVideoTeam": false,
       "ScreenshotUrl": "screenshots/profile_filters.jpg",
-      "ScreenshotSha256": "6a47ce92dc8e2f15b18a64ce4ea991b26f977bf473e9603904a20da86c84e60e",
+      "ScreenshotSha256": "f68c8439ecae5c35881a05373b594b0929974dc0f78fc81a4fb3df9211b2f70c",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
@@ -2473,12 +2585,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.profiletechniquefilters_1.0.2.mtmod",
-          "Path": "povar/povarmods.profiletechniquefilters_1.0.2.mtmod",
+          "Src": "files/mods/povar/povarmods.profiletechniquefilters_1.2.2.mtmod",
+          "Path": "povar/povarmods.profiletechniquefilters_1.2.2.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "642a524b78bf418441086f504f9d7c8b649bfc3978551ec7e31df7cfc773a1b6",
-          "Size": 22558
+          "Sha256": "4cf539473b7e6831f0f1bc424c24b27d31498e05d2b856af9fc642ca4644c076",
+          "Size": 85143
         }
       ],
       "Addons": []
@@ -3779,55 +3891,5 @@
       "Addons": []
     }
   ],
-  "News": [
-    {
-      "Id": "1.1.4",
-      "Version": "1.1.4",
-      "Tag": "ОБНОВЛЕНИЕ ХАБА",
-      "Date": "12 декабря 2026",
-      "Title": "Обновление модов и PovarHub",
-      "Summary": "Актуализация модификаций под текущий клиент «Мир танков».",
-      "Changes": [
-        "Добавлен мод просмотра попаданий",
-        "Обновлены модификации каталога",
-        "Исправление совместимости PovarHub с Windows"
-      ]
-    },
-    {
-      "Id": "1.47.0",
-      "Version": "1.47.0",
-      "Tag": "ОБНОВЛЕНИЕ",
-      "Date": "5 декабря 2026",
-      "Title": "Добавление новых модификаций",
-      "Summary": "Добавлен для \"Сортировка карусели танков\" и \"Дополнительные фильтры танков\" от Panikaxa",
-      "Changes": [
-        "Мод Extra Tank Filters - позволяет создавать плейлисты с танками, а также дополняет фильтры танков новыми фильтрами (для работоспособности мода требуется мод net.openwg.gameface).",
-        "Сортировка карусели танков - Данный мод добавляет возможность сортировки танков по определенным параметрам. В данном моде реализовано быстрое перемещение к началу, либо концу карусели нажатием правой кнопкой мыши по стрелкам, находящимся справа и слева от карусели"
-      ]
-    },
-    {
-      "Id": "1.47.0",
-      "Version": "1.47.0",
-      "Tag": "ОБНОВЛЕНИЕ",
-      "Date": "4 декабря 2026",
-      "Title": "Обновление модов",
-      "Summary": "Доработка модификаций.",
-      "Changes": [
-        "Добавлена возможность добавлять свои эмблемы и иконки отметок.Исправлены известные ошибки."
-      ]
-    },
-    {
-      "Id": "1.47.00",
-      "Version": "1.1.0",
-      "Tag": "РЕЛИЗ ХАБА",
-      "Date": "2 декабря 2026",
-      "Title": "Povar Hub 1.1.0  — Облачные обновления и самообновление хаба",
-      "Summary": "Полный переход на облачную доставку модификаций.",
-      "Changes": [
-        "Добавлено автоматическое скачивание модов, библиотек API и конфигов напрямую из облачного репозитория.",
-        "Реализовано самообновление самого лаунчера Povar Hub при выходе новых версий.",
-        "Добавлен автоматический перенос вашего набора модов при выходе нового патча игры."
-      ]
-    }
-  ]
+  "News": []
 }
