@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-27 11:53",
+  "UpdatedAt": "2026-12-27 12:04",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -587,7 +587,7 @@
   "Mods": [
     {
       "Id": "hitzone_decals",
-      "Name": "Зоны пробития (Декали)",
+      "Name": "Зоны пробития",
       "Author": "PovarMods",
       "IsPovar": true,
       "Category": "battle",
@@ -622,8 +622,8 @@
       "NotifyBroken": true,
       "OfferRestore": true,
       "IsVideoTeam": false,
-      "ScreenshotUrl": "",
-      "ScreenshotSha256": "",
+      "ScreenshotUrl": "screenshots/hitzone_decals.jpg",
+      "ScreenshotSha256": "e182456ebff70aca93c7136a0852924967276ebec0430cf111a0ae59f1a9abc1",
       "Hidden": false,
       "BadgeText": "",
       "BadgeColor": "#F97316",
