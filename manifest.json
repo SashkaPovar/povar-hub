@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-27 08:00",
+  "UpdatedAt": "2026-12-27 08:02",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -591,9 +591,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "2.3.1",
+      "Version": "2.3.2",
       "SizeMb": 0.1,
-      "SizeBytes": 68430,
+      "SizeBytes": 70348,
       "ShortDesc": "Индикация сведения и перезарядки прямо на круге прицела: смыкающиеся дуги или сплошной круг со сменой цвета.",
       "FullDesc": "Показывает прогресс сведения и перезарядки прямо на самом круге прицела без лишних элементов и градиентов — на выбор «Смыкающиеся дуги» или «Сплошной круг (смена цвета)».\n\nПоддерживает заполнение круга по часовой стрелке во время перезарядки с учётом перка «Интуиция», усиленную вспышку готовности к выстрелу, синхронизацию с игровыми настройками «Прицел → Сведение» отдельно для аркадного и снайперского прицелов, а также артиллерийский прицел САУ и Штурм-САУ с сохранением 3D-проекции и центральной точки.",
       "Features": [
@@ -630,12 +630,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.aim.circle.progress_2.3.1.mtmod",
-          "Path": "povar/povarmods.aim.circle.progress_2.3.1.mtmod",
+          "Src": "files/mods/povar/povarmods.aim.circle.progress_2.3.2.mtmod",
+          "Path": "povar/povarmods.aim.circle.progress_2.3.2.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "d85c2b54f4ff5a7b75503f726510d6befb06df887673621c2f918dc70ead6cc1",
-          "Size": 68430
+          "Sha256": "6efcba6325ab9ea143af40aabd13e65676c0e27560e0a8e62d6b373cbcd6e1d5",
+          "Size": 70348
         }
       ],
       "Addons": []
@@ -1647,9 +1647,9 @@
       "IsPovar": true,
       "Category": "battle",
       "CategoryName": "В бою",
-      "Version": "0.2.0",
+      "Version": "0.2.1",
       "SizeMb": 0.2,
-      "SizeBytes": 177736,
+      "SizeBytes": 181006,
       "ShortDesc": "Отображение актуальных числовых значений HP техники в ушах команд.",
       "FullDesc": "Выводит текущие очки прочности каждого танка союзников и противников в боковых панелях (ушах) команд в реальном времени, помогая быстро оценивать состояние техники на флангах.",
       "Features": [
@@ -1689,8 +1689,8 @@
           "Path": "povar/povarmods.battlehp.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "73d957139dbf159f23a202647717084b1d62cfb4035d38f9b9f12c31c811ef5c",
-          "Size": 177736
+          "Sha256": "ed511f56e43a41d8096c31ee9153ef1d996e231af5451f02aa604cd6098c3d3e",
+          "Size": 181006
         }
       ],
       "Addons": []
