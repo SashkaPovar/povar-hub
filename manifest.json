@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-28 12:03",
+  "UpdatedAt": "2026-12-28 14:57",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -14,8 +14,8 @@
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "4f688f30664cb6f04c5bc9b831a9f09f7306257a50e2354e381f56ad43bf2fc4",
-    "Size": 1036800,
+    "Sha256": "bb40f7e996889c40fc99e8e5f369f582270039d5d08f28accb2ce8dd9f937e2c",
+    "Size": 1042944,
     "Date": "28.12.2026",
     "Changelog": [
       "Новый дизайн игрового лаунчера: левый док с кнопкой «Играть ▾», витрина рекомендаций, Топ-5 и Новинки за 14 дней",
@@ -586,6 +586,134 @@
   ],
   "Mods": [
     {
+      "Id": "dual_gun_second_circle",
+      "Name": "Прицел залпа двустволки",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "aim",
+      "CategoryName": "Прицел и стрельба",
+      "Version": "1.0.1",
+      "SizeMb": 0.1,
+      "SizeBytes": 64749,
+      "ShortDesc": "При зажатии залпа плавно превращает круг сведения двуствольного танка в точный контур обоих стволов.",
+      "FullDesc": "При зажатии залпа на двуствольных танках плавно трансформирует круг сведения в точный контур обоих стволов. Нативный рендер без лага и пунктира, 5 стилей на выбор и полная совместимость с модом «Индикатор и стиль круга сведения».",
+      "Features": [
+        "Плавная трансформация круга сведения в контур обоих стволов при подготовке залпа",
+        "5 визуальных стилей отображения на выбор в настройках",
+        "Нативный рендер без задержек и падения FPS",
+        "Полная совместимость с модом «Индикатор и стиль круга сведения»",
+        "Удобная настройка прямо в ангаре через ModsSettingsAPI"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/povarmods.dual.gun.second.circle*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-28",
+      "Keywords": "двустволка залп двойной прицел круг сведения стволы dual gun second circle дуплет",
+      "RelatedIds": [
+        "aim_circle_progress",
+        "gun_marker_size",
+        "show_gun_collision"
+      ],
+      "PopularityScore": 720,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/dual_gun_second_circle.jpg",
+      "ScreenshotSha256": "a547fa2ea32dcd03f5c67ad5ebe6d65feb00b4fa06a28f5b9a78671ce1439290",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.dual.gun.second.circle_1.0.1.mtmod",
+          "Path": "povar/povarmods.dual.gun.second.circle_1.0.1.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "7a83a3b6b958c9b9230a55942d46f4ab933787cafe7a225e37c6014bdf555c37",
+          "Size": 64749
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "no_gun_lift",
+      "Name": "Защита от задирания ствола",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "aim",
+      "CategoryName": "Прицел и стрельба",
+      "Version": "1.1.0",
+      "SizeMb": 0.1,
+      "SizeBytes": 46257,
+      "ShortDesc": "Убирает паразитное задирание орудия возле стен, углов зданий и препятствий в аркадном режиме и при входе в снайперский.",
+      "FullDesc": "Предотвращает случайное задирание ствола вверх, когда камера касается стен, углов зданий, камней или других препятствий в аркадном режиме и при переходе в снайперский прицел. Поддерживает быстрое переключение горячей клавишей прямо в бою (по умолчанию G) с уведомлением.",
+      "Features": [
+        "Предотвращает задирание орудия у стен, углов домов и преград",
+        "Работает в аркадном режиме и при входе в снайперский прицел",
+        "Быстрое включение и отключение в бою горячей клавишей (G)",
+        "Уведомление о переключении режима в бою",
+        "Настройка параметров через ModsSettingsAPI"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/povarmods.no.gun.lift*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-28",
+      "Keywords": "задирание ствола стена углы препятствие прицел камера no gun lift орудие вверх",
+      "RelatedIds": [
+        "aim_circle_progress",
+        "show_gun_collision",
+        "gun_lock_toggle"
+      ],
+      "PopularityScore": 740,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/no_gun_lift.jpg",
+      "ScreenshotSha256": "25b6400a7c28ca08ad26c8d2e768170f70b0ab4943e6dbb0629e1d981e473b79",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.no.gun.lift_1.1.0.mtmod",
+          "Path": "povar/povarmods.no.gun.lift_1.1.0.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "57c415667bf2d91f3069894dfacc47557246379796bbe2aaf9f1144bc0e1ef7e",
+          "Size": 46257
+        }
+      ],
+      "Addons": []
+    },
+    {
       "Id": "hitzone_decals",
       "Name": "Зоны пробития",
       "Author": "PovarMods",
@@ -1089,9 +1217,9 @@
       "IsPovar": true,
       "Category": "armor",
       "CategoryName": "Броня и попадания",
-      "Version": "3.4.3",
+      "Version": "3.4.4",
       "SizeMb": 28.9,
-      "SizeBytes": 30332226,
+      "SizeBytes": 30332743,
       "ShortDesc": "3D-просмотр попаданий в студии и на карте боя, слой брони с баллистикой ±15% и килкам.",
       "FullDesc": "BattleHits 3.0 — полностью переработанный инструмент для анализа выстрелов и брони в ангаре на базе Gameface. Открывается прямо из вкладки «Попадания» в шапке ангара.\n\nПоказывает каждое попадание в 3D-студии или прямо на реальной карте боя с учётом позы башни и ствола, разрушаемых объектов, траектории 8 типов снарядов и точного расчёта приведённой брони по баллистике «Мира танков» (±15%). История боёв хранится в быстрой базе SQLite с разделением по аккаунтам.",
       "Features": [
@@ -1136,12 +1264,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.battlehits_3.4.3.mtmod",
-          "Path": "povar/povarmods.battlehits_3.4.3.mtmod",
+          "Src": "files/mods/povar/povarmods.battlehits_3.4.4.mtmod",
+          "Path": "povar/povarmods.battlehits_3.4.4.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "996dd3f876b281d9f1920819fe9ec1237908ce6933af5a372f67cd937995cfad",
-          "Size": 30332226
+          "Sha256": "1a2bf148178bf2e0ab7a9552663cbf85cc1267188dcca48aacff82badc07f2b0",
+          "Size": 30332743
         }
       ],
       "Addons": []
