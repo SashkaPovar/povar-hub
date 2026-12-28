@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-28 18:01",
+  "UpdatedAt": "2026-12-28 23:29",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -1091,9 +1091,9 @@
       "IsPovar": true,
       "Category": "onslaught",
       "CategoryName": "Натиск и связь",
-      "Version": "0.2.8",
+      "Version": "0.2.9",
       "SizeMb": 0.1,
-      "SizeBytes": 16912,
+      "SizeBytes": 17120,
       "ShortDesc": "Подсвечивает говорящего в голосовом чате союзника в ушах команды и кругом на миникарте.",
       "FullDesc": "Когда союзник говорит в игровом голосовом чате, его строка в списке команды плавно подсвечивается бирюзовым цветом, а вокруг его значка на миникарте сразу появляется бирюзовое кольцо. После окончания речи обе метки плавно исчезают.\n\nРассчитан на Натиск, случайные бои со взводной связью и другие командные режимы со стандартными панелями. Работает строго по событиям штатного голосового чата игры (внешние программы связи не поддерживаются). В реплеях и у наблюдателя мод автоматически отключается.",
       "Features": [
@@ -1135,12 +1135,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.who_is_speaking_0.2.8.mtmod",
-          "Path": "povar/povarmods.who_is_speaking_0.2.8.mtmod",
+          "Src": "files/mods/povar/povarmods.who_is_speaking_0.2.9.mtmod",
+          "Path": "povar/povarmods.who_is_speaking_0.2.9.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "659a4d6827114b46784fc31109b7dd36c2b9e5def531b9ffbafb6030dbc2f632",
-          "Size": 16912
+          "Sha256": "d7ed90ce5b2f71f73aa8603c317c885856088baa5a962a35c9280d3e2e023d29",
+          "Size": 17120
         }
       ],
       "Addons": []
@@ -1951,9 +1951,9 @@
       "IsPovar": true,
       "Category": "battle_ui",
       "CategoryName": "Интерфейс и графика",
-      "Version": "0.3.2",
+      "Version": "0.3.3",
       "SizeMb": 0.2,
-      "SizeBytes": 181208,
+      "SizeBytes": 181419,
       "ShortDesc": "Отображение актуальных числовых значений HP техники в ушах команд.",
       "FullDesc": "Выводит текущие очки прочности каждого танка союзников и противников в боковых панелях (ушах) команд в реальном времени, помогая быстро оценивать состояние техники на флангах.",
       "Features": [
@@ -2001,8 +2001,8 @@
           "Path": "povar/povarmods.battlehp.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "580efdd78b64105e0dfb737124070093608524f57e845be881280bae1f5c18a0",
-          "Size": 181208
+          "Sha256": "ed1ef2ede19616a6fc899df38e763455cad475da6ea7043007e611ab76a9e7c6",
+          "Size": 181419
         }
       ],
       "Addons": []
