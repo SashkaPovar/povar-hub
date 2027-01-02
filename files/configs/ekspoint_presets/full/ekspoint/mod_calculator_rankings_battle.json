@@ -1,0 +1,104 @@
+{
+    "autoReloadConfig": true,
+    "background": {
+        "alpha": 100,
+        "enable": false,
+        "height": 70,
+        "image": "gui/maps/bg.png",
+        "width": 200,
+        "x": -30,
+        "y": 440
+    },
+    "colors": [
+        {
+            "color": "#FE0E00",
+            "type": "COEF",
+            "value": 0.6
+        },
+        {
+            "color": "#FE7903",
+            "type": "COEF",
+            "value": 0.8
+        },
+        {
+            "color": "#F8F400",
+            "type": "COEF",
+            "value": 1.0
+        },
+        {
+            "color": "#60FF00",
+            "type": "COEF",
+            "value": 1.3
+        },
+        {
+            "color": "#02C9B3",
+            "type": "COEF",
+            "value": 2.0
+        },
+        {
+            "color": "#D042F3",
+            "type": "COEF",
+            "value": 15
+        },
+        {
+            "color": "#FE0E00",
+            "type": "DIFF",
+            "value": "less"
+        },
+        {
+            "color": "#FF9000",
+            "type": "DIFF",
+            "value": "same"
+        },
+        {
+            "color": "#26FF26",
+            "type": "DIFF",
+            "value": "more"
+        },
+        {
+            "color": "#FFFFFF",
+            "type": "AVGDMG",
+            "value": "less"
+        },
+        {
+            "color": "#60FF00",
+            "type": "AVGDMG",
+            "value": "more"
+        }
+    ],
+    "itemPrice": {
+        "format": "<font color='#E0E06D'>{itemPrice}</font>{itemPriceIcon}{itemPriceFailure}",
+        "itemPriceFailure": "<img src='img://gui/maps/icons/library/icon_alert_32x32.png' width='22' height='22' vspace='-6'>",
+        "itemPriceIcon": "<img src='img://gui/maps/icons/library/CreditsIcon-3.png' vspace='-6'>"
+    },
+    "mainGun": {
+        "dynamic": true,
+        "format": "<font color='#E0E06D'>{mainGun}</font>{mainGunIcon}{mainGunDoneIcon}{mainGunFailureIcon}",
+        "mainGunDoneIcon": "<img src='img://gui/maps/icons/library/done.png' width='22' height='22' vspace='-6'>",
+        "mainGunFailureIcon": "<img src='img://gui/maps/icons/library/icon_alert_32x32.png' width='22' height='22' vspace='-6'>",
+        "mainGunIcon": "<img src='img://gui/maps/icons/achievement/32x32/mainGun.png' width='24' height='22' vspace='-6'>"
+    },
+    "settings": {
+        "dragEnable": true,
+        "enable": true,
+        "hotKeyEnable": "KEY_LALT and KEY_1",
+        "reloadKey": "KEY_LALT and KEY_2"
+    },
+    "shadow": {
+        "alpha": 100,
+        "angle": 90,
+        "color": "#000000",
+        "distance": 0,
+        "enable": true,
+        "size": 2,
+        "strength": 200
+    },
+    "text": {
+        "alignX": "left",
+        "alignY": "top",
+        "enable": true,
+        "format": "<textformat leading='-1' tabstops='[60,150,200,280,345]'><font color='#CCCCCC' size='15' face='$FieldFont'>WN8:<tab><font color='{colorWN8}'>{WN8}</font> (<font color='{colorXWN8}'>{XWN8}</font>)<tab>EFF:<tab><font color='{colorEFF}'>{EFF}</font> (<font color='{colorXEFF}'>{XEFF}</font>)<tab>XTE:<tab><font color='{colorXXTE}'>{XXTE}</font><br>Норма:<tab><font color='{colorDIFF}'>{DIFF}</font><font> (x</font><font color='{colorCOEF}'>{COEF}</font><font>)</font><tab>Урон:<tab><font color='{colorAVGDMG}'>{LASTDMG}/{DMG}</font><tab>Ср.урон:<tab><font color='{colorAVGDMG}'>{AVGDMG}</font><br>Расходы:<tab>{PRICE}<tab>Калибр:<tab>{MAINGUN}<tab>Эф.урона:<tab><font color='{colorAVGDMG}'>{AVGSHOTS}</font></font></textformat>",
+        "x": 205.8,
+        "y": 0.0
+    }
+}

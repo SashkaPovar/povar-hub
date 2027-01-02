@@ -1,0 +1,23 @@
+﻿{
+    "UI_description":  "Geliştirilmiş isabet ve tekerlekli araçlar için otomatik mod",
+    "UI_setting_activateMessage_text":  "Etkinleştirme mesajını göster",
+    "UI_setting_activateMessage_tooltip":  "{HEADER}Bilgi:{/HEADER}{BODY}Savaşta etkinleştirme mesajını gösterir.{/BODY}",
+    "UI_setting_fixAccuracyInMove_text":  "Duruştan sonra nişan isabetini koru",
+    "UI_setting_fixAccuracyInMove_tooltip":  "{HEADER}Bilgi:{/HEADER}{BODY}Hareket edip durduktan sonra mevcut nişanı korur; duruş yayılımını azaltır.{/BODY}",
+    "UI_setting_serverTurret_text":  "Kule senkronizasyonu (sunucu nişangahı)",
+    "UI_setting_serverTurret_tooltip":  "{HEADER}Bilgi:{/HEADER}{BODY}Kuleyi sunucu nişangahına hizalar. Oyun ayarlarında „Sunucu nişangahı” etkin olmalıdır.{/BODY}",
+    "UI_battle_activateMessage":  "Geliştirilmiş isabet ve otomatik tekerlek modu: etkin",
+    "UI_setting_fixWheelCruiseControl_text":  "Tekerlekler: hız sabitleyici düzeltmesi",
+    "UI_setting_fixWheelCruiseControl_tooltip":  "{HEADER}Bilgi:{/HEADER}{BODY}Cruise Control açıkken mod değişiminde aracın durmasını önler.{/BODY}",
+    "UI_setting_maxWheelMode_text":  "Tekerlekler: azami hızı koru",
+    "UI_setting_maxWheelMode_tooltip":  "{HEADER}Bilgi:{/HEADER}{BODY}Azami hızdayken manevra sırasında hız modunu kapatma.{/BODY}",
+    "UI_setting_buttonMaxMode_text":  "Kısayol: azami hızı koru",
+    "UI_setting_buttonMaxMode_tooltip":  "",
+    "UI_setting_autoActivateWheelMode_text":  "Tekerlekler: otomatik hız modu",
+    "UI_setting_autoActivateWheelMode_tooltip":  "{HEADER}Bilgi:{/HEADER}{BODY}Hız modu ile manevra modu arasında otomatik geçiş yapar.{/BODY}",
+    "UI_setting_buttonAutoMode_text":  "Kısayol: otomatik hız modu",
+    "UI_setting_buttonAutoMode_tooltip":  "",
+    "UI_battle_ON":  "AÇIK",
+    "UI_battle_OFF":  "KAPALI",
+    "version": 315
+}

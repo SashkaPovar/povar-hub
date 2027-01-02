@@ -1,0 +1,12 @@
+[
+  {
+    "itemID": "wg_commander_voices.views.VoicesCatalogView",
+    "type": "Layout",
+    "path": "coui://gui/wg_commander_voices/gameface/VoicesCatalogView.html",
+    "parameters": {
+      "entrance": "VoicesCatalogView",
+      "extension": "",
+      "impl": "gameface"
+    }
+  }
+]

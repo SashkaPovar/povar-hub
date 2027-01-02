@@ -1,0 +1,23 @@
+﻿{
+    "UI_description":  "精度提升与轮式自动模式",
+    "UI_setting_activateMessage_text":  "显示启用提示",
+    "UI_setting_activateMessage_tooltip":  "{HEADER}信息:{/HEADER}{BODY}在战斗中显示启用提示。{/BODY}",
+    "UI_setting_fixAccuracyInMove_text":  "停车后保持瞄准精度",
+    "UI_setting_fixAccuracyInMove_tooltip":  "{HEADER}信息:{/HEADER}{BODY}车辆移动后停下时，保持当前瞄准，避免因停车产生的额外散布。{/BODY}",
+    "UI_setting_serverTurret_text":  "炮塔同步（服务器准星）",
+    "UI_setting_serverTurret_tooltip":  "{HEADER}信息:{/HEADER}{BODY}将炮塔对齐到服务器准星坐标。需要在设置里启用“服务器准星”。{/BODY}",
+    "UI_battle_activateMessage":  "精度提升与轮式自动模式：已启用",
+    "UI_setting_fixWheelCruiseControl_text":  "轮式：巡航控制修复",
+    "UI_setting_fixWheelCruiseControl_tooltip":  "{HEADER}信息:{/HEADER}{BODY}开启巡航时切换轮式模式不会让车辆停下。{/BODY}",
+    "UI_setting_maxWheelMode_text":  "轮式：保持最高速度",
+    "UI_setting_maxWheelMode_tooltip":  "{HEADER}信息:{/HEADER}{BODY}达到最高速度时，转向也不会退出高速模式。{/BODY}",
+    "UI_setting_buttonMaxMode_text":  "热键：保持最高速度",
+    "UI_setting_buttonMaxMode_tooltip":  "",
+    "UI_setting_autoActivateWheelMode_text":  "轮式：自动高速模式",
+    "UI_setting_autoActivateWheelMode_tooltip":  "{HEADER}信息:{/HEADER}{BODY}在高速模式与机动模式之间自动切换。{/BODY}",
+    "UI_setting_buttonAutoMode_text":  "热键：自动高速模式",
+    "UI_setting_buttonAutoMode_tooltip":  "",
+    "UI_battle_ON":  "开启",
+    "UI_battle_OFF":  "关闭",
+    "version": 315
+}

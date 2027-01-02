@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2026-12-29 22:32",
+  "UpdatedAt": "2027-01-02 14:57",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -10,13 +10,13 @@
     "https://cdn.jsdelivr.net/gh/SashkaPovar/povar-hub@main/"
   ],
   "Hub": {
-    "Version": "1.3.0",
+    "Version": "1.3.1",
     "MinVersion": "1.1.0",
     "Src": "hub/PovarHub.exe",
     "Url": "",
-    "Sha256": "bb40f7e996889c40fc99e8e5f369f582270039d5d08f28accb2ce8dd9f937e2c",
-    "Size": 1042944,
-    "Date": "28.12.2026",
+    "Sha256": "aa4bdde98517a1b13842bdc846c0836982b26999bff15c2e30023f5f7d15ce75",
+    "Size": 1145856,
+    "Date": "30.12.2026",
     "Changelog": [
       "Новый дизайн игрового лаунчера: левый док с кнопкой «Играть ▾», витрина рекомендаций, Топ-5 и Новинки за 14 дней",
       "3 цветовые гаммы (Флот, Сланец, Графит) — каждая в тёмной и светлой версии + плавные анимации интерфейса",
@@ -582,9 +582,373 @@
           "Size": 8207698
         }
       ]
+    },
+    {
+      "Id": "ekspoint_core",
+      "Name": "EkspointCore + BattleFlashCoreUI",
+      "Version": "1.47",
+      "AlwaysInstall": false,
+      "CleanPatterns": [
+        "*ekspointCore*.mtmod",
+        "*battleFlashCoreUI*.mtmod"
+      ],
+      "Files": [
+        {
+          "Src": "files/mods/ekspointCore.mtmod",
+          "Path": "ekspointCore.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "7217161d74b6c741d6b61d14b0ee7150c68f7f975ea84290341ddba8ecdffb59",
+          "Size": 225765
+        },
+        {
+          "Src": "files/mods/battleFlashCoreUI.mtmod",
+          "Path": "battleFlashCoreUI.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "6d6e7fb0ab90595bf28014efebc14c5fbd55a85a9dc768fa74788663cbe25e51",
+          "Size": 86529
+        }
+      ]
     }
   ],
   "Mods": [
+    {
+      "Id": "wg_commander_voices",
+      "Name": "Озвучки командиров WG",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "crew_equip",
+      "CategoryName": "Экипаж и оборудование",
+      "Version": "1.0.4",
+      "SizeMb": 9.8,
+      "SizeBytes": 10245386,
+      "ShortDesc": "126 эксклюзивных озвучек командиров из WoT (WG) с каталогом, портретами, предпрослушиванием и 3 режимами выбора (Одна / Несколько / Случайная каждый бой).",
+      "FullDesc": "Переносит до 126 эксклюзивных оригинальных озвучек командиров и полных экипажей из World of Tanks (WG) в «Мир танков» с сохранением оригинального качества звука. В ангаре открывается полноэкранный каталог с портретами, поиском, фильтрами по категориям и языкам, предпрослушиванием фраз и тремя режимами работы: «Одна», «Несколько» (ротация выбранных) и «Случайная каждый бой» (из всех установленных озвучек), а также защитой родных уникальных командиров Lesta.\n\nОсновной мод содержит каталог и интерфейс (9.8 МБ), а сами пакеты озвучек удобно докачиваются выборочно по категориям ниже.",
+      "Features": [
+        "126 оригинальных озвучек командиров и полных экипажей из WoT (WG) с быстрыми командами на языке командира",
+        "3 режима работы: «Одна», «Несколько» (ротация выбранных) и «Случайная каждый бой» (из всех установленных)",
+        "Полноэкранный каталог в «Списке модификаций» в ангаре: портреты, поиск, фильтры по категориям/языкам, предпрослушивание и все настройки мода в одном окне",
+        "Выборочная загрузка озвучек по 6 категориям в блоке «Дополнительные пакеты» — качайте только нужные"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "openwg_gameface"
+      ],
+      "CleanPatterns": [
+        "povar/*wg.commander.voices*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-31",
+      "Keywords": "озвучка озвучки голоса командиры wg wot eu экипаж звук случайная каждый бой терминатор рэмбо робокоп черепашки викинги козырьки ходячие мертвецы дюна мафия лара крофт дюк нюкем wolfenstein far cry думгай стейтем камбербэтч винни джонс йовович бушеми санта блогеры girls und panzer voice",
+      "RelatedIds": [
+        "crew_match",
+        "crew_dismiss_all"
+      ],
+      "PopularityScore": 0,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/wg_commander_voices.jpg",
+      "ScreenshotSha256": "eb60ef85a9fdd20fe92e5d929f6057d120bd52cc09af650eece08e57b97b4c6b",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "Без установки хотя бы одного пакета озвучек ниже каталог будет пуст — скачайте нужные категории в разделе «Дополнительные пакеты». В ангаре мод открывается через «Список модификаций» (справа внизу): все настройки (режимы, вкл/выкл, игнор родных уникальных командиров) находятся прямо в этом окне.",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.wg.commander.voices_1.0.4.mtmod",
+          "Path": "povar/povarmods.wg.commander.voices_1.0.4.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "c2264856aacfc193ca5e06d48ab6c6c0f202325ed571e171d42e408c6bcfd224",
+          "Size": 10245100
+        },
+        {
+          "Src": "files/configs/res_map/wg_commander_voices.json",
+          "Path": "res_map/wg_commander_voices.json",
+          "Target": "configs",
+          "KeepUserCopy": false,
+          "Sha256": "87c2db78dbf9dce89f91d672ba251ebed9ec46478f8146842f3a8a2cd4b97ead",
+          "Size": 286
+        }
+      ],
+      "Addons": [
+        {
+          "Id": "wg_voice_pack_celebrities",
+          "Name": "Знаменитости (5 озвучек)",
+          "Description": "Бенедикт Камбербэтч, Винни Джонс, Джейсон Стейтем, Милла Йовович, Стив Бушеми (Новогоднее наступление).",
+          "SizeBytes": 18945145,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [
+            "povar/audioww/*wg.voice.pack_celebrities*.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/voices-v1/povarmods.wg.voice.pack_celebrities_1.0.0.mtmod",
+              "Path": "povar/audioww/povarmods.wg.voice.pack_celebrities_1.0.0.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "528d72d10677ab45963cdc6de16ba93e2e6270b449f975f16b7f0dae3023bfed",
+              "Size": 18945145
+            }
+          ]
+        },
+        {
+          "Id": "wg_voice_pack_movies",
+          "Name": "Кино и сериалы (49 озвучек)",
+          "Description": "Терминатор 2 (Т-800, Т-1000, Джон и Сара Коннор), Рэмбо, Робокоп, Черепашки-ниндзя, Викинги, Острые козырьки, Ходячие мертвецы, Дюна, «Большой куш» (Борис «Бритва», Тони), Звёздный путь (Спок, Кирк, Ухура) и другие.",
+          "SizeBytes": 184702817,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [
+            "povar/audioww/*wg.voice.pack_movies*.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/voices-v1/povarmods.wg.voice.pack_movies_1.0.0.mtmod",
+              "Path": "povar/audioww/povarmods.wg.voice.pack_movies_1.0.0.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "436856dedfd22ae02974f2eb972990ca4d2d6ba01ac41dd5628a531ef0ab089f",
+              "Size": 184702817
+            }
+          ]
+        },
+        {
+          "Id": "wg_voice_pack_games",
+          "Name": "Игры (24 озвучки)",
+          "Description": "DOOM (Думгай), Tomb Raider (Лара Крофт), Дюк Нюкем, Mafia (Томми Анджело, Сальери), Wolfenstein (Бласковиц), Far Cry (Пэйган Мин), Коммандер Фира и другие герои.",
+          "SizeBytes": 91404620,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [
+            "povar/audioww/*wg.voice.pack_games*.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/voices-v1/povarmods.wg.voice.pack_games_1.0.0.mtmod",
+              "Path": "povar/audioww/povarmods.wg.voice.pack_games_1.0.0.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "628d002bf8a1fdc81466a8323c3d63c0d2b386686c47f86152038ea00a856859",
+              "Size": 91404620
+            }
+          ]
+        },
+        {
+          "Id": "wg_voice_pack_bloggers",
+          "Name": "Блогеры и стримеры (21 озвучка)",
+          "Description": "QuickyBaby, Skill4ltu, Dakillzor, Mailand, MouzAkrobat, HandOfBlood, MartyVole, Cygan и другие.",
+          "SizeBytes": 82435874,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [
+            "povar/audioww/*wg.voice.pack_bloggers*.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/voices-v1/povarmods.wg.voice.pack_bloggers_1.0.0.mtmod",
+              "Path": "povar/audioww/povarmods.wg.voice.pack_bloggers_1.0.0.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "a8c8c1a42ad9ef9c22dfe16a44ab437450f099faa6149d196c8c3d8c481bafef",
+              "Size": 82435874
+            }
+          ]
+        },
+        {
+          "Id": "wg_voice_pack_events",
+          "Name": "События и спецоперации (16 озвучек)",
+          "Description": "Единственные русскоязычные озвучки (Ханнелора Риттер RU, Яна Фольта RU), а также Санта Клаус, Гуань Юй, Макс фон Кригер, Эрмелинда, Агент QuickyBaby и другие командиры событий.",
+          "SizeBytes": 66512754,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [
+            "povar/audioww/*wg.voice.pack_events*.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/voices-v1/povarmods.wg.voice.pack_events_1.0.0.mtmod",
+              "Path": "povar/audioww/povarmods.wg.voice.pack_events_1.0.0.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "f24049dd144456bbca141ee58696e04a49ec2527362a5e69f97dc9709e0f0ac1",
+              "Size": 66512754
+            }
+          ]
+        },
+        {
+          "Id": "wg_voice_pack_gup",
+          "Name": "Girls und Panzer (11 озвучек)",
+          "Description": "Командиры и полные экипажи из аниме Girls und Panzer: Дарджилинг, Эрика, Арису Симада, Кей, Мика, Эрвин и др.",
+          "SizeBytes": 62836957,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [
+            "povar/audioww/*wg.voice.pack_gup*.mtmod"
+          ],
+          "Files": [
+            {
+              "Src": "",
+              "Url": "https://github.com/SashkaPovar/povar-hub/releases/download/voices-v1/povarmods.wg.voice.pack_gup_1.0.0.mtmod",
+              "Path": "povar/audioww/povarmods.wg.voice.pack_gup_1.0.0.mtmod",
+              "Target": "mods",
+              "KeepUserCopy": false,
+              "Sha256": "bd106d51976870a93a9b2d72899f21eed5a5d24f27bd28210421e59866c7e34b",
+              "Size": 62836957
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "minimal_clock",
+      "Name": "Часы в ангаре и бою",
+      "Author": "PovarMods",
+      "IsPovar": true,
+      "Category": "battle_ui",
+      "CategoryName": "Интерфейс и графика",
+      "Version": "1.0.3",
+      "SizeMb": 0.1,
+      "SizeBytes": 74333,
+      "ShortDesc": "Минималистичный виджет времени и даты для ангара и боя с перетаскиванием и двумя стилями.",
+      "FullDesc": "Лёгкий минималистичный виджет часов и даты для ангара и боя в «Мире танков». Поддерживает два стиля оформления («Тёмная плашка» и «Только текст»), выбор формата с датой, днём недели и секундами, свободное перетаскивание мышкой с привязкой к 4 краям экрана под любое разрешение и масштаб интерфейса. Автоматически скрывается на экранах Tab, Esc, загрузки и при скрытии интерфейса (V).",
+      "Features": [
+        "Работа в ангаре и бою (можно выбрать только ангар, только бой или оба режима)",
+        "Два стиля оформления: «Тёмная плашка» с прозрачностью и «Только текст» с выбором цвета и масштаба",
+        "Гибкий формат отображения: время, дата, день недели и опциональные секунды",
+        "Свободное перетаскивание мышкой (в ангаре напрямую, в бою с зажатым Ctrl) с привязкой к 4 углам экрана",
+        "Живой предпросмотр изменений прямо в окне настроек ModsSettingsAPI и нулевая нагрузка при выключении"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/*minimal.clock*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-30",
+      "Keywords": "часы время дата календарь секунды ангар бой виджет minimal clock",
+      "RelatedIds": [
+        "battle_notifications",
+        "mode_session_stats"
+      ],
+      "PopularityScore": 0,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/minimal_clock.jpg",
+      "ScreenshotSha256": "a87e446a7f5e1c239ee7f1e5dbbe7524d8dd73907a8c4cd21e6f6491c8a49b3b",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.minimal.clock_1.0.3.mtmod",
+          "Path": "povar/povarmods.minimal.clock_1.0.3.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "ce3c0b49607bfbeb6e6fa0ca7942965c29f26cea69375048ae435ff2fc6e7755",
+          "Size": 74333
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "sniper_reverse_zoom",
+      "Name": "Обратный зум (идея AL1ne)",
+      "Author": "PovarMods (идея: AL1ne)",
+      "IsPovar": true,
+      "Category": "aim",
+      "CategoryName": "Прицел и стрельба",
+      "Version": "1.1.2",
+      "SizeMb": 0.1,
+      "SizeBytes": 18840,
+      "ShortDesc": "Обратный зум снайперского прицела (x0.0–x1.75) для удобного контроля в клинче и ближнем бою.",
+      "FullDesc": "Добавляет настраиваемые шаги обратного зума в снайперском прицеле (x0.0, x0.25, x0.5, x0.75, x1.0, x1.25, x1.5, x1.75), сохраняя все стандартные кратности игры (x2–x25). Особенно полезен в клинчах и ближнем бою: позволяет отдалить камеру прямо в снайперском режиме, чтобы полностью контролировать действия противника, направление его ствола и уязвимые зоны. Также интегрируется со стартовой кратностью клиента и позволяет расширить отдаление аркадной камеры на +5 м или +10 м.\n\nИдея модификации: AL1ne · Разработка: PovarMods.",
+      "Features": [
+        "Обратный зум в снайперском прицеле (от x0.0 до x1.75) — полный контроль танка противника в клинче и ближнем бою",
+        "Гибкое включение только нужных шагов с полным сохранением стандартных кратностей игры (x2, x4, x8, x16, x25)",
+        "Настройка стартового зума при первом входе в прицел: x1.0 или по настройкам игры",
+        "Дополнительное отдаление аркадной камеры: +5 м (-1 шаг колеса) или +10 м (-2 шага)",
+        "Удобная настройка всех параметров прямо в ангаре через ModsSettingsAPI"
+      ],
+      "AuthorUrl": "https://t.me/povar_mods",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "modssettingsapi"
+      ],
+      "CleanPatterns": [
+        "povar/*sniper.reverse.zoom*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-30",
+      "Keywords": "обратный зум клинч клинчи ближний бой кратность прицела снайперский x0 x0.5 x1 x1.5 отдаление камеры аркадная zoom sniper reverse al1ne",
+      "RelatedIds": [
+        "commander_view",
+        "aim_circle_progress",
+        "no_gun_lift"
+      ],
+      "PopularityScore": 0,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/sniper_reverse_zoom.jpg",
+      "ScreenshotSha256": "afa4290032b3873c8872eb55ec7a2f06ae4174e8113212826372a5f2a0f081a4",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "",
+      "Files": [
+        {
+          "Src": "files/mods/povar/povarmods.sniper.reverse.zoom_1.1.2.mtmod",
+          "Path": "povar/povarmods.sniper.reverse.zoom_1.1.2.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "5045904806f599c37606ebff5921a5a664cceae0553b21ba617632a28bd2f093",
+          "Size": 18840
+        }
+      ],
+      "Addons": []
+    },
     {
       "Id": "dual_gun_second_circle",
       "Name": "Прицел залпа двустволки",
@@ -592,9 +956,9 @@
       "IsPovar": true,
       "Category": "aim",
       "CategoryName": "Прицел и стрельба",
-      "Version": "1.0.2",
+      "Version": "1.1.0",
       "SizeMb": 0.1,
-      "SizeBytes": 62909,
+      "SizeBytes": 90745,
       "ShortDesc": "При зажатии залпа плавно превращает круг сведения двуствольного танка в точный контур обоих стволов.",
       "FullDesc": "При зажатии залпа на двуствольных танках плавно трансформирует круг сведения в точный контур обоих стволов. Нативный рендер без лага и пунктира, 5 стилей на выбор и полная совместимость с модом «Индикатор и стиль круга сведения».",
       "Features": [
@@ -639,12 +1003,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.dual.gun.second.circle_1.0.2.mtmod",
-          "Path": "povar/povarmods.dual.gun.second.circle_1.0.2.mtmod",
+          "Src": "files/mods/povar/povarmods.dual.gun.second.circle_1.1.0.mtmod",
+          "Path": "povar/povarmods.dual.gun.second.circle_1.1.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "de9f4998a9caa73548d9f7ff89120422b0183fb4d6aa3008794c039b6daa8c05",
-          "Size": 62909
+          "Sha256": "ec040bded64f75350f1861166353743e66bc45037b5f689be233117c8f7eb165",
+          "Size": 90745
         }
       ],
       "Addons": []
@@ -720,9 +1084,9 @@
       "IsPovar": true,
       "Category": "armor",
       "CategoryName": "Броня и попадания",
-      "Version": "1.0.2",
+      "Version": "1.0.4",
       "SizeMb": 5.8,
-      "SizeBytes": 6031508,
+      "SizeBytes": 6052892,
       "ShortDesc": "Динамические декали модулей, экипажа и командирских лючков на внешней броне танков с нулевой потерей FPS.",
       "FullDesc": "Отображает плоские декали расположения внутренних модулей (боеукладка, баки, двигатель), членов экипажа и командирских лючков прямо на внешней броне всех машин «Мира танков» (включая 11 уровень и качающиеся башни) на основе точной геометрии из официального арсенала.\n\nРаботает на нативном C++ движке BigWorld.StickerModel (0 мс Python-нагрузки на движение танков), поддерживает показ только в снайперском прицеле, по удержанию/переключению клавиши (например, Alt) или всегда, а также удобный предпросмотр прямо в ангаре (без конфликтов с 3D-инспектором брони).",
       "Features": [
@@ -767,12 +1131,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.hitzone.decals_1.0.2.mtmod",
-          "Path": "povar/povarmods.hitzone.decals_1.0.2.mtmod",
+          "Src": "files/mods/povar/povarmods.hitzone.decals_1.0.4.mtmod",
+          "Path": "povar/povarmods.hitzone.decals_1.0.4.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "59d0b144dd133c959bd1d382affff02651810365540bad304e6ce2422316e9e0",
-          "Size": 6031508
+          "Sha256": "f8d2ae7d70f9df7f42b34493dd194066df89061c3a18345a006550723e5c45f6",
+          "Size": 6052892
         }
       ],
       "Addons": []
@@ -971,9 +1335,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар и карусель",
-      "Version": "0.1.4",
-      "SizeMb": 0.1,
-      "SizeBytes": 59824,
+      "Version": "0.2.0",
+      "SizeMb": 0.2,
+      "SizeBytes": 164801,
       "ShortDesc": "Снимает стандартные лимиты друзей (300) и ЧС (1000), защищает от вылетов при большом ЧС и умеет безопасно его очищать.",
       "FullDesc": "Позволяет расширить стандартные лимиты списка друзей и чёрного списка в «Мире танков» через настройки ModsSettingsAPI (с автоматическим переносом лимитов из старого AntiToxicity.json).\n\nВстроенная оптимизация провайдера контактов защищает клиент от вылета по памяти Scaleform (MaxSegments: 32) при открытии огромных списков ЧС. При превышении стандартных лимитов (>300 друзей или >1000 в ЧС) мод автоматически создаёт однократную резервную копию контактов по аккаунту, а для разгрузки ЧС предусмотрена безопасная пошаговая очистка с окном подтверждения и автоматической паузой в бою.",
       "Features": [
@@ -1014,12 +1378,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.extended.blacklist.friends_0.1.4.mtmod",
-          "Path": "povar/povarmods.extended.blacklist.friends_0.1.4.mtmod",
+          "Src": "files/mods/povar/povarmods.extended.blacklist.friends_0.2.0.mtmod",
+          "Path": "povar/povarmods.extended.blacklist.friends_0.2.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "a061c4d8f266dd2d4fa6497bf373c70752a424dca670b60f475bf084bfbbbad4",
-          "Size": 59824
+          "Sha256": "65be808cc5effa906603b03bbda22c69f4fb52f63917ac963f0fa20627bbd708",
+          "Size": 164801
         }
       ],
       "Addons": []
@@ -1091,9 +1455,9 @@
       "IsPovar": true,
       "Category": "onslaught",
       "CategoryName": "Натиск и связь",
-      "Version": "0.2.9",
-      "SizeMb": 0.1,
-      "SizeBytes": 17120,
+      "Version": "0.3.12",
+      "SizeMb": 0.2,
+      "SizeBytes": 250346,
       "ShortDesc": "Подсвечивает говорящего в голосовом чате союзника в ушах команды и кругом на миникарте.",
       "FullDesc": "Когда союзник говорит в игровом голосовом чате, его строка в списке команды плавно подсвечивается бирюзовым цветом, а вокруг его значка на миникарте сразу появляется бирюзовое кольцо. После окончания речи обе метки плавно исчезают.\n\nРассчитан на Натиск, случайные бои со взводной связью и другие командные режимы со стандартными панелями. Работает строго по событиям штатного голосового чата игры (внешние программы связи не поддерживаются). В реплеях и у наблюдателя мод автоматически отключается.",
       "Features": [
@@ -1135,12 +1499,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.who_is_speaking_0.2.9.mtmod",
-          "Path": "povar/povarmods.who_is_speaking_0.2.9.mtmod",
+          "Src": "files/mods/povar/povarmods.who_is_speaking_0.3.12.mtmod",
+          "Path": "povar/povarmods.who_is_speaking_0.3.12.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "d7ed90ce5b2f71f73aa8603c317c885856088baa5a962a35c9280d3e2e023d29",
-          "Size": 17120
+          "Sha256": "79f9472287ad45680ffb10a8bad21a1ac0b1532939f47270634202cffe6036f6",
+          "Size": 250346
         }
       ],
       "Addons": []
@@ -1152,9 +1516,9 @@
       "IsPovar": true,
       "Category": "stats",
       "CategoryName": "Статистика",
-      "Version": "1.4.27",
+      "Version": "1.4.28",
       "SizeMb": 11.9,
-      "SizeBytes": 12436929,
+      "SizeBytes": 12439163,
       "ShortDesc": "Отметки на стволах, знаки классности, сессионка, аналитика 50 карт, рекорды и музей 3-х отметок.",
       "FullDesc": "Комплексный трекер прогресса и статистики для «Мира танков» 1.47+. Показывает расчёт отметок на стволах и знаков классности, подробную сессионную статистику, аналитику по картам, личные рекорды и музей 3-х отметок.",
       "Features": [
@@ -1200,12 +1564,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.marks_1.4.27.mtmod",
-          "Path": "povar/povarmods.marks_1.4.27.mtmod",
+          "Src": "files/mods/povar/povarmods.marks_1.4.28.mtmod",
+          "Path": "povar/povarmods.marks_1.4.28.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "2a7a8aff0db56d68b0f530bfd0a6706bf03c48111c964490af6451bd21e3d37e",
-          "Size": 12436929
+          "Sha256": "588a74bc580ae73bddec1f04ca5c870494dafe03638a990354fe167dca476283",
+          "Size": 12439163
         }
       ],
       "Addons": []
@@ -1217,9 +1581,9 @@
       "IsPovar": true,
       "Category": "armor",
       "CategoryName": "Броня и попадания",
-      "Version": "3.4.5",
+      "Version": "3.4.6",
       "SizeMb": 28.9,
-      "SizeBytes": 30334130,
+      "SizeBytes": 30334128,
       "ShortDesc": "3D-просмотр попаданий в студии и на карте боя, слой брони с баллистикой ±15% и килкам.",
       "FullDesc": "BattleHits 3.0 — полностью переработанный инструмент для анализа выстрелов и брони в ангаре на базе Gameface. Открывается прямо из вкладки «Попадания» в шапке ангара.\n\nПоказывает каждое попадание в 3D-студии или прямо на реальной карте боя с учётом позы башни и ствола, разрушаемых объектов, траектории 8 типов снарядов и точного расчёта приведённой брони по баллистике «Мира танков» (±15%). История боёв хранится в быстрой базе SQLite с разделением по аккаунтам.",
       "Features": [
@@ -1264,12 +1628,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.battlehits_3.4.5.mtmod",
-          "Path": "povar/povarmods.battlehits_3.4.5.mtmod",
+          "Src": "files/mods/povar/povarmods.battlehits_3.4.6.mtmod",
+          "Path": "povar/povarmods.battlehits_3.4.6.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "3b956f9b1a201262cf963b395105b8d0d039b2eec1c4fec48431da74018be18c",
-          "Size": 30334130
+          "Sha256": "8dc569db3be8194f2f38c538fc91007637312d133985cfbf9a0e4a1023bffcc9",
+          "Size": 30334128
         }
       ],
       "Addons": []
@@ -1452,7 +1816,7 @@
       "CategoryName": "Натиск и связь",
       "Version": "4.0.0",
       "SizeMb": 7.5,
-      "SizeBytes": 7814003,
+      "SizeBytes": 7813999,
       "ShortDesc": "Единый комплекс модов для соревновательного режима «Натиск».",
       "FullDesc": "Объединяет все ключевые инструменты для «Натиска» в одном пакете: аналитика очков престижа и сессий, индикаторы ролевых навыков (ORSI), предупреждения об артударе и авиаударе (Fire Support Warning), маркеры дымовых зон и пропуск 30-секундного отсчёта в реплеях.",
       "Features": [
@@ -1510,8 +1874,8 @@
           "Path": "povar/povarmods.onslaught.pack.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "5599ce13bc4add6cf75867459dc964e98a3d0c5a0cfedfcd65245c200feb9762",
-          "Size": 7812357
+          "Sha256": "776a154410e34a9d8006966714caaaef8e840eaedc8aed8b597527e4752f682a",
+          "Size": 7812353
         },
         {
           "Src": "files/configs/povar/ofsw/settings.json",
@@ -1678,7 +2042,9 @@
         "povar/*ears_hp_color*.mtmod",
         "povar/*ears_hp_color*.pyc"
       ],
-      "Conflicts": [],
+      "Conflicts": [
+        "xvm"
+      ],
       "IsNew": true,
       "AddedDate": "2026-12-27",
       "Keywords": "цвета уши маркеры otm разлом миникарта контуры обводка чат килллог colorchoice",
@@ -1891,9 +2257,9 @@
       "IsPovar": true,
       "Category": "hangar",
       "CategoryName": "Ангар",
-      "Version": "0.7.1",
+      "Version": "0.8.0",
       "SizeMb": 0.1,
-      "SizeBytes": 55366,
+      "SizeBytes": 74236,
       "ShortDesc": "Быстрая загрузка пресетов БК и расходников через контекстное меню.",
       "FullDesc": "Мод позволяет создавать до 12 готовых пресетов боекомплекта и расходников и применять их в один клик через контекстное меню ПКМ прямо в ангаре.",
       "Features": [
@@ -1934,12 +2300,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.ammo.equipment.preset_0.7.1.mtmod",
-          "Path": "povar/povarmods.ammo.equipment.preset_0.7.1.mtmod",
+          "Src": "files/mods/povar/povarmods.ammo.equipment.preset_0.8.0.mtmod",
+          "Path": "povar/povarmods.ammo.equipment.preset_0.8.0.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "f80728f35665bea0a1cbd8f8f3453e3823521e8b9088b5591a56155fd64dfb51",
-          "Size": 55366
+          "Sha256": "ad74dd0c82247150bf2cc1f7ea48548b2c24daca0676dbb246220e617aa7341b",
+          "Size": 74236
         }
       ],
       "Addons": []
@@ -1971,7 +2337,9 @@
         "povar/*battle_hp*.mtmod",
         "povar/*battlehp*.pyc"
       ],
-      "Conflicts": [],
+      "Conflicts": [
+        "xvm"
+      ],
       "IsNew": false,
       "AddedDate": "2026-11-28",
       "Keywords": "хп hp прочность уши команды очки здоровья",
@@ -2200,9 +2568,9 @@
       "IsPovar": true,
       "Category": "quests_login",
       "CategoryName": "Задачи и вход",
-      "Version": "1.0.3",
+      "Version": "1.0.4",
       "SizeMb": 0.1,
-      "SizeBytes": 23118,
+      "SizeBytes": 31255,
       "ShortDesc": "Уведомление в ангаре о неполученной суточной награде.",
       "FullDesc": "Проверяет статус отметки в ежедневном табель-календаре Lesta и вежливо напоминает забрать суточный подарок при входе в игру.",
       "Features": [
@@ -2242,12 +2610,12 @@
       "ExtraNote": "",
       "Files": [
         {
-          "Src": "files/mods/povar/povarmods.daily.checkin.helper_1.0.3.mtmod",
-          "Path": "povar/povarmods.daily.checkin.helper_1.0.3.mtmod",
+          "Src": "files/mods/povar/povarmods.daily.checkin.helper_1.0.4.mtmod",
+          "Path": "povar/povarmods.daily.checkin.helper_1.0.4.mtmod",
           "Target": "mods",
           "KeepUserCopy": false,
-          "Sha256": "f6b5cddfb5991a76baef0c5c5f56ba5b50756940097c71550d16293a90fcce79",
-          "Size": 22857
+          "Sha256": "9a1e87a77121e84cd54d213f5cad6d6afbf84e9e2c55bffea3c0600074753f28",
+          "Size": 30994
         },
         {
           "Src": "files/configs/daily_checkin_helper/settings.json",
@@ -2324,6 +2692,8 @@
           "Name": "Лесной ангар (Классический)",
           "Description": "Атмосферный лесной ангар с палаткой и природой.",
           "SizeBytes": 391739050,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2347,6 +2717,8 @@
           "Name": "Осенний день 2024",
           "Description": "Солнечный осенний ангар «Мира танков» 2024 года.",
           "SizeBytes": 265752081,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2370,6 +2742,8 @@
           "Name": "Портал 2025",
           "Description": "Тематический праздничный ангар «Портал» 2025 года.",
           "SizeBytes": 275226229,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2393,6 +2767,8 @@
           "Name": "Хэллоуин 2021 (Мирный-13)",
           "Description": "Мрачный атмосферный ангар события Хэллоуин 2021.",
           "SizeBytes": 740331769,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2416,6 +2792,8 @@
           "Name": "Хэллоуин 2018",
           "Description": "Классический хэллоуинский ангар 2018 года.",
           "SizeBytes": 424264176,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2439,6 +2817,8 @@
           "Name": "Танковый футбол 2018",
           "Description": "Стадион и праздничный ангар события «Танковый футбол 2018».",
           "SizeBytes": 161016929,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2462,6 +2842,8 @@
           "Name": "100 лет танкам (2016)",
           "Description": "Исторический юбилейный ангар к 100-летию танкостроения.",
           "SizeBytes": 120613800,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2485,6 +2867,8 @@
           "Name": "Gamescom 2016",
           "Description": "Выставочный ангар Gamescom 2016.",
           "SizeBytes": 248538451,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2508,6 +2892,8 @@
           "Name": "Tankfest Бовингтон 2016",
           "Description": "Ангар фестиваля Tankfest в Бовингтоне (2016).",
           "SizeBytes": 192924614,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -2531,6 +2917,8 @@
           "Name": "WGL Гранд-финал 2016",
           "Description": "Киберспортивный ангар Гранд-финала WGL 2016.",
           "SizeBytes": 99840056,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
           "Requires": [
             "hangars_shared_assets"
           ],
@@ -4397,6 +4785,1924 @@
         }
       ],
       "Addons": []
+    },
+    {
+      "Id": "efficiency_calc",
+      "Name": "Калькулятор WN8 / EFF в бою",
+      "Author": "Ekspoint",
+      "IsPovar": false,
+      "Category": "stats",
+      "CategoryName": "Статистика",
+      "Version": "1.47",
+      "SizeMb": 0.1,
+      "SizeBytes": 87432,
+      "ShortDesc": "Показывает ваш текущий WN8, EFF (РЭ) и урон в реальном времени прямо во время боя.",
+      "FullDesc": "Калькулятор эффективности в бою от Ekspoint рассчитывает и отображает ваши рейтинги WN8, EFF (РЭ), XTE, нанесённый урон и отклонение от среднего урона по серверу прямо по ходу боя без установки XVM. Ниже в блоке «Дополнительные пакеты» можно в один клик переключить стиль оформления — от минималистичного счётчика до расширенного FULL и вариантов NooBooL со знаками классности.",
+      "Features": [
+        "Расчёт рейтингов WN8, EFF (РЭ), XTE и нанесённого урона в реальном времени без XVM",
+        "11 готовых стилей оформления на выбор прямо в карточке (FULL, ProTanki, минимализм, NooBooL V1/V2 со знаками классности)",
+        "Гибкая ручная настройка шрифтов, цветов и макросов в mods/configs/ekspoint/mod_calculator_rankings_battle.json"
+      ],
+      "AuthorUrl": "https://wotsite.net/mody-dlya-world-of-tanks/12161-kalkulyator-effektivnosti-v-boyu-dlya-wot.html",
+      "Changelog": [],
+      "Requires": [
+        "ekspoint_core"
+      ],
+      "CleanPatterns": [
+        "*calculator_rankings_battle*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-30",
+      "Keywords": "кпд wn8 eff рэ xte эффективность калькулятор рейтинг урон в бою ekspoint noobool знаки классности",
+      "RelatedIds": [
+        "mode_session_stats",
+        "marks_mastery"
+      ],
+      "PopularityScore": 0,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/efficiency_calc.jpg",
+      "ScreenshotSha256": "b5cef3f2d3f6cadf9a661a35afd3bbfeeba2ab49d2447b7f30c3408e14c76a48",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "Выбрать готовый стиль оформления (WN8, EFF, FULL, ProTanki, NooBooL V1/V2) можно ниже в разделе «Дополнительные пакеты».",
+      "Files": [
+        {
+          "Src": "files/mods/calculator_rankings_battle.mtmod",
+          "Path": "calculator_rankings_battle.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "8f120496e619c5e078f5f190d47c4bd52f61d0da91aa2bb66919f2be7cfdb4c5",
+          "Size": 83765
+        },
+        {
+          "Src": "files/configs/ekspoint/mod_calculator_rankings_battle.json",
+          "Path": "ekspoint/mod_calculator_rankings_battle.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "bc9873eb2a96fa3cb7d0c9a034399126e1fb6ae01a661d96b8f4073f14b71715",
+          "Size": 3667
+        }
+      ],
+      "Addons": [
+        {
+          "Id": "eff_preset_full",
+          "Name": "Расширенный (FULL) — по умолчанию",
+          "Description": "WN8, EFF, XTE, норма урона, нанесённый/средний урон, расходы и калибр.",
+          "SizeBytes": 3667,
+          "ScreenshotUrl": "screenshots/eff_preset_full.jpg",
+          "ScreenshotSha256": "10636000d68a9d468860f6139bbbccfcf85da2b81b84b47be82bcfe0a6ff3420",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/full/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "bc9873eb2a96fa3cb7d0c9a034399126e1fb6ae01a661d96b8f4073f14b71715",
+              "Size": 3667
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_protanki",
+          "Name": "Стиль ProTanki (WN8 + EFF + Урон + DIFF)",
+          "Description": "Рейтинги EFF и WN8, нанесённый урон и отклонение от среднего урона по серверу.",
+          "SizeBytes": 8111,
+          "ScreenshotUrl": "screenshots/eff_preset_protanki.jpg",
+          "ScreenshotSha256": "fad9d4e2812790acce19f8d5962b0ae6a37b9ebe61ef95efdfd49478a4b1d90a",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/protanki/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "2c5384fd197e17dc5cddd3c99e56330b496a45527fdc72907d5d172c561022ad",
+              "Size": 8111
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_wn8_eff_dmg",
+          "Name": "WN8 + EFF + Урон",
+          "Description": "Компактная строка с обоими рейтингами эффективности и нанесённым уроном.",
+          "SizeBytes": 7850,
+          "ScreenshotUrl": "screenshots/eff_preset_wn8_eff_dmg.jpg",
+          "ScreenshotSha256": "221dff7577b2e9ab009c92365199dd2afc38a719d03a9b57b62c28f2ef328577",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/wn8_eff_dmg/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "524847338cd70107422bccde88ee7f80fd42ecdf3325932ce9d22c67ee392b53",
+              "Size": 7850
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_wn8_dmg",
+          "Name": "WN8 + Урон",
+          "Description": "Минималистичный вариант: только рейтинг WN8 и счётчик нанесённого урона.",
+          "SizeBytes": 7797,
+          "ScreenshotUrl": "screenshots/eff_preset_wn8_dmg.jpg",
+          "ScreenshotSha256": "1b3c35e449539a2868adeab258e2eb899fad23e1038fe785b1c013ae24774583",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/wn8_dmg/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "f45ec9580e3f13877a3d8b708cbd341f06621abd1e981bf08927db41ddb93b44",
+              "Size": 7797
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_eff_dmg",
+          "Name": "EFF (РЭ) + Урон",
+          "Description": "Минималистичный вариант: рейтинг эффективности РЭ и счётчик урона.",
+          "SizeBytes": 7797,
+          "ScreenshotUrl": "screenshots/eff_preset_eff_dmg.jpg",
+          "ScreenshotSha256": "bdb1b867bf0ba82d08c7b5297eb396172c4beb3e1c8c5a121cfca877ed7e12af",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/eff_dmg/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "c3ba0c984fe6525020a41754b1732d88c22328434c1bd3a503649f834553d268",
+              "Size": 7797
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_wn8_eff",
+          "Name": "WN8 + EFF (два рейтинга)",
+          "Description": "Компактный вывод только двух рейтингов без счётчика урона.",
+          "SizeBytes": 7822,
+          "ScreenshotUrl": "screenshots/eff_preset_wn8_eff.jpg",
+          "ScreenshotSha256": "42317ee02f408c0ec8c7dd01a236224bb839f573ff19238d70c40f7446b1d547",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/wn8_eff/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "62f41a1e50caff837122d906183669f5ace07c710131736c279fcd5f0d8b5aaf",
+              "Size": 7822
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_wn8_only",
+          "Name": "Только WN8",
+          "Description": "Сверхкомпактный индикатор рейтинга WN8 в реальном времени.",
+          "SizeBytes": 7736,
+          "ScreenshotUrl": "screenshots/eff_preset_wn8_only.jpg",
+          "ScreenshotSha256": "645718cb1de2abd0d0bb6d417b6db4e54f953ccde6f1f3833e62be68a96e80e1",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/wn8_only/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "b5cce1fa79283ae458828a70ee0343fe1b670f0fd99cb4cef1b2ea6fe5b16628",
+              "Size": 7736
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_eff_only",
+          "Name": "Только EFF (РЭ)",
+          "Description": "Сверхкомпактный индикатор рейтинга эффективности РЭ.",
+          "SizeBytes": 7734,
+          "ScreenshotUrl": "screenshots/eff_preset_eff_only.jpg",
+          "ScreenshotSha256": "0c7d80cc4a1959cca4f3ae02c94394e0e9ed9f06078d682d602b0e74e197ac42",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/eff_only/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "4d0c114f15078c615536827d3ecf8c9aa587a885f8254289d029746c010a6952",
+              "Size": 7734
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_dmg_only",
+          "Name": "Супер-лайт (только урон)",
+          "Description": "Минимальный счётчик нанесённого урона в бою без рейтингов.",
+          "SizeBytes": 7708,
+          "ScreenshotUrl": "screenshots/eff_preset_dmg_only.jpg",
+          "ScreenshotSha256": "9a13ecb2c6f0a443ef4ad901bc49c0dc156ebc387e13a545ed94afa06c6cec6b",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/dmg_only/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "be90301c16b6086897f8db0ac2dbf397bafb930c4664bea8b8156b9f9f715463",
+              "Size": 7708
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_noobool_v1",
+          "Name": "NooBooL V1 (знаки классности)",
+          "Description": "Рейтинг эффективности с прогрессией знаков классности (3, 2, 1 степень и Мастер).",
+          "SizeBytes": 24999,
+          "ScreenshotUrl": "screenshots/eff_preset_noobool_v1.jpg",
+          "ScreenshotSha256": "3c268cfb13719ee92960cfd9b70aae4255c5d46941558d3a6a2659fa21eeaeff",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "1fce5d385dd77645a74ea6e676deffc177907e60e7348e22f09abd2f5d993898",
+              "Size": 6869
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/calculator_rankings_battle/img_00ff00.png",
+              "Path": "ekspoint/calculator_rankings_battle/#00ff00.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "d0635a63379efe3e68394d3c2fd94d45a81e2f9b57b6cfc02668ae5247a1fa07",
+              "Size": 3188
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/calculator_rankings_battle/img_66ff00.png",
+              "Path": "ekspoint/calculator_rankings_battle/#66ff00.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "c62e65f64349bcee50b431994bc0345ed00860931ce8dffc229212573b228e91",
+              "Size": 3866
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/calculator_rankings_battle/img_EE0001.png",
+              "Path": "ekspoint/calculator_rankings_battle/#EE0001.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "5a03dcdacfda682ba22bd7f263dccd4b2b4b7e9f687f7433873132ec0a170e7b",
+              "Size": 4531
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/calculator_rankings_battle/img_efff2c.png",
+              "Path": "ekspoint/calculator_rankings_battle/#efff2c.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "ce4dddf4830ea512a1503d6179db0c99f5bedf7f8925c2e45165692d4f38cef2",
+              "Size": 3214
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/calculator_rankings_battle/img_ff2400.png",
+              "Path": "ekspoint/calculator_rankings_battle/#ff2400.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "8d1ca92bd831a2731505109642163fd620fd26fcd0a9f13232c31b7952b42563",
+              "Size": 3160
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v1/ekspoint/calculator_rankings_battle/img_FFFFFF.png",
+              "Path": "ekspoint/calculator_rankings_battle/#FFFFFF.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "b53bfbb63e14f463af09a532e65663724bc811d4a1d6de07bdc71b99a5e5d01f",
+              "Size": 171
+            }
+          ]
+        },
+        {
+          "Id": "eff_preset_noobool_v2",
+          "Name": "NooBooL V2 (знаки классности)",
+          "Description": "Обновлённый вариант от NooBooL со знаками классности и контрастными плашками.",
+          "SizeBytes": 21338,
+          "ScreenshotUrl": "screenshots/eff_preset_noobool_v2.jpg",
+          "ScreenshotSha256": "996f9dbfff67c0b90bb9d5051bcba4570f34498122b8332a31437e0ed814d042",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/mod_calculator_rankings_battle.json",
+              "Path": "ekspoint/mod_calculator_rankings_battle.json",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "8835436b6b321a33ddea5ef8efc8532275f8571f878279d4b577bddc5eae4305",
+              "Size": 3208
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/calculator_rankings_battle/images/img_00ff00.png",
+              "Path": "ekspoint/calculator_rankings_battle/images/#00ff00.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "d0635a63379efe3e68394d3c2fd94d45a81e2f9b57b6cfc02668ae5247a1fa07",
+              "Size": 3188
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/calculator_rankings_battle/images/img_66ff00.png",
+              "Path": "ekspoint/calculator_rankings_battle/images/#66ff00.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "c62e65f64349bcee50b431994bc0345ed00860931ce8dffc229212573b228e91",
+              "Size": 3866
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/calculator_rankings_battle/images/img_EE0001.png",
+              "Path": "ekspoint/calculator_rankings_battle/images/#EE0001.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "5a03dcdacfda682ba22bd7f263dccd4b2b4b7e9f687f7433873132ec0a170e7b",
+              "Size": 4531
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/calculator_rankings_battle/images/img_efff2c.png",
+              "Path": "ekspoint/calculator_rankings_battle/images/#efff2c.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "ce4dddf4830ea512a1503d6179db0c99f5bedf7f8925c2e45165692d4f38cef2",
+              "Size": 3214
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/calculator_rankings_battle/images/img_ff2400.png",
+              "Path": "ekspoint/calculator_rankings_battle/images/#ff2400.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "8d1ca92bd831a2731505109642163fd620fd26fcd0a9f13232c31b7952b42563",
+              "Size": 3160
+            },
+            {
+              "Src": "files/configs/ekspoint_presets/noobool_v2/ekspoint/calculator_rankings_battle/images/img_FFFFFF.png",
+              "Path": "ekspoint/calculator_rankings_battle/images/#FFFFFF.png",
+              "Target": "configs",
+              "KeepUserCopy": false,
+              "Sha256": "b53bfbb63e14f463af09a532e65663724bc811d4a1d6de07bdc71b99a5e5d01f",
+              "Size": 171
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "server_turret_extended",
+      "Name": "Стволик Хаоса",
+      "Author": "Spoter",
+      "IsPovar": false,
+      "Category": "aim",
+      "CategoryName": "Прицел и стрельба",
+      "Version": "3.15",
+      "SizeMb": 0.1,
+      "SizeBytes": 93805,
+      "ShortDesc": "Синхронизация башни с серверным прицелом, точность при остановке и авто-режим колёсной техники.",
+      "FullDesc": "Мод «Стволик Хаоса» (Server Turret Extended) от Spoter синхронизирует поворот башни и орудия с координатами серверного прицела, удерживает сведение при резкой остановке, а также добавляет автоматическое переключение режимов и фикс круиз-контроля для колёсной техники. Настраивается в ангаре через Mods GUI.",
+      "Features": [
+        "Синхронизация поворота башни по координатам серверного прицела",
+        "Фиксация сведения при резкой остановке танка для сохранения точности",
+        "Автоматическое переключение скоростного и маневренного режимов на колёсной технике",
+        "Фикс круиз-контроля и удержание максимальной скорости для колёсников (с горячими клавишами)",
+        "Гибкая настройка каждого модуля прямо в ангаре (Mods GUI)"
+      ],
+      "AuthorUrl": "https://github.com/spoter/spoter-mods",
+      "Changelog": [],
+      "Requires": [
+        "modslistapi",
+        "guiflash",
+        "mods_gui"
+      ],
+      "CleanPatterns": [
+        "spoter/*server_turret_extended*.mtmod"
+      ],
+      "Conflicts": [],
+      "IsNew": true,
+      "AddedDate": "2026-12-30",
+      "Keywords": "стволик хаоса серверный прицел точность остановка башня колёсники колесники круиз контроль spoter server turret extended",
+      "RelatedIds": [
+        "responsive_reticle",
+        "rescale_reticle",
+        "aim_circle_progress"
+      ],
+      "PopularityScore": 0,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/server_turret_extended.jpg",
+      "ScreenshotSha256": "91f3765f8e9f4dd4892a8c673dc9e42df1d4a775898299a7056eed45f7ddda72",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "Для работы синхронизации башни обязательно включите «Использовать серверный прицел» в настройках игры (вкладка «Игра»).",
+      "Files": [
+        {
+          "Src": "files/mods/spoter/mod_server_turret_extended_3.15.mtmod",
+          "Path": "spoter/mod_server_turret_extended_3.15.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "8194baa391df63a93f194378f62431794d444393cabcf4d98020a3c78fb1e9d4",
+          "Size": 24780
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/bg.json",
+          "Path": "spoter/serverTurretExtended/i18n/bg.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "1052bfda73903394f938c90e4dfcb7381b885f835bd2826c2fc80fb7f3e6ce68",
+          "Size": 2590
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/cs.json",
+          "Path": "spoter/serverTurretExtended/i18n/cs.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "c0e58ae25079af2a5f204817fe6aa0a385b3e7dc3121b9ed538eee7130e58764",
+          "Size": 2006
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/da.json",
+          "Path": "spoter/serverTurretExtended/i18n/da.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "49d77c87dd66040aa0271dd57e870af6bc27dcf560e5ab9278adc4779902b6ac",
+          "Size": 1861
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/de.json",
+          "Path": "spoter/serverTurretExtended/i18n/de.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "4338b2b3b6b60a9ce99372f9b2470bfb2232fa9adb2e2b2bb59558230a11eba4",
+          "Size": 1980
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/el.json",
+          "Path": "spoter/serverTurretExtended/i18n/el.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "b61cd5417518f4364f798d48e6d724fd3e7b58d865a4607366363a12a42f918e",
+          "Size": 2908
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/en.json",
+          "Path": "spoter/serverTurretExtended/i18n/en.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "1dad5a89c5981aedee6e58a97a918bfcb20767c64fe4a46f4df7851c2a683a06",
+          "Size": 1959
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/es.json",
+          "Path": "spoter/serverTurretExtended/i18n/es.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "1d6d1af519e8ad3b75a2243d461a28fd33a36a7f1848a27e93dcda78d4c724f8",
+          "Size": 2023
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/es_ar.json",
+          "Path": "spoter/serverTurretExtended/i18n/es_ar.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "45ca3bf12ba18c3413ecba5968800e985aca940bebcacc96d4154fad630ae7f6",
+          "Size": 2012
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/fi.json",
+          "Path": "spoter/serverTurretExtended/i18n/fi.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "b5cf325bc006396ed7f8607081b84ee15458d4cfa37875dfea951250ebf47999",
+          "Size": 1990
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/fr.json",
+          "Path": "spoter/serverTurretExtended/i18n/fr.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "84ed58bbf2f4094aa7b87a43613561fcbce81abb59190059b45fa3c585bceb72",
+          "Size": 2050
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/hr.json",
+          "Path": "spoter/serverTurretExtended/i18n/hr.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "683105c6a0c6adf1e5235afcd2b995bfb9b0da1b2b80b9e3d1a5aaf3432b73a2",
+          "Size": 1970
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/hu.json",
+          "Path": "spoter/serverTurretExtended/i18n/hu.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "8f9db6e4e6bacd74550b61e7d801ea2b14ec38cc72a9f79ebd9f6607e0b1c710",
+          "Size": 2031
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/it.json",
+          "Path": "spoter/serverTurretExtended/i18n/it.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "00190f034003e16b5e8fbd5d17d34a5dc916a1488d433de67d653bc5b7963e8d",
+          "Size": 2003
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/ja.json",
+          "Path": "spoter/serverTurretExtended/i18n/ja.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "74ff313a08e2f0f8724407d1649e1706f83385829557391eff78b249221e4639",
+          "Size": 2037
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/ko.json",
+          "Path": "spoter/serverTurretExtended/i18n/ko.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "1b4b7968c2617866f3e6b4737183d99511ce889c156d8c0fa9c3a811802bba79",
+          "Size": 1971
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/lt.json",
+          "Path": "spoter/serverTurretExtended/i18n/lt.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "aee42c3ff7eff31e8fd7f511d338f27d48e93290bf7957e0bb3ac4f09a4ac397",
+          "Size": 1960
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/lv.json",
+          "Path": "spoter/serverTurretExtended/i18n/lv.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "c6e33ede0583000b35d40156cdf10d37ed4b6e3a3d8020a09d7be517562436fc",
+          "Size": 2032
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/nl.json",
+          "Path": "spoter/serverTurretExtended/i18n/nl.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "70e6ebc800bd27e4301e3c6ada928d2ffc53442e401599c9790262713044e238",
+          "Size": 1934
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/no.json",
+          "Path": "spoter/serverTurretExtended/i18n/no.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "8a185fd938ebbd568a02f04184f28bff5e94f2e24df3e4ad8034997d0cb4c070",
+          "Size": 1820
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/pl.json",
+          "Path": "spoter/serverTurretExtended/i18n/pl.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "79d1efd38a57646c33593bb59a01673d6421c2ffc7965746caaf3b046fc4ec8a",
+          "Size": 1954
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/pt.json",
+          "Path": "spoter/serverTurretExtended/i18n/pt.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "ad7a0fc0d9f2c8c9e0125d15d651500a3603beccd203aace2cd9305691b93f16",
+          "Size": 1933
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/pt_br.json",
+          "Path": "spoter/serverTurretExtended/i18n/pt_br.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "cb6a918b5eca356eb3252c06e4f71863b7f6f14285f143dcd7ddce3ef1753eb6",
+          "Size": 1957
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/ro.json",
+          "Path": "spoter/serverTurretExtended/i18n/ro.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "c5bbb46114548f2e8f964c4c516c192ddb25187a96c83419a1318999428283d3",
+          "Size": 1942
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/ru.json",
+          "Path": "spoter/serverTurretExtended/i18n/ru.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "30161c40c502dda00bd23d1cd7256be775a7a71c1bd11772c0a8534fd7839791",
+          "Size": 2812
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/sr.json",
+          "Path": "spoter/serverTurretExtended/i18n/sr.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "e5b371580a13df4713b6c76d0b801beee53f68c15f501a59c961cda81646f49c",
+          "Size": 1928
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/sv.json",
+          "Path": "spoter/serverTurretExtended/i18n/sv.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "8af4e159dea4b3b521abe99d158b1b03f8bd8419861bbf6a8bd5e5917717a40c",
+          "Size": 1847
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/th.json",
+          "Path": "spoter/serverTurretExtended/i18n/th.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "556abeab5dd508b8d061ff033fdf053ddf01e584406f72b64ef4817022649863",
+          "Size": 3277
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/tr.json",
+          "Path": "spoter/serverTurretExtended/i18n/tr.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "e2cab79018d8d35df43b2b6488b4e2cf434c1a2b39ea781471cd677012dbc6d0",
+          "Size": 1929
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/uk.json",
+          "Path": "spoter/serverTurretExtended/i18n/uk.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "6805ae9dd0f3aaaee92c4953271e5001370e60f3bdd99d9fd6214c5f83809c1f",
+          "Size": 2690
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/vi.json",
+          "Path": "spoter/serverTurretExtended/i18n/vi.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "7d33b122ef85083d0b223b70588a1c2034ca9603b53c05bbc63256b6f7f7c0e8",
+          "Size": 2192
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/zh_cn.json",
+          "Path": "spoter/serverTurretExtended/i18n/zh_cn.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "adcc2689e5ff4d7d746ca1b9f15d3cc4c4d3233b23401b8f33779a6b68284f0a",
+          "Size": 1805
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/zh_sg.json",
+          "Path": "spoter/serverTurretExtended/i18n/zh_sg.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "adcc2689e5ff4d7d746ca1b9f15d3cc4c4d3233b23401b8f33779a6b68284f0a",
+          "Size": 1805
+        },
+        {
+          "Src": "files/configs/spoter/serverTurretExtended/i18n/zh_tw.json",
+          "Path": "spoter/serverTurretExtended/i18n/zh_tw.json",
+          "Target": "configs",
+          "KeepUserCopy": true,
+          "Sha256": "364e9d8021e7df89a7c8c38c80617f70b657321e2081e27cbb01a7504933cbd7",
+          "Size": 1817
+        }
+      ],
+      "Addons": []
+    },
+    {
+      "Id": "xvm",
+      "Name": "XVM (Оленемер)",
+      "Author": "XVM Team",
+      "IsPovar": false,
+      "Category": "stats",
+      "CategoryName": "Статистика",
+      "Version": "14.0.0.0024",
+      "SizeMb": 10.3,
+      "SizeBytes": 10818947,
+      "ShortDesc": "Статистика игроков (WN8, % побед) в бою с безопасным облегчённым профилем и выбором модулей.",
+      "FullDesc": "Официальный XVM 14.0.0.0024 для «Мира танков» 1.47.0.0 в безопасной модульной сборке PovarHub. По умолчанию активирован режим «Только Оленемер» — он показывает статистику игроков в ушах, загрузке боя и по Tab, не вмешиваясь в карусель, камеру, маркеры, миникарту, лампу и счётчики урона. Ниже в разделе «Дополнительные пакеты» можно в один клик переключиться на замки в ангаре, расширенный боевой интерфейс или полный стандартный XVM.",
+      "Features": [
+        "Отображение рейтинга WN8, % побед и числа боёв игроков в загрузке боя, ушах и по клавише Tab",
+        "Безопасный режим по умолчанию («Только Оленемер»): отключены конфликтующие модули камеры, карусели, маркеров, миникарты и хитлога",
+        "4 готовых профиля на выбор в блоке «Дополнительные пакеты»: Только Оленемер, Замки в ангаре, Боевой интерфейс XVM и Полный XVM",
+        "Использует официальные библиотеки OpenWG Common и BattleResults Fixes из каталога хаба"
+      ],
+      "AuthorUrl": "https://modxvm.com/ru/",
+      "Changelog": [],
+      "Requires": [
+        "openwg_common",
+        "openwg_fixes"
+      ],
+      "CleanPatterns": [
+        "*com.modxvm.xvm*.mtmod",
+        "*com.modxvm.xfw*.mtmod"
+      ],
+      "Conflicts": [
+        "ears_hp_color",
+        "battle_hp"
+      ],
+      "IsNew": true,
+      "AddedDate": "2026-12-30",
+      "Keywords": "xvm оленемер статистика wn8 кпд процент побед рейтинг в ушах замки золото боны свободный опыт xfw",
+      "RelatedIds": [
+        "mode_session_stats",
+        "efficiency_calc",
+        "unanonymizer"
+      ],
+      "PopularityScore": 0,
+      "IsBroken": false,
+      "BrokenReason": "",
+      "BrokenDate": "",
+      "BrokenId": "",
+      "NotifyBroken": true,
+      "OfferRestore": true,
+      "IsVideoTeam": false,
+      "ScreenshotUrl": "screenshots/xvm.jpg",
+      "ScreenshotSha256": "ba50275af302a58b52b70547d17fbe38a851f0fa79d63a6ffbb622e274868a0d",
+      "Hidden": false,
+      "BadgeText": "",
+      "BadgeColor": "#F97316",
+      "HideSize": false,
+      "ExtraNote": "Чтобы статистика игроков отображалась в бою, обязательно активируйте сетевые сервисы на сайте https://modxvm.com (кнопка «Активировать сервисы», требуется продлевать раз в 14 дней).",
+      "Files": [
+        {
+          "Src": "files/mods/com.modxvm.xvm_14.0.0.0024.mtmod",
+          "Path": "com.modxvm.xvm_14.0.0.0024.mtmod",
+          "Target": "mods",
+          "KeepUserCopy": false,
+          "Sha256": "735e4b929d335d0e7d7d2002df4333d7c1f045ad540d0607076d012264d98507",
+          "Size": 9552380
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/@xvm.xc",
+          "Path": "configs/xvm/default/@xvm.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c8ec7f55b0766518027bea3acd7f02e2131ad6f58f705008f177c47793d873ad",
+          "Size": 7149
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/alpha.xc",
+          "Path": "configs/xvm/default/alpha.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "7808b1e6804eb07f37e317c4a892c28300558193fadeecc00616e93b54740580",
+          "Size": 10353
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/battle.xc",
+          "Path": "configs/xvm/default/battle.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "8569b9b6d7f4c703c5bdbfaec523913ed4c17765ad54e452ce1440d49e6effd6",
+          "Size": 5124
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/battleLabels.xc",
+          "Path": "configs/xvm/default/battleLabels.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "fefaa0a96f0e09f8b5d4a7546677dc52384c0ae770a3514d0306c4c05a3406b7",
+          "Size": 1367
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/battleLabelsTemplates.xc",
+          "Path": "configs/xvm/default/battleLabelsTemplates.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ea17b074ea87b026670f80d82ecea9c2cf92263a3c994b3fc426b6b4d0641557",
+          "Size": 9265
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/battleLoading.xc",
+          "Path": "configs/xvm/default/battleLoading.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "626d856899cf2771920c4c244cb61b104cff0fc2f4219da640995843cb7c6545",
+          "Size": 7554
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/battleLoadingTips.xc",
+          "Path": "configs/xvm/default/battleLoadingTips.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "5e2a1d902ded026230802254baa15cb248c6df011bddec61184fd8bd9e3fb245",
+          "Size": 7450
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/battleResults.xc",
+          "Path": "configs/xvm/default/battleResults.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ba7da9a7851414235b44e19e9eb4a00a4b4a62ce5a0f8f045d56e3f54fc80322",
+          "Size": 2352
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/camera.xc",
+          "Path": "configs/xvm/default/camera.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "b7418aae05de176375a2530e6a8bca43d8c9f6211ed75e67a7ce27cf70bd5bfe",
+          "Size": 6590
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/captureBar.xc",
+          "Path": "configs/xvm/default/captureBar.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "7eee051e55ef73f9292b6373b9f1fefbdd2691a0be22d1788d65441405674851",
+          "Size": 5024
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/carousel.xc",
+          "Path": "configs/xvm/default/carousel.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "eee51dd81e9eb5df5b43602828452dc1886e3d17750e36bd98bd6ce7b1b42a85",
+          "Size": 5441
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/carouselNormal.xc",
+          "Path": "configs/xvm/default/carouselNormal.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "8a6361f9148b7f5de8b0fd6b1158f7e40e2fbff98b144f534657cfdd7f221dcb",
+          "Size": 7040
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/carouselSmall.xc",
+          "Path": "configs/xvm/default/carouselSmall.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "5d5da6ead1362244a38b965f4262e4c16d3fd0cabaa39d4150d7e0843d578e6c",
+          "Size": 6147
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/colors.xc",
+          "Path": "configs/xvm/default/colors.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "d8b7ca901a86a4ad72151b46587005afb0d8d83dbf27a296ac74cc659f13014a",
+          "Size": 21761
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/damageLog.xc",
+          "Path": "configs/xvm/default/damageLog.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "e4d2f99952118d5a88c2e3e4eb4b9483d5492310fee014c42010ecd01955d52f",
+          "Size": 27953
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/elements.xc",
+          "Path": "configs/xvm/default/elements.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "e831240543dbeeb3b87bbc9686f1ef13caf992f8f75f7b69e174a54a5b251a8d",
+          "Size": 8542
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/hangar.xc",
+          "Path": "configs/xvm/default/hangar.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a28223a8a0e141b37305503275518c29a2f9d34bbae02cad3d16e43aeb61219b",
+          "Size": 25690
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/hitLog.xc",
+          "Path": "configs/xvm/default/hitLog.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a0d47bd47c815df916d001994df54e2a3288732f549a68b7dce61f77b12cf8ba",
+          "Size": 21573
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/hotkeys.xc",
+          "Path": "configs/xvm/default/hotkeys.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "aeb23b74226e6ef1f66ef494c2ddaab36171b00f36b7704950295fbf0fe64801",
+          "Size": 1619
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/iconset.xc",
+          "Path": "configs/xvm/default/iconset.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c7defae7c2c449c41d2b19fd456a2a047a28de9fac0c5e29534a04b469ac79ee",
+          "Size": 1296
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/login.xc",
+          "Path": "configs/xvm/default/login.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "00cb5cfbf596b1b221cda445c9b9ea2bc79c74964b036ed799dc96ac2677eaba",
+          "Size": 12048
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/markers.xc",
+          "Path": "configs/xvm/default/markers.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "41a3d6289999d1bd2dcb258a95116307f4a9394296a0787a55f0a74d34b8f7f4",
+          "Size": 1913
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/markersAliveExtended.xc",
+          "Path": "configs/xvm/default/markersAliveExtended.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a06ef18ee37d7ea5e9a091d925bea7e9be728afa0a5d67eacc2767ab2c68eda9",
+          "Size": 18592
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/markersAliveNormal.xc",
+          "Path": "configs/xvm/default/markersAliveNormal.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a15313f192220819cb0735a4e15aee482a08a09c075cf88539531e75b08dbad9",
+          "Size": 23549
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/markersDeadExtended.xc",
+          "Path": "configs/xvm/default/markersDeadExtended.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c6143567b2504c94caf1ebdd968403058a6ed52bd34201218a5c856fe06bcc4a",
+          "Size": 18017
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/markersDeadNormal.xc",
+          "Path": "configs/xvm/default/markersDeadNormal.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "e5a94f7596a69ecd1ca6a972b69cb38ac6a3256045259e4cc2a7fbc6b02679a1",
+          "Size": 13756
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimap.xc",
+          "Path": "configs/xvm/default/minimap.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ff1b4192a41de31b62b1d96b7dda28b90ec8c94238f4a3dda8a4bd27273bd168",
+          "Size": 4583
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapAlt.xc",
+          "Path": "configs/xvm/default/minimapAlt.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "93b679e2d07ffc2213f5b901219714bc83fd818ad84b3adf8611c78a1b853e91",
+          "Size": 362
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapCircles.xc",
+          "Path": "configs/xvm/default/minimapCircles.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "98d5e6348688fef1d1322c6f9bb99f636b6ed1ed377df422a10928263d823d81",
+          "Size": 5395
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapLabels.xc",
+          "Path": "configs/xvm/default/minimapLabels.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c8efd813d64e76cd6572b4b0016d68524a1baf053cc76b8e976c37b04b86be06",
+          "Size": 901
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapLabelsAlt.xc",
+          "Path": "configs/xvm/default/minimapLabelsAlt.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "4805c93abdb89ee3902cb995788020027f5da076aa789f0f96b69f4585ccad0a",
+          "Size": 1081
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapLabelsData.xc",
+          "Path": "configs/xvm/default/minimapLabelsData.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "57e17918e60323bef9d147e151ef08a0858027bd97681bf31a1c9d230174707a",
+          "Size": 2678
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapLabelsTemplates.xc",
+          "Path": "configs/xvm/default/minimapLabelsTemplates.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "bca85d2fc80aad5e15ba30c732f97c692eff5bcb407a01ecb801e99fcd77dd6f",
+          "Size": 6409
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapLines.xc",
+          "Path": "configs/xvm/default/minimapLines.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "2776f47179f44da11e1b21a645e9e2fd84eea85f232771edcabf92f60b5a2294",
+          "Size": 9316
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/minimapMapSize.xc",
+          "Path": "configs/xvm/default/minimapMapSize.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c574edf039f33abc157079b2b94b8f7a3de8aaa92b677adb43a9a6d73fa856f4",
+          "Size": 831
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/playersPanel.xc",
+          "Path": "configs/xvm/default/playersPanel.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f9adee534d55508de4712f9ffbed134273376f6fb2ee08531858b4518a8655a2",
+          "Size": 42285
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/sounds.xc",
+          "Path": "configs/xvm/default/sounds.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "4e902d64cb1dc4e483bf4646aaf54852553ef55178a52c5fcc87c787be31fb7f",
+          "Size": 6098
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/statisticForm.xc",
+          "Path": "configs/xvm/default/statisticForm.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "44c6db76736ec0014d613dfc58c66f3715be45890c548800b28739f6dd7af95a",
+          "Size": 9526
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/texts.xc",
+          "Path": "configs/xvm/default/texts.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "301abde12e44d3d351d982e30267a5914a0bf1667bdd893fbcbf7d4768792fec",
+          "Size": 5569
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/tooltips.xc",
+          "Path": "configs/xvm/default/tooltips.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "665218a11c227082e4e0a717a60e7cdcc7eda03452e78be176587bf23b5c8cae",
+          "Size": 13975
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/tweaks.xc",
+          "Path": "configs/xvm/default/tweaks.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "fc5b1b438c68724b63896c19297b00acecf287763582454644d9dca316f22a80",
+          "Size": 1277
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/userInfo.xc",
+          "Path": "configs/xvm/default/userInfo.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "057930d3eca718b3e54a6277e52904c3f5e5e737502c6460ecda90587920f921",
+          "Size": 2735
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/vehicleNames.xc",
+          "Path": "configs/xvm/default/vehicleNames.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "3ecf519e6dba5813e1136382751eb832b92ef6d960d8d38f01590e6946e90417",
+          "Size": 80650
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/widgets.xc",
+          "Path": "configs/xvm/default/widgets.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "91170e13493b6968a12c686c546e50e189bc4b70b57e3ce158e5751c2f1a7670",
+          "Size": 717
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/widgetsTemplates.xc",
+          "Path": "configs/xvm/default/widgetsTemplates.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a7b95177c47c0c27fa705d698f3e56d16b1aa2e8dc9a793dbc0f62d652866bf5",
+          "Size": 4395
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/default/xmqp.xc",
+          "Path": "configs/xvm/default/xmqp.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ebfa03773475ad8a05a3c54395a43e858c9a917cdc94aa146b53019d62dc13e4",
+          "Size": 982
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/damage_log.py",
+          "Path": "configs/xvm/py_macro/damage_log.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "6578de0445005e63c23c44247812a1d8129be7b8a3c58cda24e81717549eb585",
+          "Size": 1568
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/hangar_stat.py",
+          "Path": "configs/xvm/py_macro/hangar_stat.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "b87819f1403c789361efb29efd621ecf1b6561079f6074d0eb3390f0c82febab",
+          "Size": 1732
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/hit_log.py",
+          "Path": "configs/xvm/py_macro/hit_log.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1535423f9aa3a817a7cbaa8a2d758a55b0e6be4e15928cd3e21e9fd2e7aeabe1",
+          "Size": 520
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/math.py",
+          "Path": "configs/xvm/py_macro/math.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "7ca607aaa2046680a0a2eff7f91575c9913040886034a8f332fcdf864c975fbc",
+          "Size": 2469
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/score_panel.py",
+          "Path": "configs/xvm/py_macro/score_panel.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "5a8fa2b8595639ad489c686120c5c0b40503c49eb8a1515bd60a16e2ea908a43",
+          "Size": 1000
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/sixthsenseduration.py",
+          "Path": "configs/xvm/py_macro/sixthsenseduration.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "239c1e45f60d46211674c139e38e8c6b6e60b9ab8d74259cbe028e01a4e9c09a",
+          "Size": 327
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/str.py",
+          "Path": "configs/xvm/py_macro/str.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "8e02ab2f964a36027b206421003caa89fb66ecce1bafdb855884fd48624b0a33",
+          "Size": 1214
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/tooltips_shell.py",
+          "Path": "configs/xvm/py_macro/tooltips_shell.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "af7d19b19bf0caacbf7865f6a7abfbfe5eb4c0c16c16f026384b2a360cbe1f72",
+          "Size": 3359
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/totalEfficiency.py",
+          "Path": "configs/xvm/py_macro/totalEfficiency.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f9f56d0b08f6986eeb53bcb83198c677615f965858244c36ee7467612190717f",
+          "Size": 6884
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/vinfo.py",
+          "Path": "configs/xvm/py_macro/vinfo.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1e4b27cc7e09b10f9fae87f0b3e80ec5157082b5189af2730d33d974fdef7e4c",
+          "Size": 960
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm.py",
+          "Path": "configs/xvm/py_macro/xvm.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "e120ae93a72114b7d2ecb096a04f052181894a7c24f2f0d675f04141b2643d90",
+          "Size": 6196
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm_debug.py",
+          "Path": "configs/xvm/py_macro/xvm_debug.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "962f33595e75c9ef0c5b95e4081ee029314685a42bbb100246ac398643c72ce7",
+          "Size": 1542
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/__init__.py",
+          "Path": "configs/xvm/py_macro/xvm/__init__.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+          "Size": 4
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/calculator.py",
+          "Path": "configs/xvm/py_macro/xvm/calculator.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "7fe59e844920008e1497bcf42f9c2fa8db5769b56e0acd0da49018b1135889cc",
+          "Size": 6074
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/damageLog.py",
+          "Path": "configs/xvm/py_macro/xvm/damageLog.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "af6e8c0eb18a60a3410c23b7e10f6a46230c89841c3662e38e665a7bcaf06faf",
+          "Size": 53098
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/hitLog.py",
+          "Path": "configs/xvm/py_macro/xvm/hitLog.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f354c747068efd7c8a42509cf97e83256a734f307c333d16aa4c1fa171766648",
+          "Size": 42065
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/parser_addon.py",
+          "Path": "configs/xvm/py_macro/xvm/parser_addon.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "d36f951e46141a88df3065a825ac755c52717a97b9b50912c0e9dcd30e81aed6",
+          "Size": 6392
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/total_Efficiency.py",
+          "Path": "configs/xvm/py_macro/xvm/total_Efficiency.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1495ac03bcb38e3d0f63478d1b30b0d34bea31ee9957daf68a07e7c4a588454f",
+          "Size": 16455
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/total_hp.py",
+          "Path": "configs/xvm/py_macro/xvm/total_hp.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "cbe4d66cf8847e0dda7161e48691706cbe3dc4cc318aee04ac9fcdeebe3e90e6",
+          "Size": 6925
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/utils.py",
+          "Path": "configs/xvm/py_macro/xvm/utils.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "b74e34e818271e850e94b5ae81c0835a4a8d1f210d05f8b53cd594b9e184962f",
+          "Size": 6982
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/py_macro/xvm/xvm2sup.py",
+          "Path": "configs/xvm/py_macro/xvm/xvm2sup.py",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ca3539893b504323a33757ad81acf6fca57512fd77dc62b80468721347077b79",
+          "Size": 306
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/@xvm.xc",
+          "Path": "configs/xvm/povar_lite/@xvm.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "06d50c2decbff9ea04f9b616173bcf66a3938991d425f00794759e291e90b27e",
+          "Size": 1874
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/battle.xc",
+          "Path": "configs/xvm/povar_lite/battle.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "764f252a8adff80f8066b4c07361211dcb8eca25058493bd0e9d59de426c5281",
+          "Size": 5126
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/battleLabels.xc",
+          "Path": "configs/xvm/povar_lite/battleLabels.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "9a57970340f7e7fa7a10cac5c7aca443c688c58fdb3023fd70fa60f169569ab2",
+          "Size": 48
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/captureBar.xc",
+          "Path": "configs/xvm/povar_lite/captureBar.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "56129d4dbb6adbd50fc513635c76756cd55c84c797fd4972f02293022805d2fa",
+          "Size": 5152
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/carousel.xc",
+          "Path": "configs/xvm/povar_lite/carousel.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "2019a7df7baf06d15148b5bb23cd077ec6f01856a132b77f87d63f049bc8acac",
+          "Size": 5467
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/damageLog.xc",
+          "Path": "configs/xvm/povar_lite/damageLog.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "2a14199e044e471b11455852f6bd5e1dc5203fa5ae3935be0cf4d7277d9d002e",
+          "Size": 27957
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/hangar.xc",
+          "Path": "configs/xvm/povar_lite/hangar.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "6aeb7d489e9a5a6ebec60a8231aad877cd17be42dc3db331b6abdab5bcd73a1b",
+          "Size": 25665
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/hitLog.xc",
+          "Path": "configs/xvm/povar_lite/hitLog.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1caf195019eab3430a211e1e55757d53888c51ea42e1de1f696243afbcd01f52",
+          "Size": 21577
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/markers.xc",
+          "Path": "configs/xvm/povar_lite/markers.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "581a0646e22ab25bdbbc55e355fbc226900adf37efa4f1dad8b501d75238f46f",
+          "Size": 2005
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/minimap.xc",
+          "Path": "configs/xvm/povar_lite/minimap.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "18efb9ed36a60667255dc976fb2650e9850744a1821d48e71b3cb6e514d59a72",
+          "Size": 4642
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/minimapAlt.xc",
+          "Path": "configs/xvm/povar_lite/minimapAlt.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ab0a0f114c9687230fbab56e2f749acf8e0c48b313bf1a9edc1f86694e6a2ac9",
+          "Size": 376
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lite/sounds.xc",
+          "Path": "configs/xvm/povar_lite/sounds.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "15ab8f7b435a81fdfcd2ada22acf855cdff7fe64ee5eec302edbd5f1ad7edbe3",
+          "Size": 6102
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lockers/@xvm.xc",
+          "Path": "configs/xvm/povar_lockers/@xvm.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "9e535e6e2f8b09056e9f6bbaea7923b9b7af3ee39e112f918aa892ecdea12e9b",
+          "Size": 2027
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_lockers/hangar.xc",
+          "Path": "configs/xvm/povar_lockers/hangar.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f3e951aa45c40ff045f3761da1b0998c0565c009ae295030dd4aa42337cfaf92",
+          "Size": 25676
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/povar_battle/@xvm.xc",
+          "Path": "configs/xvm/povar_battle/@xvm.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "049ff294dfac6f93c249eed363825e0e9033d5b60e167d456f9ab4dac4a02a92",
+          "Size": 1990
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/audioww/xvm_lesta.bnk",
+          "Path": "mods/shared_resources/xvm/audioww/xvm_lesta.bnk",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "2969ff03256a5b19407109b528ea8946d201fb86c8c8871816b79f1c22255d72",
+          "Size": 436887
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/l10n/en.xc",
+          "Path": "mods/shared_resources/xvm/l10n/en.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "2b9ca1b87f69d67a6ce8606a6b9a43c54cc621de55999b4c6d865a1827e95f15",
+          "Size": 11658
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/l10n/ru.xc",
+          "Path": "mods/shared_resources/xvm/l10n/ru.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c8812b38c44c560e7eca89df795e4e26fb882065db7193a6a3ee35bce024836a",
+          "Size": 15427
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/MinimapAim.png",
+          "Path": "mods/shared_resources/xvm/res/MinimapAim.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f68dbdfd02e61bb85108ed6a56bb8eef1ac0c953909d692fe9402e2be09d2029",
+          "Size": 330
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/battles.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/battles.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "bdab035638575abfc271f1fa548af3ae226533469bfbdd52757195b9f9af168d",
+          "Size": 484
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/damage.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/damage.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "d9c2c7f41cd57a3ed36fecad16985e281fe1fb76382629b9920de094e186a9e0",
+          "Size": 1168
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/wins.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/wins.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c8764d971d3fb9414bc673cc638058554d6fa90abc71fb443112e6cc4f1d0933",
+          "Size": 634
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/crystals.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/crystals.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c0977c013efeaaf3aa85c38d9680256b50b477d2af82006a4aff212c760ad21f",
+          "Size": 640
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/elite.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/elite.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f422a8901ae7119603025cb006655f250fb319d99ed0f5025a33fa528b9d7434",
+          "Size": 903
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/fullcrew.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/fullcrew.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "0008620080f92e1ac0b797a3d87818cc418df09bced7c1ebb843789a9aecfda5",
+          "Size": 818
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/nomaster.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/nomaster.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "bca031f2806d06173042db31eb81bf9429d1e13f95fa602931bb01b7ca62bb27",
+          "Size": 999
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/nonelite.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/nonelite.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "c43dd3f2e857fc01b83d0e72efe5a8fbd03186def0e9a809809d96a9daf5386a",
+          "Size": 960
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/normal.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/normal.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a0ec62dc8fcdbcbda6a37ac14bb698e65fb8d177668f87d58718667fa36a3add",
+          "Size": 590
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/premium.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/premium.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "772e76ddd5f619cf9bcb4ef36f5b3aa9291b79ddd84fc0169d0cad14a86f08f9",
+          "Size": 928
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/rented.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/rented.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ea2280924e6de19f4ccad55e60a903a1d467e7a8a1c0a3137d7ae615a32a70b7",
+          "Size": 482
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/reserve.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/reserve.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "fd11242484a7d544f4a3a4fafbcf90a2278eed75a4f0ef726c7df24b3e950b2e",
+          "Size": 722
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/special.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/special.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "86645ea1bb5c420faf6d95c283cf4550a459b11b98a0221a9ad3e4c8de3600e0",
+          "Size": 893
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/carousel/filter/trainingcrew.png",
+          "Path": "mods/shared_resources/xvm/res/icons/carousel/filter/trainingcrew.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "caccecf3ba1cf7a1eac084dead0d13c0d4fb932a60989e84c8b82375063eed1d",
+          "Size": 976
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/clock/clockBg.png",
+          "Path": "mods/shared_resources/xvm/res/icons/clock/clockBg.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "cf973b0db5ada4622bfc28af494c50ce92448318ba59325225009bd74ad1845a",
+          "Size": 663
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/damageLog/dmg.png",
+          "Path": "mods/shared_resources/xvm/res/icons/damageLog/dmg.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1b988d5f450804ff735e94543ce5720fb12293ae5c8488dbfddb14b11e026499",
+          "Size": 1416
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/damageLog/no_dmg.png",
+          "Path": "mods/shared_resources/xvm/res/icons/damageLog/no_dmg.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "7768b9e3b6ae41df4bf249aba210e0421047cdf4c1d86c823606c337205de95f",
+          "Size": 466
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/Efficiency/assist.png",
+          "Path": "mods/shared_resources/xvm/res/icons/Efficiency/assist.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "75f5e884ee3581002f928f547becf8cde7f257ef94d847362ce5302e4f0cd32f",
+          "Size": 844
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/Efficiency/damage.png",
+          "Path": "mods/shared_resources/xvm/res/icons/Efficiency/damage.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "144fa319862201873f72ad73e92dca269ac4303be3f9e52a099f63c70253f85d",
+          "Size": 688
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/Efficiency/discover.png",
+          "Path": "mods/shared_resources/xvm/res/icons/Efficiency/discover.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "35eaaf39ae932b5bf3538cd9322b892b4a4d680543f560860c5a55e54f6b63d1",
+          "Size": 672
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/Efficiency/reflect.png",
+          "Path": "mods/shared_resources/xvm/res/icons/Efficiency/reflect.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "18839064812a76133e2cee200ea76686cf3ec957ba75c327f1575f08d0d75fbd",
+          "Size": 492
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/Efficiency/stun.png",
+          "Path": "mods/shared_resources/xvm/res/icons/Efficiency/stun.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "72bf22e54f7bfde23969a3284451db2e59d31f3e6ee8191348cb1eaf748234e2",
+          "Size": 751
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/tooltips/roles/commander.png",
+          "Path": "mods/shared_resources/xvm/res/icons/tooltips/roles/commander.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ec8246716bf5ff12a57b9e4299dee35986c65a02fef61f64f41a2d1b38c1e12c",
+          "Size": 499
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/tooltips/roles/driver.png",
+          "Path": "mods/shared_resources/xvm/res/icons/tooltips/roles/driver.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "536bf680a8c535a4f78932de00e09fb496b8b2fec35b082394e8b329fdae83df",
+          "Size": 457
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/tooltips/roles/gunner.png",
+          "Path": "mods/shared_resources/xvm/res/icons/tooltips/roles/gunner.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "4f9c4151c1b6033b650bad1cc13da7acd7c50fd4ab6c996b445ea29014033685",
+          "Size": 462
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/tooltips/roles/loader.png",
+          "Path": "mods/shared_resources/xvm/res/icons/tooltips/roles/loader.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a343280c74fd819a6e211338437eec9376b0f8143db195249864db7bba9b9b9b",
+          "Size": 407
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/tooltips/roles/radioman.png",
+          "Path": "mods/shared_resources/xvm/res/icons/tooltips/roles/radioman.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "bbf4060833409765c421985323dc5cc04fe096d5219d2b0d7cff14cc55a9b486",
+          "Size": 492
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/16x16.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/16x16.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "b61d3fb4d5f478f93da37932994eab5f43f939542fc5b0ddd920543d0d6830ba",
+          "Size": 141
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/16x16t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/16x16t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "99094618c3b420403d84834c79539263e622cf8e6519b89a396ffd097d7db0aa",
+          "Size": 126
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/22x22.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/22x22.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "2fe175a074922cb9ac4e23d193d61a312205546ba34175ca033626567d9882f6",
+          "Size": 166
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/22x22t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/22x22t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1b230db1cffd8111ada1be8810706d6ca244a4459d781eaebd7f0b14e21d771d",
+          "Size": 145
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/32x32.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/32x32.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "46c760d4d2df1129fdc5f19579ea8ad9c07c0162f12c76e0f66f4f340f408a07",
+          "Size": 197
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/32x32t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/32x32t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "0d6272c1c61ebbbc0e68a2a319a00537ce5d13a0352ebd973a760d02d62a581f",
+          "Size": 173
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/64x64.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/64x64.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "ffd1fd688259ff6bc77cd12e73bed4a6b701adc77e08fa1d1f28e3032f69b7c5",
+          "Size": 246
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/64x64t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/64x64t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "9a02f8772a64b91aff43380a3b578df67172f8820dd55a2d0e62459362112951",
+          "Size": 232
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/8x8.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/8x8.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "1a9ccbd268c0446b417000cca8062c1be3eead087e52e409d7482ca116803f57",
+          "Size": 118
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/8x8t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/8x8t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "3c40edb3821182bee89ebc9f2a28bc1af025b3ff71da67f73999f7014f7f5655",
+          "Size": 110
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/96x96.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/96x96.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "24db30d2fe47af668265044833d3b8a3ab62cd2fb0c57a4fbbee577844f1ee07",
+          "Size": 328
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/96x96t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/96x96t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "509b620a7a4652fa08b8202b359445b3b7a6a323d84749a56dbddf827c5e453e",
+          "Size": 314
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/patreon-16x16t.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/patreon-16x16t.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "8ce62a067cde1257eb7d4d9abb469c9d9022106fd1490ddfe58a94237856f207",
+          "Size": 493
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/xvm-user-none.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/xvm-user-none.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "f066331a1679ee36f8fbec91ab2cf026616bb66e0d458c80dd3a7f837b2f4263",
+          "Size": 70
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/xvm-user-off.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/xvm-user-off.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "874de7ca9ebe973155845ceb335cbca815b0e73b3ffae53d08d6704e82a8ec64",
+          "Size": 109
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/icons/xvm/xvm-user-on.png",
+          "Path": "mods/shared_resources/xvm/res/icons/xvm/xvm-user-on.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "3c40edb3821182bee89ebc9f2a28bc1af025b3ff71da67f73999f7014f7f5655",
+          "Size": 110
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/locker/locked.png",
+          "Path": "mods/shared_resources/xvm/res/locker/locked.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "a7cf2d9a831785fdd1cf9859d55b3390928c3e0c71e4daaf6c7682e33b321058",
+          "Size": 479
+        },
+        {
+          "Src": "files/res_mods/mods/shared_resources/xvm/res/locker/unlocked.png",
+          "Path": "mods/shared_resources/xvm/res/locker/unlocked.png",
+          "Target": "res_mods",
+          "KeepUserCopy": false,
+          "Sha256": "7a0aad634d19fa5065be77d02ace0d17e3b5c640edeb3733ff0d8e74775d3005",
+          "Size": 484
+        },
+        {
+          "Src": "files/res_mods/configs/xvm/xvm.xc",
+          "Path": "configs/xvm/xvm.xc",
+          "Target": "res_mods",
+          "KeepUserCopy": true,
+          "Sha256": "c005ca726bd13d990427c707ac6897bae8b21c84f9c02a8209e6c987f0672a5c",
+          "Size": 32
+        }
+      ],
+      "Addons": [
+        {
+          "Id": "xvm_preset_lite",
+          "Name": "Только Оленемер — статистика (по умолчанию)",
+          "Description": "Безопасный режим: WN8, % побед и цвет ников в ушах, загрузке боя и по Tab. Камера, карусель, маркеры, миникарта, хитлог и лампа не затрагиваются.",
+          "SizeBytes": 32,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/res_mods/xvm_presets/lite/xvm.xc",
+              "Path": "configs/xvm/xvm.xc",
+              "Target": "res_mods",
+              "KeepUserCopy": false,
+              "Sha256": "c005ca726bd13d990427c707ac6897bae8b21c84f9c02a8209e6c987f0672a5c",
+              "Size": 32
+            }
+          ]
+        },
+        {
+          "Id": "xvm_preset_lockers",
+          "Name": "Оленемер + Замки в ангаре (золото / боны / свободка)",
+          "Description": "Статистика игроков в бою плюс замки защиты от случайной траты золота, бонов и свободного опыта в ангаре.",
+          "SizeBytes": 35,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/res_mods/xvm_presets/lockers/xvm.xc",
+              "Path": "configs/xvm/xvm.xc",
+              "Target": "res_mods",
+              "KeepUserCopy": false,
+              "Sha256": "7019e482c86b7e87aa15ae3b04965fb87921b1270a4f643c96b4dec59a120e85",
+              "Size": 35
+            }
+          ]
+        },
+        {
+          "Id": "xvm_preset_battle",
+          "Name": "Оленемер + Боевой интерфейс XVM",
+          "Description": "Статистика игроков, OTM-маркеры над танками, миникарта XVM, хитлог, дамаглог и полоса захвата (ангар, карусель и камера остаются стандартными).",
+          "SizeBytes": 34,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/res_mods/xvm_presets/battle/xvm.xc",
+              "Path": "configs/xvm/xvm.xc",
+              "Target": "res_mods",
+              "KeepUserCopy": false,
+              "Sha256": "e7d8703baa94e8c99aef17f8e515cd196875bd667398790dd6d5978659cce606",
+              "Size": 34
+            }
+          ]
+        },
+        {
+          "Id": "xvm_preset_full",
+          "Name": "Полный стандартный XVM (все модули)",
+          "Description": "Оригинальная полная конфигурация XVM Team со всеми боевыми и ангарными модулями (может пересекаться с модами карусели, камеры и счётчиков урона).",
+          "SizeBytes": 29,
+          "ScreenshotUrl": "",
+          "ScreenshotSha256": "",
+          "Requires": [],
+          "CleanPatterns": [],
+          "Files": [
+            {
+              "Src": "files/res_mods/xvm_presets/full/xvm.xc",
+              "Path": "configs/xvm/xvm.xc",
+              "Target": "res_mods",
+              "KeepUserCopy": false,
+              "Sha256": "63dd51c38bd651a6d47fe9029f89f2f364ae9dce870ae7e37c89887698b5e4ec",
+              "Size": 29
+            }
+          ]
+        }
+      ]
     }
   ],
   "News": []

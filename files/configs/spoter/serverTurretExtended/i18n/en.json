@@ -1,0 +1,23 @@
+﻿{
+    "UI_description":  "Improved accuracy \u0026 auto mode for wheeled vehicles",
+    "UI_setting_activateMessage_text":  "Show activation message",
+    "UI_setting_activateMessage_tooltip":  "{HEADER}Info:{/HEADER}{BODY}Show the activation message in battle.{/BODY}",
+    "UI_setting_fixAccuracyInMove_text":  "Keep aim accuracy after stopping",
+    "UI_setting_fixAccuracyInMove_tooltip":  "{HEADER}Info:{/HEADER}{BODY}When you move and then stop, preserve the current aim to avoid extra aim bloom caused by stopping.{/BODY}",
+    "UI_setting_serverTurret_text":  "Turret sync (server reticle)",
+    "UI_setting_serverTurret_tooltip":  "{HEADER}Info:{/HEADER}{BODY}Align the turret to the server reticle coordinates. Requires the Server Reticle option enabled in the game settings.{/BODY}",
+    "UI_battle_activateMessage":  "Improved accuracy \u0026 auto mode for wheeled vehicles: activated",
+    "UI_setting_fixWheelCruiseControl_text":  "Wheeled vehicles: cruise control fix",
+    "UI_setting_fixWheelCruiseControl_tooltip":  "{HEADER}Info:{/HEADER}{BODY}Prevents the vehicle from stopping when switching wheeled mode while cruise control is on.{/BODY}",
+    "UI_setting_maxWheelMode_text":  "Wheeled vehicles: keep maximum speed",
+    "UI_setting_maxWheelMode_tooltip":  "{HEADER}Info:{/HEADER}{BODY}At top speed, stay in speed mode and do not drop out when maneuvering.{/BODY}",
+    "UI_setting_buttonMaxMode_text":  "Hotkey: keep maximum speed",
+    "UI_setting_buttonMaxMode_tooltip":  "",
+    "UI_setting_autoActivateWheelMode_text":  "Wheeled vehicles: auto speed/maneuver mode",
+    "UI_setting_autoActivateWheelMode_tooltip":  "{HEADER}Info:{/HEADER}{BODY}Automatically switches between speed and maneuverability modes.{/BODY}",
+    "UI_setting_buttonAutoMode_text":  "Hotkey: auto speed mode",
+    "UI_setting_buttonAutoMode_tooltip":  "",
+    "UI_battle_ON":  "ON",
+    "UI_battle_OFF":  "OFF",
+    "version": 315
+}

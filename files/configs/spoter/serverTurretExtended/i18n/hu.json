@@ -1,0 +1,23 @@
+﻿{
+    "UI_description":  "Javított pontosság és automatikus keréküzemmód",
+    "UI_setting_activateMessage_text":  "Aktiválási üzenet megjelenítése",
+    "UI_setting_activateMessage_tooltip":  "{HEADER}Infó:{/HEADER}{BODY}Megjeleníti az aktiválási üzenetet csata közben.{/BODY}",
+    "UI_setting_fixAccuracyInMove_text":  "Célzási pontosság megtartása megállás után",
+    "UI_setting_fixAccuracyInMove_tooltip":  "{HEADER}Infó:{/HEADER}{BODY}Mozgás és megállás után megtartja a célzást, hogy elkerülje a plusz szórást.{/BODY}",
+    "UI_setting_serverTurret_text":  "Toronyszinkron (szerver célkereszt)",
+    "UI_setting_serverTurret_tooltip":  "{HEADER}Infó:{/HEADER}{BODY}A tornyot a szerver célkereszt koordinátáira igazítja. A játékbeállításoknál szükséges a „Szerver célkereszt”.{/BODY}",
+    "UI_battle_activateMessage":  "Javított pontosság és automatikus keréküzemmód: aktiválva",
+    "UI_setting_fixWheelCruiseControl_text":  "Kerekes: tempomat javítás",
+    "UI_setting_fixWheelCruiseControl_tooltip":  "{HEADER}Infó:{/HEADER}{BODY}Megakadályozza a jármű megállását módváltáskor bekapcsolt tempomat mellett.{/BODY}",
+    "UI_setting_maxWheelMode_text":  "Kerekes: tartsd a maximális sebességet",
+    "UI_setting_maxWheelMode_tooltip":  "{HEADER}Infó:{/HEADER}{BODY}Végsebességnél ne váltson ki a gyors mód, miközben manőverezel.{/BODY}",
+    "UI_setting_buttonMaxMode_text":  "Billentyű: maximális sebesség tartása",
+    "UI_setting_buttonMaxMode_tooltip":  "",
+    "UI_setting_autoActivateWheelMode_text":  "Kerekes: automatikus gyors mód",
+    "UI_setting_autoActivateWheelMode_tooltip":  "{HEADER}Infó:{/HEADER}{BODY}Automatikusan vált a gyors és a manőverező mód között.{/BODY}",
+    "UI_setting_buttonAutoMode_text":  "Billentyű: automatikus gyors mód",
+    "UI_setting_buttonAutoMode_tooltip":  "",
+    "UI_battle_ON":  "BEKAPCSOLVA",
+    "UI_battle_OFF":  "KIKAPCSOLVA",
+    "version": 315
+}
