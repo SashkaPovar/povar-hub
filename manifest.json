@@ -1,6 +1,6 @@
 {
   "Schema": 2,
-  "UpdatedAt": "2027-01-02 15:03",
+  "UpdatedAt": "2027-01-02 15:05",
   "ClientVersion": "1.47",
   "ModpackVersion": "1.47.0",
   "TelegramUrl": "https://t.me/povar_mods",
@@ -4011,7 +4011,7 @@
         "*equipment_demount*.mtmod"
       ],
       "Conflicts": [],
-      "IsNew": true,
+      "IsNew": false,
       "AddedDate": "2026-12-24",
       "Keywords": "снять оборудование демонтаж 1 клик кнопка ангар phantasm",
       "RelatedIds": [
